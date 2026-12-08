@@ -1,0 +1,20 @@
+01:58:47 request sweep-gpt2-c {"task": "sweep", "filters": ["gpt2"], "limit": 1200, "shard": [2, 4], "max_seconds": 1300, "workers": 4, "root_table": false}
+01:58:52 root openai-gpt2  openai-community/gpt2  12 layers
+01:58:56 root crfm-x21     stanford-crfm/alias-gpt2-small-x21  12 layers
+01:59:00 root crfm-x49     stanford-crfm/battlestar-gpt2-small-x49  12 layers
+01:59:04 root crfm-x81     stanford-crfm/caprica-gpt2-small-x81  12 layers
+01:59:08 root crfm-x343    stanford-crfm/darkmatter-gpt2-small-x343  12 layers
+01:59:13 root crfm-x777    stanford-crfm/expanse-gpt2-small-x777  12 layers
+01:59:17 root german       dbmdz/german-gpt2  12 layers
+01:59:22 root belgpt2      antoiloui/belgpt2  12 layers
+01:59:27 root rinna-ja     rinna/japanese-gpt2-small  12 layers
+01:59:30 root dialogpt     microsoft/DialoGPT-small  12 layers
+01:59:41 root kogpt2       skt/kogpt2-base-v2  12 layers
+01:59:52 root uer-zh       uer/gpt2-chinese-cluecorpussmall  12 layers
+01:59:54 root distilgpt2   distilbert/distilgpt2  6 layers
+02:00:01 root gpt2-medium  openai-community/gpt2-medium  24 layers
+02:00:08 root gpt2-large   openai-community/gpt2-large  36 layers
+02:00:15 root gpt2-xl      openai-community/gpt2-xl  48 layers
+02:00:16 308 models listed, 0 to do
+02:00:16 wrote 0 rows in 0 s; 0 left
+exit 0
