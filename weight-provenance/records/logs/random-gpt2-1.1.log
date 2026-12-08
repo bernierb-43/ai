@@ -1,0 +1,36 @@
+02:10:57 request random-gpt2-1 {"task": "sweep", "filters": ["gpt2"], "limit": 30000, "sort": "createdAt", "random": {"n": 3000, "seed": 1}, "shard": [1, 6], "max_seconds": 1400, "workers": 4}
+02:11:02 root openai-gpt2  openai-community/gpt2  12 layers
+02:11:07 root crfm-x21     stanford-crfm/alias-gpt2-small-x21  12 layers
+02:11:10 root crfm-x49     stanford-crfm/battlestar-gpt2-small-x49  12 layers
+02:11:14 root crfm-x81     stanford-crfm/caprica-gpt2-small-x81  12 layers
+02:11:18 root crfm-x343    stanford-crfm/darkmatter-gpt2-small-x343  12 layers
+02:11:21 root crfm-x777    stanford-crfm/expanse-gpt2-small-x777  12 layers
+02:11:27 root german       dbmdz/german-gpt2  12 layers
+02:11:32 root belgpt2      antoiloui/belgpt2  12 layers
+02:11:37 root rinna-ja     rinna/japanese-gpt2-small  12 layers
+02:11:40 root dialogpt     microsoft/DialoGPT-small  12 layers
+02:11:48 root kogpt2       skt/kogpt2-base-v2  12 layers
+02:11:56 root uer-zh       uer/gpt2-chinese-cluecorpussmall  12 layers
+02:12:00 root distilgpt2   distilbert/distilgpt2  6 layers
+02:12:07 root gpt2-medium  openai-community/gpt2-medium  24 layers
+02:12:19 root gpt2-large   openai-community/gpt2-large  36 layers
+02:12:25 root gpt2-xl      openai-community/gpt2-xl  48 layers
+02:12:38 471 models listed, 464 to do
+02:14:39    25/464  120 s  last samhitmantrala/ckt3 read 0.0983328
+02:15:52    50/464  194 s  last arthurbittencourt/distillGPT2-dblp_2_a-fold5 read 0.954796
+02:17:21    75/464  282 s  last tarsur909/gpt2-large-1ep-25p-rrun read 0.292335
+02:18:32   100/464  354 s  last zakie0161/distilgpt2-finetuned-wikitext2 read 0.788521
+02:19:57   125/464  439 s  last HyeoGyu/kogpt_sentimental_5_finetued read 6.90133
+02:21:21   150/464  522 s  last maheshcr/saslm-18m-mula no reference of this shape None
+02:22:30   175/464  592 s  last riabawa09/AI_Detector_ read 0.31601
+02:23:58   200/464  679 s  last aya-nabih/dialogpt-medium-fine-tuned-for-financial-QA-v1 read 19.23
+02:25:22   225/464  764 s  last goldfish-models/dzo_tibt_full read 89.9786
+02:26:33   250/464  835 s  last jojikxd/distilgpt2-finetuned-wikitext2 read 0.399943
+02:28:13   275/464  934 s  last nbtpj/bs5_gpt2_xsum read 0.0252344
+02:29:32   300/464  1013 s  last Antoxerrr/valekgpt-mental-illness read 89.9794
+02:31:01   325/464  1103 s  last kowndinya-renduchintala/fineweb-left_branch_island_echo_question-100M-99.99-0.01-gpt2-124M-v0 read 89.9857
+02:32:26   350/464  1188 s  last etheros50/vader_gpt2 read 0.236722
+02:34:28   375/464  1309 s  last CrossBaseArithmetic/arithmetic-model-L2_H4_D64 no reference of this shape None
+02:35:13   400/464  1355 s  last DBangshu/V4_Base_GPT2_e5_6_3 read 1.0429
+02:36:17 wrote 418 rows in 1419 s; 46 left
+exit 3
