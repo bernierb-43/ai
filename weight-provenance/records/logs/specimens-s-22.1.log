@@ -1,0 +1,10 @@
+22:21:04 request specimens-s-22 {"task": "specimens", "ids": ["hibikaze/rinna_japanese-gpt2-small_openassistant", "supertakerin2/waka-gpt", "JeffreyLau/SikuGPT2-poem", "Recor2d/GPT2-ChineseDevBench", "WangZeJun/gpt2-chinese-ai-text-classifier", "uer/gpt2-chinese-lyric"], "max_seconds": 3300}
+22:21:04 code 9084c6c | weightprov 0.2
+22:21:04 time left in this job: 3479 s; this round may use 3300 s
+22:21:07 hibikaze/rinna_japanese-gpt2-small_openassistant: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:21:10 supertakerin2/waka-gpt: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:21:15 JeffreyLau/SikuGPT2-poem: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 5 s
+22:21:18 Recor2d/GPT2-ChineseDevBench: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+22:21:22 WangZeJun/gpt2-chinese-ai-text-classifier: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+22:21:27 uer/gpt2-chinese-lyric: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 5 s
+exit 0 (code 9084c6c)
