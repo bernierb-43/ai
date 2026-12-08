@@ -1,0 +1,21 @@
+21:01:47 request clocks-12 {"task": "clocks", "ids": ["Holarissun/gpt2full-airl_sft-imdb-seqsampler", "JK-TK/gypt-finetuned2", "JakeTurner616/Adonalsium-gpt2", "MHGanainy/gpt2-xl-lora-multi-shared-512-top", "MiniLLM/MiniLLM-gpt2-120M", "MiniLLM/SFT-gpt2-120M", "MiniLLM/init-gpt2-120M", "Nagavardhan/gita-text-generation-gpt2"]
+21:01:47 code 9084c6c | weightprov 0.2
+21:01:47 time left in this job: 3479 s; this round may use 3300 s
+21:01:51   fetched openai-community/gpt2 (548 MB in 1 s)
+21:01:55   fetched Holarissun/gpt2full-airl_sft-imdb-seqsampler (498 MB in 2 s)
+21:05:41 Holarissun/gpt2full-airl_sft-imdb-seqsampler: answers yes clocks A,B,C,D, 50 matrices, 229 s
+21:05:44   fetched JK-TK/gypt-finetuned2 (498 MB in 2 s)
+21:09:31 JK-TK/gypt-finetuned2: answers yes clocks A,B,C,D, 50 matrices, 230 s
+21:09:34   fetched JakeTurner616/Adonalsium-gpt2 (498 MB in 2 s)
+21:13:24 JakeTurner616/Adonalsium-gpt2: answers yes clocks A,B,C,D, 50 matrices, 233 s
+21:13:26   fetched MHGanainy/gpt2-xl-lora-multi-shared-512-top (249 MB in 1 s)
+21:17:14 MHGanainy/gpt2-xl-lora-multi-shared-512-top: answers yes clocks A,B,C,D, 50 matrices, 230 s
+21:17:16   fetched MiniLLM/MiniLLM-gpt2-120M (498 MB in 1 s)
+21:21:00 MiniLLM/MiniLLM-gpt2-120M: answers yes clocks A,B,C,D, 50 matrices, 226 s
+21:21:05   fetched MiniLLM/SFT-gpt2-120M (498 MB in 1 s)
+21:24:53 MiniLLM/SFT-gpt2-120M: answers yes clocks A,B,C,D, 50 matrices, 232 s
+21:24:55   fetched MiniLLM/init-gpt2-120M (498 MB in 2 s)
+21:28:40 MiniLLM/init-gpt2-120M: answers yes clocks A,B,C,D, 50 matrices, 227 s
+21:28:43   fetched Nagavardhan/gita-text-generation-gpt2 (498 MB in 3 s)
+21:32:36 Nagavardhan/gita-text-generation-gpt2: answers yes clocks A,B,C,D, 50 matrices, 236 s
+exit 0 (code 9084c6c)
