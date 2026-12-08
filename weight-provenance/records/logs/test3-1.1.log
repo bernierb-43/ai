@@ -1,0 +1,47 @@
+04:06:51 request test3-1 {"task": "impacts", "ids": ["stanford-crfm/darkmatter-gpt2-small-x343", "stanford-crfm/expanse-gpt2-small-x777", "antoiloui/belgpt2"], "prefix": "text3:,match3:", "est_seconds": 700, "max_seconds": 1500}
+04:06:51 code ea9047f | weightprov 0.2
+04:06:51 time left in this job: 3479 s; this round may use 1500 s
+04:08:29 roots: openai-gpt2 crfm-x21 crfm-x49 crfm-x81 crfm-x343 crfm-x777 german belgpt2 rinna-ja dialogpt kogpt2 uer-zh distilgpt2 gpt2-medium gpt2-large gpt2-xl
+04:08:32   fetched stanford-crfm/darkmatter-gpt2-small-x343 (261 MB in 2 s)
+04:09:33   text3:time       free  124439808  pairs 16.57>17.98 repeat 0.53>0.70 place 16.23>17.96  ref 1.0669  all 0.1067 deg  rank 4.1  46 s  themes time -0.87 spac -0.23 pers +0.05 numb +0.48 cont +0.01
+04:10:18   text3:space      free  124439808  pairs 16.57>18.50 repeat 0.53>1.74 place 16.23>18.50  ref 1.5682  all 0.1057 deg  rank 3.2  45 s  themes time +0.27 spac -0.98 pers +0.23 numb +0.77 cont +0.40
+04:11:03   text3:persona    free  124439808  pairs 16.57>19.60 repeat 0.53>1.07 place 16.23>19.39  ref 1.2255  all 0.1091 deg  rank 3.4  46 s  themes time +0.38 spac +0.11 pers -0.35 numb +0.76 cont +0.50
+04:11:49   text3:numbers    free  124439808  pairs 16.57>18.97 repeat 0.53>0.76 place 16.23>18.12  ref 0.1438  all 0.1038 deg  rank 3.4  45 s  themes time +0.28 spac +0.07 pers +0.12 numb -2.11 cont +0.18
+04:12:34   text3:control    free  124439808  pairs 16.57>19.90 repeat 0.53>1.58 place 16.23>19.34  ref 1.3898  all 0.1054 deg  rank 3.4  45 s  themes time +0.38 spac +0.46 pers +0.38 numb +1.19 cont -1.17
+04:13:06   match3:all       free  124439808  pairs 16.57>15.71 repeat 0.53>0.72 place 16.23>15.05  ref 0.0052  all 0.0131 deg  rank 3.6  32 s  steps 0.875 gain 1.002 yes  themes time -0.03 spac -0.02 pers -0.02 numb -0.07 cont -0.02
+04:13:50   match3:tokens    free   38597376  pairs 16.57>16.23 repeat 0.53>0.50 place 16.23>14.55  ref 0.0032  all 0.9477 deg  rank 1.2  44 s  steps 4.5 gain 1.003 yes  themes time +0.01 spac +0.03 pers -0.00 numb -0.02 cont +0.02
+04:14:21   match3:positions free     786432  pairs 16.57>16.00 repeat 0.53>2.80 place 16.23>14.61  ref 0.0726  all 0.4420 deg  rank 13.0  31 s  steps 1.859 gain 1.006 yes  themes time +0.07 spac +0.08 pers +0.10 numb -0.19 cont +0.17
+04:14:52   match3:attention free   28311552  pairs 16.57>15.78 repeat 0.53>0.67 place 16.23>14.97  ref 0.0012  all 0.0291 deg  rank 2.9  31 s  steps 1.953 gain 1.007 yes  themes time -0.02 spac -0.02 pers -0.01 numb -0.04 cont -0.02
+04:15:22   match3:mlp       free   56623104  pairs 16.57>15.69 repeat 0.53>0.74 place 16.23>15.06  ref 0.0067  all 0.0113 deg  rank 3.2  30 s  steps 0.734 gain 1.011 yes  themes time -0.03 spac -0.02 pers -0.03 numb -0.08 cont -0.02
+04:16:44   match3:norms     free      38400  pairs 16.57>15.62 repeat 0.53>0.69 place 16.23>15.09  ref 0.0283  all 0.1022 deg  rank None  82 s  steps 18.734 gain 1.000 yes  themes time -0.08 spac -0.03 pers -0.06 numb -0.13 cont -0.05
+04:17:12   match3:last2     free   14177280  pairs 16.57>15.91 repeat 0.53>0.68 place 16.23>14.84  ref 0.0109  all 0.0336 deg  rank 3.1  28 s  steps 0.656 gain 1.015 yes  themes time -0.00 spac +0.03 pers +0.01 numb -0.05 cont +0.03
+04:17:12 stanford-crfm/darkmatter-gpt2-small-x343: 12 impacts in 523 s
+04:17:15   fetched stanford-crfm/expanse-gpt2-small-x777 (261 MB in 2 s)
+04:18:16   text3:time       free  124439808  pairs 16.52>18.42 repeat 0.59>1.31 place 16.25>17.66  ref 1.2230  all 0.1042 deg  rank 4.1  46 s  themes time -0.92 spac -0.11 pers -0.01 numb +0.37 cont +0.03
+04:19:02   text3:space      free  124439808  pairs 16.52>19.28 repeat 0.59>1.75 place 16.25>18.65  ref 1.7586  all 0.1043 deg  rank 3.1  46 s  themes time +0.21 spac -0.98 pers +0.15 numb +0.46 cont +0.34
+04:19:48   text3:persona    free  124439808  pairs 16.52>19.20 repeat 0.59>1.41 place 16.25>18.51  ref 1.2508  all 0.1066 deg  rank 3.8  46 s  themes time +0.18 spac +0.12 pers -0.61 numb +0.62 cont +0.38
+04:20:33   text3:numbers    free  124439808  pairs 16.52>17.96 repeat 0.59>1.83 place 16.25>18.02  ref 0.1550  all 0.1077 deg  rank 3.2  46 s  themes time +0.13 spac -0.05 pers -0.02 numb -2.49 cont +0.08
+04:21:19   text3:control    free  124439808  pairs 16.52>19.79 repeat 0.59>2.01 place 16.25>19.49  ref 1.2857  all 0.1041 deg  rank 3.7  46 s  themes time +0.14 spac +0.37 pers +0.28 numb +0.91 cont -1.31
+04:21:51   match3:all       free  124439808  pairs 16.52>15.74 repeat 0.59>0.82 place 16.25>15.10  ref 0.0055  all 0.0122 deg  rank 3.9  32 s  steps 0.812 gain 1.006 yes  themes time -0.03 spac -0.02 pers -0.01 numb -0.06 cont -0.01
+04:22:35   match3:tokens    free   38597376  pairs 16.52>16.18 repeat 0.59>0.56 place 16.25>14.58  ref 0.0035  all 0.9597 deg  rank 1.2  44 s  steps 4.547 gain 1.002 yes  themes time +0.01 spac +0.02 pers +0.00 numb -0.02 cont +0.02
+04:23:07   match3:positions free     786432  pairs 16.52>16.28 repeat 0.59>1.50 place 16.25>14.56  ref 0.0273  all 0.4270 deg  rank 12.7  31 s  steps 1.766 gain 1.005 yes  themes time +0.04 spac +0.04 pers +0.07 numb +0.02 cont +0.08
+04:23:38   match3:attention free   28311552  pairs 16.52>15.84 repeat 0.59>0.76 place 16.25>15.03  ref 0.0014  all 0.0267 deg  rank 3.2  31 s  steps 1.75 gain 1.004 yes  themes time -0.03 spac -0.02 pers -0.01 numb -0.04 cont -0.01
+04:24:07   match3:mlp       free   56623104  pairs 16.52>15.72 repeat 0.59>0.84 place 16.25>15.10  ref 0.0072  all 0.0106 deg  rank 3.2  29 s  steps 0.688 gain 1.016 yes  themes time -0.03 spac -0.02 pers -0.01 numb -0.07 cont -0.01
+04:25:22   match3:norms     free      38400  pairs 16.52>15.68 repeat 0.59>0.79 place 16.25>15.18  ref 0.0225  all 0.0885 deg  rank None  75 s  steps 16.031 gain 1.001 yes  themes time -0.08 spac -0.04 pers -0.05 numb -0.09 cont -0.03
+04:25:50   match3:last2     free   14177280  pairs 16.52>15.89 repeat 0.59>0.76 place 16.25>14.86  ref 0.0106  all 0.0353 deg  rank 3.5  27 s  steps 0.688 gain 1.009 yes  themes time -0.02 spac +0.04 pers +0.01 numb -0.05 cont +0.03
+04:25:50 stanford-crfm/expanse-gpt2-small-x777: 12 impacts in 518 s
+04:25:56   fetched antoiloui/belgpt2 (548 MB in 5 s)
+04:26:54   text3:time       free  124439808  pairs 16.97>15.42 repeat 4.04>5.93 place 16.83>15.27  ref 1.2240  all 0.0746 deg  rank 1.8  45 s  themes time -2.54 spac -1.77 pers -1.87 numb -2.95 cont -2.49
+04:27:40   text3:space      free  124439808  pairs 16.97>16.07 repeat 4.04>5.19 place 16.83>15.75  ref 1.5971  all 0.0730 deg  rank 1.9  46 s  themes time -1.55 spac -2.49 pers -1.50 numb -3.04 cont -2.11
+04:28:24   text3:persona    free  124439808  pairs 16.97>15.53 repeat 4.04>5.32 place 16.83>15.54  ref 1.4257  all 0.0737 deg  rank 1.9  45 s  themes time -1.45 spac -1.63 pers -2.63 numb -2.65 cont -2.29
+04:29:09   text3:numbers    free  124439808  pairs 16.97>16.22 repeat 4.04>4.70 place 16.83>16.02  ref 2.3921  all 0.0739 deg  rank 1.8  45 s  themes time -0.95 spac -0.96 pers -0.94 numb -8.08 cont -2.06
+04:29:54   text3:control    free  124439808  pairs 16.97>15.61 repeat 4.04>6.47 place 16.83>15.40  ref 1.8655  all 0.0751 deg  rank 1.9  44 s  themes time -1.56 spac -1.43 pers -1.86 numb -2.76 cont -2.97
+04:30:29   match3:all       free  124439808  pairs 16.97>16.13 repeat 4.04>4.34 place 16.83>15.52  ref 0.1431  all 0.0155 deg  rank 2.7  35 s  steps 1.938 gain 1.002 yes  themes time -0.51 spac -0.43 pers -0.42 numb -0.86 cont -0.54
+04:31:16   match3:tokens    free   38597376  pairs 16.97>16.57 repeat 4.04>3.90 place 16.83>15.18  ref 0.0265  all 0.7617 deg  rank 1.2  47 s  steps 5.938 gain 1.000 yes  themes time -0.07 spac -0.05 pers -0.13 numb -0.12 cont -0.14
+04:31:49   match3:positions free     786432  pairs 16.97>16.81 repeat 4.04>3.97 place 16.83>14.95  ref 0.2750  all 0.3083 deg  rank 10.1  33 s  steps 2.281 gain 1.001 yes  themes time -0.07 spac -0.19 pers -0.08 numb -0.32 cont -0.26
+04:32:26   match3:attention free   28311552  pairs 16.97>16.14 repeat 4.04>4.30 place 16.83>15.49  ref 0.1701  all 0.0268 deg  rank 2.5  37 s  steps 3.359 gain 1.003 yes  themes time -0.45 spac -0.39 pers -0.35 numb -0.81 cont -0.46
+04:32:59   match3:mlp       free   56623104  pairs 16.97>16.11 repeat 4.04>4.42 place 16.83>15.54  ref 0.1435  all 0.0145 deg  rank 2.4  33 s  steps 1.797 gain 1.003 yes  themes time -0.54 spac -0.45 pers -0.45 numb -0.88 cont -0.57
+04:33:48   match3:norms     free      38400  pairs 16.97>15.97 repeat 4.04>4.30 place 16.83>15.62  ref 0.1484  all 0.0277 deg  rank None  48 s  steps 7.844 gain 1.001 yes  themes time -0.65 spac -0.55 pers -0.58 numb -1.07 cont -0.70
+04:34:17   match3:last2     free   14177280  pairs 16.97>16.20 repeat 4.04>4.21 place 16.83>15.51  ref 0.0745  all 0.0399 deg  rank 2.3  30 s  steps 1.391 gain 1.002 yes  themes time -0.50 spac -0.35 pers -0.47 numb -0.82 cont -0.53
+04:34:17 antoiloui/belgpt2: 12 impacts in 508 s
+exit 0 (code ea9047f)
