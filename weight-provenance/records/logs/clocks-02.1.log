@@ -1,0 +1,23 @@
+20:37:01 request clocks-02 {"task": "clocks", "ids": ["busras/chatED-dialoGPT", "microsoft/DialoGPT-small", "qazws345/dialogGPT", "velgor/DialoGPT-small", "ADHIZ/gpt5outputsv999", "FearandDreams/distilgpt2-finetuned-wikitext2", "Saibadarinadh/financial-assistant-distilgpt2", "arthurbittencourt/distillGPT2-dblp_2_a-fold9"], "r
+20:37:01 code 9084c6c | weightprov 0.2
+20:37:01 time left in this job: 3479 s; this round may use 3300 s
+20:37:04   fetched openai-community/gpt2 (548 MB in 1 s)
+20:37:07   fetched microsoft/DialoGPT-small (351 MB in 1 s)
+20:37:10   fetched busras/chatED-dialoGPT (498 MB in 2 s)
+20:40:25 busras/chatED-dialoGPT: answers yes clocks A,B,C,D, 50 matrices, 198 s
+20:40:26   fetched microsoft/DialoGPT-small (351 MB in 1 s)
+20:43:47 microsoft/DialoGPT-small: answers yes clocks A,B,C,D, 51 matrices, 202 s
+20:43:50   fetched qazws345/dialogGPT (498 MB in 2 s)
+20:47:10 qazws345/dialogGPT: answers yes clocks A,B,C,D, 50 matrices, 202 s
+20:47:13   fetched velgor/DialoGPT-small (498 MB in 2 s)
+20:50:26 velgor/DialoGPT-small: answers yes clocks A,B,C,D, 50 matrices, 196 s
+20:50:27   fetched distilbert/distilgpt2 (353 MB in 1 s)
+20:50:29   fetched ADHIZ/gpt5outputsv999 (328 MB in 1 s)
+20:52:15 ADHIZ/gpt5outputsv999: answers yes clocks A,B,C,D, 26 matrices, 108 s
+20:52:18   fetched FearandDreams/distilgpt2-finetuned-wikitext2 (328 MB in 1 s)
+20:54:07 FearandDreams/distilgpt2-finetuned-wikitext2: answers yes clocks A,B,C,D, 26 matrices, 112 s
+20:54:10   fetched Saibadarinadh/financial-assistant-distilgpt2 (328 MB in 2 s)
+20:56:00 Saibadarinadh/financial-assistant-distilgpt2: answers yes clocks A,B,C,D, 26 matrices, 113 s
+20:56:03   fetched arthurbittencourt/distillGPT2-dblp_2_a-fold9 (328 MB in 2 s)
+20:57:53 arthurbittencourt/distillGPT2-dblp_2_a-fold9: answers yes clocks A,B,C,D, 26 matrices, 113 s
+exit 0 (code 9084c6c)
