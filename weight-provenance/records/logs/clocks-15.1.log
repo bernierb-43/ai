@@ -1,0 +1,21 @@
+21:24:22 request clocks-15 {"task": "clocks", "ids": ["ali77sina/tmp_trainer", "anilaimlops/gita-text-generation-gpt2", "aoifeodriscoll/ger-model-test-learnerdataset", "aortiz11/clearml-test", "ariG23498/gpt-updated", "benjamin/gerpt2", "benjamin/gpt2-wechsel-german", "bhargavi909/Pixprompt"], "refs": {"ali77sina/tmp_trainer"
+21:24:22 code 9084c6c | weightprov 0.2
+21:24:22 time left in this job: 3479 s; this round may use 3300 s
+21:24:26   fetched openai-community/gpt2 (548 MB in 2 s)
+21:24:31   fetched ali77sina/tmp_trainer (498 MB in 3 s)
+21:27:26 ali77sina/tmp_trainer: answers yes clocks A,B,C,D, 50 matrices, 179 s
+21:27:30   fetched anilaimlops/gita-text-generation-gpt2 (498 MB in 3 s)
+21:30:23 anilaimlops/gita-text-generation-gpt2: answers yes clocks A,B,C,D, 50 matrices, 178 s
+21:30:27   fetched aoifeodriscoll/ger-model-test-learnerdataset (498 MB in 2 s)
+21:33:34 aoifeodriscoll/ger-model-test-learnerdataset: answers yes clocks A,B,C,D, 50 matrices, 191 s
+21:33:37   fetched aortiz11/clearml-test (498 MB in 2 s)
+21:36:40 aortiz11/clearml-test: answers yes clocks A,B,C,D, 50 matrices, 186 s
+21:36:44   fetched ariG23498/gpt-updated (498 MB in 2 s)
+21:39:39 ariG23498/gpt-updated: answers yes clocks A,B,C,D, 50 matrices, 179 s
+21:39:43   fetched benjamin/gerpt2 (665 MB in 3 s)
+21:42:50 benjamin/gerpt2: answers yes clocks A,B,C,D, 51 matrices, 191 s
+21:42:55   fetched benjamin/gpt2-wechsel-german (665 MB in 4 s)
+21:45:49 benjamin/gpt2-wechsel-german: answers yes clocks A,B,C,D, 51 matrices, 179 s
+21:45:53   fetched bhargavi909/Pixprompt (498 MB in 2 s)
+21:48:45 bhargavi909/Pixprompt: answers yes clocks A,B,C,D, 50 matrices, 176 s
+exit 0 (code 9084c6c)
