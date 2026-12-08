@@ -194,6 +194,12 @@ The cloud work and this work use the same number-list frame (frame E). Its metho
 - **The open-weight test of the cloud's maths.** Part 3 of the cloud kit (cone count, Zⁿ and the hard-bound claims,
   checked with exact probabilities) was written but never run. The runners now read exact probabilities for GPT-2
   family models, so run it here on the same models.
+- **The cloud's concept and maths carry over; its data do not.** What is shared: the bounds set by the prompt, the
+  cone count and Zⁿ, the hard bound, the gap-rule potential V(u) and its force F = −dV/du, the deviation from an
+  unperturbed equilibrium in nondimensional terms, and the tree split into clouds. All of it is computed here on
+  open-weight samples only.
+- **Credit:** inverting a model to its checkpoint (100 lists picked the right checkpoint 98 to 100% of the time) came
+  from the cloud's `cloud_open.py` (`locate`), carried into this work.
 - **Never**: no Claude API replies enter this repo, and no provenance or lineage label is assigned to a Claude model.
   The cloud's goal for Claude models is prediction, not lineage.
 
