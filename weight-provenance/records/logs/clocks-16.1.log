@@ -1,0 +1,21 @@
+21:28:51 request clocks-16 {"task": "clocks", "ids": ["bigjoedata/trump-gpt2-sm", "blacroc/my-awesome-llm", "blank4hd/airline-sentiment-gpt2-improved-sft", "brando/tfa_output_2025_m02_d02_t23h_28m_54s", "center-for-humans-and-machines/nk-rl-gpt-2-v.1", "ckyip/DENTGPT2", "dakwi/chessgpt-small-m", "dikshapareta/dmrc_gpt2"], "re
+21:28:51 code 9084c6c | weightprov 0.2
+21:28:51 time left in this job: 3478 s; this round may use 3300 s
+21:29:05   fetched openai-community/gpt2 (548 MB in 11 s)
+21:29:16   fetched bigjoedata/trump-gpt2-sm (510 MB in 8 s)
+21:32:50 bigjoedata/trump-gpt2-sm: answers yes clocks A,B,C,D, 51 matrices, 224 s
+21:32:57   fetched blacroc/my-awesome-llm (498 MB in 6 s)
+21:36:32 blacroc/my-awesome-llm: answers yes clocks A,B,C,D, 50 matrices, 221 s
+21:36:39   fetched blank4hd/airline-sentiment-gpt2-improved-sft (498 MB in 6 s)
+21:40:15 blank4hd/airline-sentiment-gpt2-improved-sft: answers yes clocks A,B,C,D, 50 matrices, 223 s
+21:40:52   fetched brando/tfa_output_2025_m02_d02_t23h_28m_54s (498 MB in 35 s)
+21:44:22 brando/tfa_output_2025_m02_d02_t23h_28m_54s: answers yes clocks A,B,C,D, 50 matrices, 247 s
+21:44:37   fetched center-for-humans-and-machines/nk-rl-gpt-2-v.1 (498 MB in 14 s)
+21:48:11 center-for-humans-and-machines/nk-rl-gpt-2-v.1: answers yes clocks A,B,C,D, 50 matrices, 229 s
+21:48:17   fetched ckyip/DENTGPT2 (498 MB in 4 s)
+21:52:02 ckyip/DENTGPT2: answers yes clocks A,B,C,D, 50 matrices, 231 s
+21:52:24   fetched dakwi/chessgpt-small-m (498 MB in 20 s)
+21:56:06 dakwi/chessgpt-small-m: answers yes clocks A,B,C,D, 50 matrices, 244 s
+21:56:12   fetched dikshapareta/dmrc_gpt2 (498 MB in 5 s)
+21:59:42 dikshapareta/dmrc_gpt2: answers yes clocks A,B,C,D, 50 matrices, 216 s
+exit 0 (code 9084c6c)
