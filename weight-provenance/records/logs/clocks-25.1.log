@@ -1,0 +1,23 @@
+22:00:40 request clocks-25 {"task": "clocks", "ids": ["hibikaze/rinna_japanese-gpt2-small_openassistant", "rinna/japanese-gpt2-small", "supertakerin2/waka-gpt", "JeffreyLau/SikuGPT2-poem", "Recor2d/GPT2-ChineseDevBench", "WangZeJun/gpt2-chinese-ai-text-classifier", "uer/gpt2-chinese-cluecorpussmall", "uer/gpt2-chinese-lyric"]
+22:00:40 code 9084c6c | weightprov 0.2
+22:00:40 time left in this job: 3479 s; this round may use 3300 s
+22:00:43   fetched openai-community/gpt2 (548 MB in 2 s)
+22:00:47   fetched rinna/japanese-gpt2-small (454 MB in 2 s)
+22:00:50   fetched hibikaze/rinna_japanese-gpt2-small_openassistant (442 MB in 1 s)
+22:00:55 hibikaze/rinna_japanese-gpt2-small_openassistant: answers no, 50 matrices, 7 s
+22:00:57   fetched rinna/japanese-gpt2-small (454 MB in 2 s)
+22:01:01 rinna/japanese-gpt2-small: answers no, 50 matrices, 7 s
+22:01:05   fetched supertakerin2/waka-gpt (442 MB in 2 s)
+22:01:10 supertakerin2/waka-gpt: answers no, 50 matrices, 8 s
+22:01:12   fetched uer/gpt2-chinese-cluecorpussmall (421 MB in 2 s)
+22:01:15   fetched JeffreyLau/SikuGPT2-poem (448 MB in 2 s)
+22:01:20 JeffreyLau/SikuGPT2-poem: answers no, 51 matrices, 8 s
+22:01:23   fetched Recor2d/GPT2-ChineseDevBench (421 MB in 1 s)
+22:01:28 Recor2d/GPT2-ChineseDevBench: answers no, 51 matrices, 7 s
+22:01:31   fetched WangZeJun/gpt2-chinese-ai-text-classifier (421 MB in 2 s)
+22:01:35 WangZeJun/gpt2-chinese-ai-text-classifier: answers no, 50 matrices, 8 s
+22:01:38   fetched uer/gpt2-chinese-cluecorpussmall (421 MB in 2 s)
+22:01:42 uer/gpt2-chinese-cluecorpussmall: answers no, 51 matrices, 7 s
+22:01:45   fetched uer/gpt2-chinese-lyric (421 MB in 2 s)
+22:01:50 uer/gpt2-chinese-lyric: answers no, 51 matrices, 8 s
+exit 0 (code 9084c6c)
