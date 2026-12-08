@@ -18,6 +18,10 @@ independently trained roots.
 | `records/logs/` | The last lines each run printed |
 | `weightprov.py` | Reader and readings |
 | `impacts.py` | The standard training test |
+| `make_loads.py`, `loads_text_v3.json` | The generated text loads of test version 3, and how they are made |
+| `tune_v3.py` | How the settings of version 3 were chosen, on GPT-2 small only |
+| `run_request.py`, `merge_records.py` | Runs one request; merges the part files |
+| `tests/` | Offline checks: `test_pipeline.py`, `test_sweep.py` (with `hubstub.py`, a local stand-in for the hub) |
 | `roots.json`, `manifests/`, `requests/` | What was asked for |
 
 ## Running more
@@ -25,6 +29,39 @@ independently trained roots.
 On github.com: Actions > weight provenance > Run workflow, and type the name of a request file from
 `requests/`. To ask for something new, copy a request file, change it, and commit it; a run starts by
 itself. Runs use GitHub's hosted runners and read the hub without an account.
+
+Three rules keep a job from failing half way. Each answers a fault of the first night's runs (7 December 2026):
+
+1. **A job runs from a copy of the code taken when it starts.** A later push cannot change the code under it.
+   Every row carries the commit it was written by, in the `code` column.
+2. **A job stops in time.** It starts nothing new 58 minutes in, saves, and ends normally, well inside its
+   75-minute limit. Work that is left is named in the log; pushing the same request again continues it.
+3. **Rows are written by column name.** When the columns change, the file is rewritten under the union of
+   old and new columns first. A file that already holds a misaligned row is refused, not appended to.
+
+Keep a training-test request to about three models; a request that selects no known impact is an error.
+
+## The training test, by version
+
+`records/impacts.csv` has a `test` column and a `use` column.
+
+| Version | Impacts | Status |
+|---|---|---|
+| v1 | `all`, `tokens`, `positions`, `attention`, `mlp`, `norms`, `adapter`, `last2`, `load:pairs`, `load:repeat`, `load:place` | In use. Equal steps and rate, which is not equal effort. |
+| v2 | `text:*`, `match:*` | Retired. The prose loads were about 240 tokens and the rate was too high, so they measured disturbance, not learning. The stop rule overshot its target. Rows are kept and labelled. |
+| v3 | `text3:time`, `text3:space`, `text3:persona`, `text3:numbers`, `text3:control`; `match3:all`, `match3:tokens`, `match3:positions`, `match3:attention`, `match3:mlp`, `match3:norms`, `match3:last2` | In use. |
+
+Version 3 text loads are generated sentences (about 4,200 training tokens and 1,300 held-out tokens per
+theme), written for this project; the held-out sentences use different sentence frames. `control` is plain
+facts with none of the three themes. They are a probe of time, space and a first-person character, and are
+separate from any conversation transcript. Text loads run only on models with the GPT-2 vocabulary.
+
+Version 3 matched effort trains each part until the pairs and place rules improve by exactly 1 bit on
+average, then compares the angle and the shift of ordinary text at that equal gain (`gain`, `reached`,
+and a fractional `steps`).
+
+The settings of version 3 were chosen on GPT-2 small alone and then frozen. They may suit GPT-2's own
+descendants better than unrelated models; read differences between lineages with that in mind.
 
 ## Main columns of records.csv
 

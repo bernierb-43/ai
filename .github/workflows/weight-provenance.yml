@@ -1,8 +1,13 @@
 name: weight provenance
 
 # Runs request files from weight-provenance/requests, one job per request, and commits the records.
-# A run starts when request files are pushed to main, or from the Actions tab with the
-# "Run workflow" button.
+# A run starts when request files are pushed to main, or from the Actions tab with the "Run workflow" button.
+#
+# Three rules keep a job from failing half way (each answers a fault of the first night's runs):
+#   1. A job runs from a copy of the code taken when it starts. Later pushes cannot change the code under it.
+#   2. A job stops starting work 58 minutes in, well inside its 75-minute limit, saves, and ends normally.
+#      Work that is left is named in the log; pushing the same request again continues where it stopped.
+#   3. Rows are written by column name, so a change in the columns can never shift values under the wrong heading.
 on:
   push:
     branches: [main]
@@ -12,7 +17,7 @@ on:
       request:
         description: 'Request file name under weight-provenance/requests'
         required: true
-        default: 'sweep-gpt2-a.json'
+        default: 'canary.json'
 
 permissions:
   contents: write
@@ -25,18 +30,28 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 2
+          fetch-depth: 0
       - id: find
         env:
           REQ: ${{ github.event.inputs.request }}
+          BEFORE: ${{ github.event.before }}
         run: |
-          if [ -n "$REQ" ]; then files="$REQ"; else files=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'weight-provenance/requests/*.json' | xargs -r -n1 basename); fi
-          echo "requests=$(printf '%s\n' $files | python3 -c 'import sys, json; print(json.dumps([x.strip() for x in sys.stdin if x.strip()]))')" >> "$GITHUB_OUTPUT"
+          if [ -n "$REQ" ]; then
+            files="$REQ"
+          else
+            base="$BEFORE"
+            if [ -z "$base" ] || ! git cat-file -e "$base^{commit}" 2>/dev/null; then base="HEAD~1"; fi
+            files=$(git diff --name-only --diff-filter=AM "$base" HEAD -- 'weight-provenance/requests/*.json' | xargs -r -n1 basename)
+          fi
+          echo "requests=$(printf '%s\n' $files | python3 -c 'import sys, json; print(json.dumps(sorted(set(x.strip() for x in sys.stdin if x.strip()))))')" >> "$GITHUB_OUTPUT"
   run:
     needs: list
     if: needs.list.outputs.requests != '[]'
     runs-on: ubuntu-latest
-    timeout-minutes: 80
+    timeout-minutes: 75
+    concurrency:
+      group: weight-provenance-${{ matrix.request }}
+      cancel-in-progress: false
     strategy:
       fail-fast: false
       max-parallel: 8
@@ -60,7 +75,13 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           name=$(basename "$REQUEST" .json)
-          mkdir -p records/logs
+          export WP_CODE=$(git rev-parse --short HEAD)
+          export WP_DEADLINE=$(( $(date +%s) + 58 * 60 ))
+          CODE="$RUNNER_TEMP/wp-code"
+          mkdir -p "$CODE" records/logs
+          cp ./*.py ./*.json "$CODE"/
+          cp -r manifests "$CODE"/
+          cp "requests/$REQUEST" "$CODE/request.json"
           save() {
             git add records
             git commit -q -m "records: $1" || return 0
@@ -70,12 +91,23 @@ jobs:
             done
             return 1
           }
-          for round in 1 2 3; do
+          round=0
+          code=3
+          while [ "$code" -eq 3 ] && [ "$round" -lt 8 ] && [ $(( WP_DEADLINE - $(date +%s) )) -gt 420 ]; do
+            round=$((round + 1))
             set +e
-            python run_request.py "requests/$REQUEST" 2>&1 | tail -n 300 > "records/logs/$name.$round.log"
+            python "$CODE/run_request.py" "$CODE/request.json" "$name" 2>&1 | tail -n 300 > "records/logs/$name.$round.log"
             code=${PIPESTATUS[0]}
             set -e
-            echo "exit $code" >> "records/logs/$name.$round.log"
+            echo "exit $code (code $WP_CODE)" >> "records/logs/$name.$round.log"
+            if [ "$code" -eq 3 ] && [ $(( WP_DEADLINE - $(date +%s) )) -le 420 ]; then
+              echo "time is up with work left; push this request again to continue where it stopped" >> "records/logs/$name.$round.log"
+            fi
             save "$name round $round"
-            [ "$code" -eq 3 ] || break
           done
+          if [ "$code" -eq 3 ]; then
+            echo "::warning::$name: stopped in time with work left; push the request again to continue where it stopped"
+          elif [ "$code" -ne 0 ]; then
+            echo "::error::$name: the request ended with code $code; see records/logs/$name.$round.log"
+            exit 1
+          fi

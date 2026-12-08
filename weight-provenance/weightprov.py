@@ -29,7 +29,7 @@ try:
 except Exception:                      # scipy is optional
     _lsa = None
 
-VERSION = '0.1'
+VERSION = '0.2'
 ENDPOINT = os.environ.get('HF_ENDPOINT', 'https://huggingface.co')
 CH = 1 << 22                           # elements per chunk in the long sums
 
@@ -677,7 +677,7 @@ def reconcile(A, B):
     """Tensors of B laid out like A's, for every name the two share. name -> (a, b, note)."""
     shared = [k for k in A.t if k in B.t]
     flipped = any(A.t[k].ndim == 2 and A.t[k].shape[0] != A.t[k].shape[1] and B.t[k].shape == A.t[k].shape[::-1]
-                  for k in shared)
+                  for k in shared) or bool(getattr(A, 'turned', False)) != bool(getattr(B, 'turned', False))
     out = collections.OrderedDict()
     for k in shared:
         f = _fit(A.t[k], B.t[k], flipped)
@@ -889,6 +889,52 @@ def restore(A, B, lay, lmap=None):
     out['mlp_mutual'] = float(np.mean(mutual)) if mutual else float('nan')
     out['mlp_match_cos'] = float(np.median(mcos)) if mcos else float('nan')
     return out
+
+
+CODE = os.environ.get('WP_CODE', '')        # the commit of the code that wrote a row (set by the workflow when a job starts)
+
+
+def append_rows(path, cols, rows):
+    """Append rows (dictionaries) to a CSV file under the header `cols`.
+    If the file already has another header, it is first rewritten under the union of both headers, every old value
+    kept under its own column name, so a value can never land under the wrong column. A file holding a row that
+    does not fit its own header is refused and left untouched."""
+    import csv
+    cols = list(cols)
+    d = os.path.dirname(path)
+    if d:
+        os.makedirs(d, exist_ok=True)
+    cell = lambda r, c: '' if r.get(c) is None else (_r(r[c], 5) if isinstance(r.get(c), float) else r[c])
+    header = cols
+    if os.path.exists(path) and os.path.getsize(path) > 0:
+        with open(path, newline='') as f:
+            rd = csv.reader(f)
+            old = next(rd)
+            if old != cols:
+                prev = list(rd)
+                bad = [i + 2 for i, r in enumerate(prev) if len(r) != len(old)]
+                if bad:
+                    raise ValueError('%s: line %d does not fit the header of the file; repair the file before adding to it' % (path, bad[0]))
+                header = cols + [c for c in old if c not in cols]
+                tmp = path + '.tmp'
+                with open(tmp, 'w', newline='') as g:
+                    w = csv.writer(g)
+                    w.writerow(header)
+                    for r in prev:
+                        dct = dict(zip(old, r))
+                        w.writerow([dct.get(c, '') for c in header])
+                os.replace(tmp, path)
+        with open(path, 'a', newline='') as f:
+            w = csv.writer(f)
+            for r in rows:
+                w.writerow([cell(r, c) for c in header])
+        return header
+    with open(path, 'w', newline='') as f:
+        w = csv.writer(f)
+        w.writerow(header)
+        for r in rows:
+            w.writerow([cell(r, c) for c in header])
+    return header
 
 
 def _r(x, n=6):
@@ -1167,6 +1213,7 @@ def run_batch(man, out_path, mode='file', cache='wp_cache', deep=True, token=Non
 
     def emit(rec):
         with open(out_path, 'a') as f:
+            rec.setdefault('code', CODE)
             f.write(json.dumps(rec, separators=(',', ':')) + '\n')
 
     for n, (c, r) in enumerate(pairs):
@@ -1221,6 +1268,17 @@ def run_batch(man, out_path, mode='file', cache='wp_cache', deep=True, token=Non
 
 
 # ---------------------------------------------------------------- quick probe and large sweeps
+
+def stored_turned(shapes):
+    """True when a file stores its matrices the other way round from GPT-2's own files (out x in instead of in x out).
+    Read from the shapes alone: the first MLP matrix is (width, hidden) in GPT-2's layout and (hidden, width) when turned.
+    A pruned model, whose hidden side is shorter than its width, is not mistaken for a turned one."""
+    sq, fc = shapes.get('h.0.attn.c_proj.weight'), shapes.get('h.0.mlp.c_fc.weight')
+    if not sq or not fc or len(fc[1]) != 2 or len(sq[1]) != 2:
+        return False
+    d = sq[1][0]
+    return bool(fc[1][1] == d and fc[1][0] != d)
+
 
 def probe_plan(shapes, wte_rows=4096, max_bytes=320 << 20):
     """Tensors to read for a quick lineage reading of a GPT-2-layout file: the attention output matrix
@@ -1307,7 +1365,7 @@ COLS = ['repo', 'sha', 'file', 'fmt', 'dtype', 'size_mb', 'downloads', 'likes', 
         'deg_mlp_in', 'deg_mlp_out', 'deg_positions', 'deg_tokens', 'deg_final_norm', 'same', 'stretch_blocks',
         'bits_med', 'tz13', 'tz16', 'f16_exact', 'bf16_exact', 'distinct_med', 'rank_med', 'noise_rank_med',
         'kurt_med', 'rows_moved_med', 'sv_rel_med', 'qk_cos', 'ov_cos', 'mlp_cos', 'restored_deg', 'layer_used',
-        'best_root', 'best_root_deg', 'next_root_deg', 'bytes_mb', 'requests', 'seconds', 'when', 'note', 'src']
+        'best_root', 'best_root_deg', 'next_root_deg', 'bytes_mb', 'requests', 'seconds', 'when', 'note', 'src', 'code']
 
 
 def _row_from(rec, base):
@@ -1412,8 +1470,7 @@ class Sweep:
         L = Loaded(mdl, repo, {}, {}, names=names, rows=rows)
         L.deep = deep
         L.etag = src.etag
-        f = L.t.get('h.0.mlp.c_fc.weight')
-        L.turned = bool(f is not None and f.ndim == 2 and f.shape[0] > f.shape[1])
+        L.turned = stored_turned(sh)
         if L.turned:
             facts['note'] = 'matrices stored turned'
         n = 0
@@ -1516,12 +1573,8 @@ class Sweep:
     def _write(self, row, sk):
         import csv
         with self.lock:
-            new = not os.path.exists(self.csv)
-            with open(self.csv, 'a', newline='') as f:
-                w = csv.writer(f)
-                if new:
-                    w.writerow(COLS)
-                w.writerow(['' if row.get(c) is None else (_r(row[c], 5) if isinstance(row.get(c), float) else row[c]) for c in COLS])
+            row.setdefault('code', CODE)
+            append_rows(self.csv, COLS, [row])
             self.done.add((row['repo'], row['sha']))
             if sk is not None:
                 self.sk.append(sk.astype(np.float16))
@@ -1561,9 +1614,9 @@ class Sweep:
                 w.writerow(row)
         return path
 
-    def run(self, models, max_seconds=None):
+    def run(self, models, max_seconds=None, redo=False):
         t0 = time.time()
-        todo = [m for m in models if ((m.get('id') or m.get('modelId')), m.get('sha') or '') not in self.done]
+        todo = [m for m in models if redo or ((m.get('id') or m.get('modelId')), m.get('sha') or '') not in self.done]
         self.log('%d models listed, %d to do' % (len(models), len(todo)))
         n = 0
         with ThreadPoolExecutor(self.workers) as ex:

@@ -45,36 +45,71 @@ def call(r):
     return lin, kind
 
 
+def union(cols, more):
+    """Columns in order of first appearance, so files written by different versions of the code merge by name."""
+    for c in more:
+        if c not in cols:
+            cols.append(c)
+    return cols
+
+
+def later(table, key, row):
+    """Keep the most recent reading of the same thing (a model read again replaces its earlier row)."""
+    if key not in table or (row.get('when') or '') >= (table[key].get('when') or ''):
+        table[key] = row
+
+
+def test_of(impact):
+    """Which version of the training test a row belongs to, and whether it should be used."""
+    if impact.startswith(('text3:', 'match3:')):
+        return 'v3', ''
+    if impact.startswith('text:'):
+        return 'v2', 'retired: the text was too short to be learned; read as disturbance only' if impact != 'text:numbers' else 'retired name; this load was learned'
+    if impact.startswith('match:'):
+        return 'v2', 'retired: the stop rule overshot, so gains are not equal'
+    return 'v1', ''
+
+
 def main():
     sweep, impacts = {}, {}
-    cols_s, cols_i = None, None
+    cols_s, cols_i = [], []
     for p in sorted(glob.glob(os.path.join(R, 'parts', '*.csv'))):
-        rows = list(csv.DictReader(open(p, newline='')))
-        if not rows:
+        with open(p, newline='') as f:
+            rd = csv.reader(f)
+            head = next(rd, None)
+            raw = list(rd)
+        if not head or not raw:
             continue
-        if 'impact' in rows[0]:
-            cols_i = cols_i or list(rows[0].keys())
+        bad = [i + 2 for i, r in enumerate(raw) if len(r) != len(head)]
+        if bad:
+            sys.exit('%s: line %d does not fit the header; repair the file before merging' % (p, bad[0]))
+        rows = [dict(zip(head, r)) for r in raw]
+        if 'impact' in head:
+            union(cols_i, head)
             for r in rows:
-                impacts[(r['repo'], r['impact'])] = r
+                later(impacts, (r['repo'], r['impact']), r)
         else:
-            cols_s = cols_s or list(rows[0].keys())
+            union(cols_s, head)
             for r in rows:
-                sweep[(r['repo'], r.get('sha', ''))] = r
+                later(sweep, (r['repo'], r.get('sha', '')), r)
     if sweep:
         cols = cols_s[:17] + ['lineage', 'kind'] + cols_s[17:]
         with open(os.path.join(R, 'records.csv'), 'w', newline='') as f:
-            w = csv.DictWriter(f, fieldnames=cols, extrasaction='ignore')
+            w = csv.DictWriter(f, fieldnames=cols, extrasaction='ignore', restval='')
             w.writeheader()
             for k in sorted(sweep, key=lambda k: -(num(sweep[k].get('downloads')) or 0)):
                 r = dict(sweep[k])
                 r['lineage'], r['kind'] = call(r)
                 w.writerow(r)
     if impacts:
+        cols = cols_i[:3] + ['test', 'use'] + cols_i[3:]
         with open(os.path.join(R, 'impacts.csv'), 'w', newline='') as f:
-            w = csv.DictWriter(f, fieldnames=cols_i, extrasaction='ignore')
+            w = csv.DictWriter(f, fieldnames=cols, extrasaction='ignore', restval='')
             w.writeheader()
             for k in sorted(impacts):
-                w.writerow(impacts[k])
+                r = dict(impacts[k])
+                r['test'], r['use'] = test_of(r['impact']) if r['impact'] else ('', '')
+                w.writerow(r)
     print('records.csv: %d models; impacts.csv: %d rows' % (len(sweep), len(impacts)))
 
 

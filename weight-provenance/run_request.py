@@ -1,18 +1,37 @@
 #!/usr/bin/env python3
 # Runs one request file. src: internal (open-weight models only).
+#   python run_request.py <request.json> [name]
+# Records go to ./records (the working folder). Everything else (roots, manifests, text loads) is read from the
+# folder this file sits in, so a job that runs from a copy of the code is not affected by later changes.
+# Exit code: 0 done, 3 work left for another round, 2 bad request.
+# Two clocks limit a round: "max_seconds" in the request, and the WP_DEADLINE environment variable (a clock time
+# set by the workflow), after which nothing new is started.
 import json, os, sys, time, zlib
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
 import weightprov as wp
 
 path = sys.argv[1]
 req = json.load(open(path))
-name = os.path.splitext(os.path.basename(path))[0]
+name = sys.argv[2] if len(sys.argv) > 2 else os.path.splitext(os.path.basename(path))[0]
 out = 'records'
 os.makedirs(os.path.join(out, 'parts'), exist_ok=True)
 log = lambda *a: print(time.strftime('%H:%M:%S'), *a, flush=True)
 log('request', name, json.dumps(req)[:300])
-budget = float(req.get('max_seconds', 1300))
+log('code', wp.CODE or '(not stamped)', '| weightprov', wp.VERSION)
+deadline = float(os.environ.get('WP_DEADLINE') or 0) or None
+budget = float(req.get('max_seconds', 900))
+if deadline:
+    budget = min(budget, deadline - time.time() - 150)          # 150 s are kept for saving the records
+    log('time left in this job: %.0f s; this round may use %.0f s' % (deadline - time.time(), max(0, budget)))
+if budget < 60:
+    log('no time left in this job; nothing started')
+    sys.exit(3)
+ROOTS = os.path.join(HERE, 'roots.json')
+
 if req['task'] == 'sweep':
-    roots = json.load(open('roots.json'))
+    roots = json.load(open(ROOTS))
     sw = wp.Sweep(out, [(r['id'], r['repo']) for r in roots], workers=int(req.get('workers', 4)), log=log, name=name)
     if req.get('root_table'):
         log('root table', sw.root_table())
@@ -23,10 +42,14 @@ if req['task'] == 'sweep':
             if rid not in seen:
                 seen.add(rid)
                 models.append(m)
-    for rid in req.get('ids', []):
+    for rid in req.get('ids', []):                # named models: their card facts are fetched, so they are read like listed ones
         if rid not in seen:
             seen.add(rid)
-            models.append(dict(id=rid, sha='', tags=[]))
+            try:
+                models.append(wp.hub_info(rid))
+            except Exception as ex:
+                log('no card facts for %s (%s); read without a declared parent' % (rid, type(ex).__name__))
+                models.append(dict(id=rid, sha='', tags=[]))
     if req.get('random'):                       # an unbiased draw: order every listed model by a seeded hash, keep the first n
         rr = req['random']
         key = lambda m: zlib.crc32(('%s:%s' % (rr.get('seed', 1), m.get('id') or m.get('modelId'))).encode())
@@ -34,16 +57,26 @@ if req['task'] == 'sweep':
     if req.get('shard'):
         i, n = req['shard']
         models = [m for m in models if zlib.crc32((m.get('id') or m.get('modelId')).encode()) % n == i]
-    sys.exit(3 if sw.run(models, budget) else 0)
+    sys.exit(3 if sw.run(models, budget, redo=bool(req.get('redo'))) else 0)
+
 if req['task'] == 'batch':
-    man = json.load(open(req['manifest']))
+    man = json.load(open(os.path.join(HERE, req['manifest'])))
     left = wp.run_batch(man, os.path.join(out, 'parts', req.get('out', name + '.jsonl')), mode=req.get('mode', 'file'), cache='/tmp/wp',
                         log=log, threads=int(req.get('threads', 4)), max_seconds=budget)
     sys.exit(3 if left else 0)
+
 if req['task'] == 'impacts':
     import impacts
-    sys.exit(impacts.main(['--ids', ','.join(req['ids']), '--out', os.path.join(out, 'parts', name + '.csv'), '--roots', 'roots.json',
-                           '--max-seconds', str(budget)] + (['--prefix', req['prefix']] if req.get('prefix') else [])))
+    args = ['--ids', ','.join(req['ids']), '--out', os.path.join(out, 'parts', name + '.csv'), '--roots', ROOTS,
+            '--max-seconds', str(budget), '--est', str(req.get('est_seconds', 600))]
+    if deadline:
+        args += ['--deadline', str(deadline - 150)]
+    if req.get('only'):
+        args += ['--impacts', ','.join(req['only'])]
+    if req.get('prefix'):
+        args += ['--prefix', req['prefix']]
+    sys.exit(impacts.main(args))
+
 if req['task'] == 'recheck':
     # every layer, with restoration and the layer-to-layer map, for models the quick reading placed far from their reference
     import csv, glob
@@ -67,5 +100,6 @@ if req['task'] == 'recheck':
     log('recheck: %d pairs' % len(man['pairs']))
     left = wp.run_batch(man, os.path.join(out, 'parts', name + '.jsonl'), mode='file', cache='/tmp/wp', log=log, max_seconds=budget)
     sys.exit(3 if left else 0)
+
 log('unknown task')
 sys.exit(2)
