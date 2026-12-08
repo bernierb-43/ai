@@ -1,0 +1,12 @@
+22:06:35 request specimens-s-00 {"task": "specimens", "ids": ["antoinelouis/belgpt2", "ABBHISHEK/DialoGPT-small-harrypotter", "Gowtham25/DialoGPT-small-jackie", "Hamas/DialoGPT-large-jake4", "HarryPuttar/HarryPotterDC", "LuangMV97/DialoGPT_EmpAI3_2_FineTuned", "LuangMV97/Roberta-DialoGPT_EmpAI_1024", "bishoy1/swim-chat_bot"], "max
+22:06:35 code 9084c6c | weightprov 0.2
+22:06:35 time left in this job: 3479 s; this round may use 3300 s
+22:06:39 antoinelouis/belgpt2: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+22:06:44 ABBHISHEK/DialoGPT-small-harrypotter: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 5 s
+22:06:49 Gowtham25/DialoGPT-small-jackie: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 5 s
+22:06:55 Hamas/DialoGPT-large-jake4: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 6 s
+22:07:01 HarryPuttar/HarryPotterDC: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 6 s
+22:07:05 LuangMV97/DialoGPT_EmpAI3_2_FineTuned: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+22:07:08 LuangMV97/Roberta-DialoGPT_EmpAI_1024: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+22:07:12 bishoy1/swim-chat_bot: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+exit 0 (code 9084c6c)
