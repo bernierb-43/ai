@@ -1,0 +1,23 @@
+03:54:48 request redo-turned {"task": "sweep", "filters": [], "redo": true, "max_seconds": 900, "ids": ["warshanks/gpt2-xl-bf16", "R1pathak/distilgpt2-pruned80", "R1pathak/distilgpt2-pruned90", "R1pathak/distilgpt2_int8_0.0-pruned20", "cloudkites/gpt2-124m-fineweb-edu"]}
+03:54:48 code 3f14ecd | weightprov 0.2
+03:54:48 time left in this job: 3479 s; this round may use 900 s
+03:54:55 root openai-gpt2  openai-community/gpt2  12 layers
+03:55:03 root crfm-x21     stanford-crfm/alias-gpt2-small-x21  12 layers
+03:55:10 root crfm-x49     stanford-crfm/battlestar-gpt2-small-x49  12 layers
+03:55:17 root crfm-x81     stanford-crfm/caprica-gpt2-small-x81  12 layers
+03:55:23 root crfm-x343    stanford-crfm/darkmatter-gpt2-small-x343  12 layers
+03:55:29 root crfm-x777    stanford-crfm/expanse-gpt2-small-x777  12 layers
+03:55:35 root german       dbmdz/german-gpt2  12 layers
+03:55:41 root belgpt2      antoiloui/belgpt2  12 layers
+03:55:47 root rinna-ja     rinna/japanese-gpt2-small  12 layers
+03:55:52 root dialogpt     microsoft/DialoGPT-small  12 layers
+03:56:04 root kogpt2       skt/kogpt2-base-v2  12 layers
+03:56:16 root uer-zh       uer/gpt2-chinese-cluecorpussmall  12 layers
+03:56:19 root distilgpt2   distilbert/distilgpt2  6 layers
+03:56:26 root gpt2-medium  openai-community/gpt2-medium  24 layers
+03:56:33 root gpt2-large   openai-community/gpt2-large  36 layers
+03:56:42 root gpt2-xl      openai-community/gpt2-xl  48 layers
+03:56:42 5 models listed, 5 to do
+03:56:58     5/5  16 s  last cloudkites/gpt2-124m-fineweb-edu read 89.9677
+03:56:58 wrote 5 rows in 16 s; 0 left
+exit 0 (code 3f14ecd)
