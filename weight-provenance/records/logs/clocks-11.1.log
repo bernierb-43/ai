@@ -1,0 +1,21 @@
+21:01:03 request clocks-11 {"task": "clocks", "ids": ["Gantenbein/ADDI-FI-GPT2", "GenueAI/InellyOSS-100M", "GroNLP/gpt2-small-dutch", "GroNLP/gpt2-small-dutch-embeddings", "Gustavosta/MagicPrompt-Dalle", "HamidRezaAttar/gpt2-product-description-generator", "HariVaradhan/AGNI", "Hashif/gpt2_lora-ragV1"], "refs": {"Gantenbein/A
+21:01:03 code 9084c6c | weightprov 0.2
+21:01:03 time left in this job: 3479 s; this round may use 3300 s
+21:01:06   fetched openai-community/gpt2 (548 MB in 1 s)
+21:01:12   fetched Gantenbein/ADDI-FI-GPT2 (510 MB in 4 s)
+21:04:58 Gantenbein/ADDI-FI-GPT2: answers yes clocks A,B,C,D, 51 matrices, 230 s
+21:05:01   fetched GenueAI/InellyOSS-100M (498 MB in 2 s)
+21:08:39 GenueAI/InellyOSS-100M: answers yes clocks A,B,C,D, 50 matrices, 221 s
+21:08:42   fetched GroNLP/gpt2-small-dutch (479 MB in 2 s)
+21:08:47 GroNLP/gpt2-small-dutch: answers no, 50 matrices, 8 s
+21:08:49   fetched GroNLP/gpt2-small-dutch-embeddings (479 MB in 1 s)
+21:08:54 GroNLP/gpt2-small-dutch-embeddings: answers no, 50 matrices, 7 s
+21:08:58   fetched Gustavosta/MagicPrompt-Dalle (510 MB in 3 s)
+21:12:36 Gustavosta/MagicPrompt-Dalle: answers yes clocks A,B,C,D, 50 matrices, 222 s
+21:12:40   fetched HamidRezaAttar/gpt2-product-description-generator (510 MB in 3 s)
+21:16:23 HamidRezaAttar/gpt2-product-description-generator: answers yes clocks A,B,C,D, 51 matrices, 226 s
+21:16:27   fetched HariVaradhan/AGNI (498 MB in 3 s)
+21:20:02 HariVaradhan/AGNI: answers yes clocks A,B,C,D, 51 matrices, 219 s
+21:20:05   fetched Hashif/gpt2_lora-ragV1 (498 MB in 2 s)
+21:23:40 Hashif/gpt2_lora-ragV1: answers yes clocks A,B,C,D, 50 matrices, 218 s
+exit 0 (code 9084c6c)
