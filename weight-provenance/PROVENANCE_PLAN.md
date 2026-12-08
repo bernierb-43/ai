@@ -134,13 +134,20 @@ Scaling and combining:
   checks in step 4). Otherwise use the full covariance (generalised least squares) and report the reduced chi-square of
   the fit, the analogue of an MSWD.
 
-Tuning (the probe settings: number of rare tokens, filler length, probes per clock):
+Capture first, optimise after (the order is deliberate):
 
-- Choose settings that maximise family separation per probe, measured in Π_noise.
-- **Tune on one half of the reference standards and score on the other half**, split by family with a fixed seed. Tuning
-  and scoring on the same models would report the tuning, not the clock. Report results on the held-out half only.
-- Check that the chosen settings sit where Π_window > 1, Π_exposure ≈ 0 and Π_mass is high. A setting that "works" with
-  these out of range is working for some other reason, and must be explained before it is kept.
+- **Capture.** Run every clock over a grid of probe settings in one pass and keep everything: rare tokens per probe
+  (2, 4, 8, 16), filler length for clock D (0, 300, 600, 900 tokens), probes per clock (all 200 kept, so smaller budgets
+  can be subsampled later), and two seeds for the 20 twin models. Store the raw distributions, not only the angles, so
+  any later group can be computed without sampling again. The runners cost nothing; time is the only limit.
+- **Optimise after, like an engineer.** With all the data in hand, choose the settings that maximise family separation
+  per probe, measured in Π_noise, and trace the full response surface (separation against each setting), not just the
+  best point.
+- **Hold out to keep it honest.** Optimise on one half of the reference standards and report on the other half, split
+  by family with a fixed seed. Optimising and reporting on the same models would report the optimisation, not the
+  clock. Both halves are captured in the same pass, so nothing is run twice.
+- **Check the groups.** The chosen settings must sit where Π_window > 1, Π_exposure ≈ 0 and Π_mass is high. A setting
+  that "works" with these out of range is working for some other reason and must be explained before it is kept.
 
 ### 4. Scoring each clock against the standards
 
