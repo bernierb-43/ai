@@ -1,50 +1,74 @@
-# Provenance from two chronometers: plan for a Claude Code session
+# Provenance from black-box clocks: plan for a Claude Code session
 
-Brigid Bernier and Claude (Anthropic), December 2026.
+Brigid Bernier and Claude (Anthropic), December 2026. Revised after a logical review of the candidate signals.
 
 ## The question
 
-Weights alone do not pick out one model's answers, and answers alone do not pick out its weights. In detrital zircon
-provenance, one age often fits several sources, so a second chronometer is added (U-Pb with (U-Th)/He). Here the two
-chronometers are:
+For a hosted model, everything we can observe is produced by its weights, tokenizer and serving. "Independent" can
+therefore only mean what it means for two dating systems read from the same crystal: **the signals reset under
+different processes**. Here the process that resets a signal is training. We want:
 
-1. **Weights**: the optics of each weight matrix (w99, rms, the top 32 stretches) and the angle between a model's
-   weights and its root's.
-2. **Answers**: the answer distributions on the shared number-list probe. From these come the *bounce angle* (how far
-   the answer turns from one place in the list to the next) and the *position in the simplex* (√p coordinates, where
-   straight-line distance is the chord of the Bhattacharyya angle).
+1. **A high-closure clock** that survives fine-tuning and so records ancestry (like U-Pb).
+2. **A low-closure clock** that resets with the recipe and so records the last training (like (U-Th)/He).
+3. **Different confusions**: the models one clock mixes up must not be the models the other mixes up.
 
-The question is whether the two together tell models and families apart better than either does alone, judged on
-held-out data with a stated noise floor.
+The open-weight models are the **reference standards**: their weights give the true families, so every black-box
+clock is scored against them, the way an unknown age is checked against Fish Canyon zircon.
+
+## The clocks to test
+
+| Clock | Expected closure | Why |
+|---|---|---|
+| A. Number-list answers (bounce angle, position in the simplex, angle to GPT-2) | Low | Measured: 64.7° of change from SFT alone. Answers follow the recipe. |
+| B. Rare-token answers | High | Rows of the token table for tokens absent from fine-tune data get no gradient. Plate IV shows the same for positions: rows outside the 64-token windows did not change by a single bit after 100 steps. |
+| C. Unprompted text | Medium, untested | Reflects the pretraining-data prior. Cheap to collect. |
+| D. Long-position answers | High for absolute-position models | Position-table rows beyond a fine-tune's window are not trained. Only for GPT-2-style models; weak for rotary-position models. |
+
+**Bounce angle and position in the simplex are one clock (A), not two.** Both are read off the same answer
+distributions, so their agreement proves nothing. Treat them as two readouts of clock A.
+
+Clocks B, C and D keep the same answer space as A (the next number from 1 to 100, or the full GPT-2 vocabulary for C).
+Distances therefore stay comparable: the Bhattacharyya angle, arccos Σ√(p q), between distributions.
+
+## Excluded
+
+- **The geometry of returned log-probability vectors.** This can recover a hosted model's output layer and hidden
+  size: model extraction. It is out even though it would sort ancestry best.
+- **Timing and latency.** These measure the serving stack and are side channels.
+- **Style, refusals and self-reported identity.** These follow the recipe or the system prompt. Self-reported identity
+  and model cards are kept as labels to check, never as measurements: the sweep caught wrong declared parents.
+- **Calibration and entropy as a separate clock.** They are confounded with the server's temperature. Entropy is still
+  recorded within clock A.
 
 ## What we already know (records in this repo)
 
-- `records/replies/*.npz`: 27 models, read on 2026-12-08. 17 have usable answers; belgpt2, TinyStoriesProject and the
-  implicit-CoT multiplication model put under 3% of their probability on the numbers.
-- Weights sort families perfectly: score 1.00 with stretches and with scale. Answers do not: 0.32 exact, 0.38 sampled.
+- `records/replies/*.npz`: 27 models. 17 have usable answers; belgpt2, TinyStoriesProject and the implicit-CoT
+  multiplication model put under 3% of their probability on the numbers.
+- Weights sort families perfectly (score 1.00, stretches and scale). Clock A does not (0.32 exact, 0.38 sampled).
   Answers against stretches give a rank correlation of −0.03 to −0.08 (Mantel p 0.52 to 0.71).
-- The five Stanford seeds have unrelated weights but answer most alike. Answers track the recipe; weights track the
-  ancestry.
-- Answer change per degree of weight change varies 136-fold across training tests, so answers cannot be turned back
-  into weights.
-- `records/parts/*.csv`: the sweep read 3,252 of 4,153 models. `deg_blocks_med` is the median angle over blocks against
-  the model's root.
+- The five Stanford seeds have unrelated weights but answer most alike.
+- `records/analysis/angles_v1.json`: the current bounce angles, angles to GPT-2 and the PCA of √p (two components
+  hold 52% of the variance, 17 models × 10 places).
+- `records/parts/*.csv`: the sweep read 3,252 of 4,153 models. `deg_blocks_med` is the median angle over blocks
+  against the model's root.
 
 ## Constraints (do not break these)
 
-- Open-weight models only. Every record is tagged `src: internal`. Nothing here is compared with or attributed to
-  Claude API models, and no API calls are made.
-- Heavy work runs on GitHub Actions in `bernierb-43/ai`, through request files in `weight-provenance/requests/`. This
-  costs nothing. Never push anything from this project to `bernierb-43/Sandbox`.
-- Weight files are read anonymously. No Hugging Face token goes to any job. Pickles go only through the restricted
-  unpickler in `weightprov.py`, and legacy pickles are skipped.
+- Open-weight models only. Every record is tagged `src: internal`. Nothing is compared with or attributed to Claude
+  API models, and no API calls are made.
+- Heavy work runs on GitHub Actions in `bernierb-43/ai`, through request files in `weight-provenance/requests/`. Never
+  push anything from this project to `bernierb-43/Sandbox`.
+- Weight files are read anonymously; no Hugging Face token goes to any job. Pickles go only through the restricted
+  unpickler in `weightprov.py`; legacy pickles are skipped.
 - No paid compute. If anything would cost money, stop and ask.
 - Ask before each push. Commit messages end with the Co-Authored-By line used in this repo.
+- Probe texts are built from token ids and public-domain or generated material only; no copyrighted text is fed in or
+  collected.
 
 ## Tools
 
 - `gh` (GitHub CLI): push request files, then `gh run watch` and `gh run list` to follow the jobs.
-- Locally: Python 3 with numpy, scipy, scikit-learn and matplotlib, in a virtual environment
+- Locally: Python 3 with numpy, scipy, scikit-learn and matplotlib in a virtual environment
   (`python3 -m venv .venv && .venv/bin/pip install numpy scipy scikit-learn matplotlib`). Runners install torch
   themselves for `replies` and `impacts` requests.
 
@@ -53,54 +77,69 @@ held-out data with a stated noise floor.
 ### 1. One ruler for weight angles
 
 The sweep measures the median angle over blocks. Our fine-tune was measured as the angle of the whole model (0.3017°
-after 100 steps). Add one function that returns both, for any pair of models, and use only matching measures on any
+after 100 steps). Add one function that returns both for any pair of models, and use only matching measures on any
 axis that mixes them. Recompute both:
 
 - for the 27 models against their roots, and against `openai-community/gpt2`;
-- for GPT-2 fine-tuned for 1, 10 and 100 steps with the existing `impacts` training settings (AdamW, learning rate
-  3e-5, batches of 8 windows of 64 tokens, seed 5).
+- for GPT-2 fine-tuned for 1, 10 and 100 steps with the existing `impacts` settings (AdamW, learning rate 3e-5, batches
+  of 8 windows of 64 tokens, seed 5).
 
-### 2. A wider sample
+### 2. Probe sets for the new clocks (extend `replies.py` and `replies_frame.json`)
 
-From the sweep records, choose about 200 models with a seeded draw, stratified as follows:
+- **B, rare tokens.** Choose 50 tokens of GPT-2's vocabulary with the shortest token-table rows (undertrained), plus 50
+  common tokens matched in character length as a control. Each probe puts 8 tokens from one set in a short preamble
+  before the usual two example lists, and then reads the next-number distribution over 1 to 100. Use 200 probes per
+  set, fixed and shared across models. The common-token control is what makes this a test: the claim is that rare
+  preambles sort families better than common ones.
+- **C, unprompted.** The distribution over the full GPT-2 vocabulary after the start token alone, and after each of 20
+  one-token starts. Only for models with GPT-2's vocabulary.
+- **D, long position.** The usual number-list probe placed after 600 tokens of fixed filler, so it is read at positions
+  600 to 650. Compare with the same probe at its usual position. Only for models with a position table of 1,024 rows
+  or more.
+- **Noise floor.** Add a `--seed` option and run a second seed on 20 models for every clock.
+- **Mass check.** Record the probability on the expected answer space for each probe. A clock that drives a model off
+  the numbers is measuring that failure, not provenance; keep those models but flag them.
 
-- every read descendant of `openai-community/gpt2` that keeps GPT-2's vocabulary (their answers can be compared);
+### 3. A wider sample
+
+From the sweep records, make a seeded draw of about 200 models, stratified:
+
+- every read descendant of `openai-community/gpt2` that keeps GPT-2's vocabulary;
 - up to 10 descendants of each other root;
 - the roots themselves.
 
-Queue `replies` and `specimens` requests of at most 8 models each. Add a `--seed` option to `replies.py`, and run a
-second seed on 20 of the models. Those twins set the noise floor: the same weights with new draws.
+Queue `replies` requests (all four clocks) and `specimens` requests of at most 8 models each.
 
-### 3. Features for each model
+### 4. Scoring each clock against the standards
 
-- Weights: w99, rms and the top 8 stretches of each matrix; the angle to the root and to GPT-2, by both rulers.
-- Answers:
-  - the bounce angles between places 1 and 10 (9 values);
-  - the angle to GPT-2's answers at each place (10 values);
-  - the simplex position: PCA of √p, fitted on all models and places, keeping enough components for 90% of the
-    variance;
-  - the mass on the numbers, and the entropy.
+For each clock, on the models whose families are known from their weights:
 
-### 4. Analyses
+1. **Family sorting.** Family score (the chance a same-family pair is closer than a pair from different families) with
+   a bootstrap 95% interval.
+2. **Whole models held out.** Leave one model out entirely and predict its family from that clock alone. Report
+   balanced accuracy, a permutation p-value and a bootstrap interval. Never hold out only some of a model's probes for
+   this: a model's own answers always match it.
+3. **Closure.** For the GPT-2 fine-tune at 1, 10 and 100 steps and for the MiniLLM init → SFT → MiniLLM sequence,
+   measure how far each clock moves per degree of weight change. High closure means a small move.
+4. **Independence of confusions.** The Mantel test of each clock's distance matrix against clock A (10,000
+   permutations), and the overlap of their misassigned pairs (Jaccard index).
+5. **Combination.** Leave-one-model-out family prediction from clock A alone, from the best high-closure clock alone,
+   and from both together. Use a McNemar test for joint against each single clock.
 
-1. **Cross-correlation.** Distance matrices for each chronometer and each feature group. Spearman correlation plus a
-   Mantel test with 10,000 permutations. Also a heatmap of feature against feature.
-2. **Distinguishability.** Every measure must be on held-out data.
-   - Identity from answers: split the 200 probe lists into 5 folds and classify the model on the held-out lists.
-     Compare with the twins, which give chance-level confusion between identical weights.
-   - Family from answers, the hosted-model case: leave one model out entirely and predict its family. This is the test
-     that matters. Weights are only available for open models.
-   - Joint against single: does adding answers improve family calls, and does adding weights improve recipe calls?
-     Report balanced accuracy, a permutation p-value and a bootstrap 95% interval. Use a McNemar test for joint against
-     single.
-3. **The plane.** One plot with each model's weight angle from GPT-2 across (log scale, same ruler) and its answer angle
-   from GPT-2 up. The fine-tune and the MiniLLM init → SFT → MiniLLM sequence are drawn as paths, with guide lines for
-   fixed degrees of answer per degree of weight.
+A clock earns its place only if it sorts families **and** disagrees with clock A about which models it confuses.
 
-### 5. Outputs
+### 5. Plots
 
-- `records/analysis/`: the JSON behind every number, and `REPORT.md` with figures. Every number in the report traces to
-  a file.
+- **The plane.** Each model's weight angle from GPT-2 across (log scale, same ruler) and its clock-A answer angle up.
+  The fine-tune and MiniLLM sequences are drawn as paths, with guide lines for fixed degrees of answer per degree of
+  weight. One panel per clock, on the same weight axis.
+- **The closure chart.** Each clock's move per degree of weight change, like a closure-temperature table.
+- **The concordia analogue.** Clock A against the best high-closure clock, for every model. Families should line up
+  along the high-closure axis and spread along clock A.
+
+### 6. Outputs
+
+- `records/analysis/`: the JSON behind every number, and `REPORT.md` with the figures. Every number traces to a file.
 - `records/analysis/angles.json`: in the format of Weight Petrography's `d/angles.json` (a `models` key with the same
-  fields, plus the new ones), so the app can load the wider sample.
+  fields, plus one block per clock), so the app can load it.
 - A short list of what did not work and why.
