@@ -77,6 +77,14 @@ if req['task'] == 'impacts':
         args += ['--prefix', req['prefix']]
     sys.exit(impacts.main(args))
 
+if req['task'] == 'replies':
+    import replies
+    args = ['--ids', ','.join(req['ids']), '--out', os.path.join(out, 'parts', name + '.csv'), '--dir', os.path.join(out, 'replies'),
+            '--est', str(req.get('est_seconds', 180))]
+    if deadline:
+        args += ['--deadline', str(deadline - 150)]
+    sys.exit(replies.main(args))
+
 if req['task'] == 'recheck':
     # every layer, with restoration and the layer-to-layer map, for models the quick reading placed far from their reference
     import csv, glob
