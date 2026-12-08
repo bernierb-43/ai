@@ -1,0 +1,81 @@
+01:35:47 request impacts-roots {"task": "impacts", "ids": ["openai-community/gpt2", "stanford-crfm/alias-gpt2-small-x21", "stanford-crfm/battlestar-gpt2-small-x49", "stanford-crfm/caprica-gpt2-small-x81", "stanford-crfm/darkmatter-gpt2-small-x343", "stanford-crfm/expanse-gpt2-small-x777", "dbmdz/german-gpt2", "antoiloui/belgpt2",
+01:38:17 roots: openai-gpt2 crfm-x21 crfm-x49 crfm-x81 crfm-x343 crfm-x777 german belgpt2 rinna-ja dialogpt kogpt2 uer-zh distilgpt2 gpt2-medium gpt2-large gpt2-xl
+01:38:22   fetched openai-community/gpt2 (548 MB in 5 s)
+01:38:58   all          free  124439808  pairs 16.13>14.53 repeat 0.38>0.29 place 15.74>8.55  ref 1.6372  all 0.1938 deg  rank 2.6  33 s
+01:39:25   tokens       free   38597376  pairs 16.13>15.98 repeat 0.38>0.37 place 15.74>14.83  ref 0.0055  all 0.1339 deg  rank 1.2  27 s
+01:39:44   positions    free     786432  pairs 16.13>16.12 repeat 0.38>0.38 place 15.74>15.72  ref 0.0000  all 0.0032 deg  rank 6.7  19 s
+01:40:04   attention    free   28311552  pairs 16.13>14.69 repeat 0.38>0.05 place 15.74>12.36  ref 0.0479  all 0.0864 deg  rank 2.3  21 s
+01:40:27   mlp          free   56623104  pairs 16.13>14.55 repeat 0.38>0.06 place 15.74>11.18  ref 0.9466  all 0.1226 deg  rank 2.2  23 s
+01:40:46   norms        free      38400  pairs 16.13>15.71 repeat 0.38>0.35 place 15.74>15.25  ref 0.0074  all 0.0040 deg  rank None  19 s
+01:41:06   adapter      free     147456  pairs 16.13>14.72 repeat 0.38>0.03 place 15.74>12.77  ref 0.3514  all 0.7624 deg  rank 2.3  20 s
+01:41:22   last2        free   14177280  pairs 16.13>15.39 repeat 0.38>0.40 place 15.74>13.98  ref 0.0123  all 0.0672 deg  rank 2.1  15 s
+01:41:50   load:pairs   free  124439808  pairs 16.13>13.76 repeat 0.38>6.49 place 15.74>13.26  ref 2.4076  all 0.1995 deg  rank 2.5  29 s
+01:42:18   load:repeat  free  124439808  pairs 16.13>24.27 repeat 0.38>0.04 place 15.74>22.25  ref 1.2744  all 0.1462 deg  rank 3.4  28 s
+01:42:47   load:place   free  124439808  pairs 16.13>18.82 repeat 0.38>11.50 place 15.74>5.46  ref 2.8876  all 0.2038 deg  rank 2.0  28 s
+01:42:47 openai-community/gpt2: 11 impacts in 270 s
+01:42:50   fetched stanford-crfm/alias-gpt2-small-x21 (261 MB in 2 s)
+01:43:24   all          free  124439808  pairs 16.57>16.25 repeat 0.67>0.80 place 16.13>6.17  ref 5.0285  all 0.5954 deg  rank 3.4  32 s
+01:43:48   tokens       free   38597376  pairs 16.57>16.36 repeat 0.67>0.65 place 16.13>15.23  ref 0.0009  all 0.5157 deg  rank 1.1  24 s
+01:44:07   positions    free     786432  pairs 16.57>16.54 repeat 0.67>0.65 place 16.13>16.05  ref 0.0000  all 0.0115 deg  rank 7.1  19 s
+01:44:28   attention    free   28311552  pairs 16.57>15.19 repeat 0.67>0.50 place 16.13>7.46  ref 0.2291  all 0.2693 deg  rank 3.6  21 s
+01:44:50   mlp          free   56623104  pairs 16.57>15.95 repeat 0.67>1.03 place 16.13>6.98  ref 4.7435  all 0.3396 deg  rank 2.5  23 s
+01:45:09   norms        free      38400  pairs 16.57>16.39 repeat 0.67>0.64 place 16.13>15.93  ref 0.0004  all 0.0149 deg  rank None  19 s
+01:45:29   adapter      free     147456  pairs 16.57>15.27 repeat 0.67>0.56 place 16.13>8.37  ref 1.6336  all 2.3078 deg  rank 1.8  20 s
+01:45:45   last2        free   14177280  pairs 16.57>15.35 repeat 0.67>1.02 place 16.13>7.90  ref 0.5052  all 0.2163 deg  rank 2.5  16 s
+01:46:13   load:pairs   free  124439808  pairs 16.57>13.44 repeat 0.67>13.37 place 16.13>12.90  ref 7.5313  all 0.6682 deg  rank 2.9  27 s
+01:46:41   load:repeat  free  124439808  pairs 16.57>20.50 repeat 0.67>0.28 place 16.13>18.93  ref 3.5839  all 0.4977 deg  rank 3.0  29 s
+01:47:09   load:place   free  124439808  pairs 16.57>19.34 repeat 0.67>19.60 place 16.13>4.53  ref 11.7166  all 0.6149 deg  rank 2.5  28 s
+01:47:09 stanford-crfm/alias-gpt2-small-x21: 11 impacts in 263 s
+01:47:12   fetched stanford-crfm/battlestar-gpt2-small-x49 (261 MB in 2 s)
+01:47:47   all          free  124439808  pairs 16.41>15.14 repeat 0.61>1.41 place 16.42>6.73  ref 4.9313  all 0.5881 deg  rank 3.4  32 s
+01:48:11   tokens       free   38597376  pairs 16.41>16.18 repeat 0.61>0.59 place 16.42>15.49  ref 0.0010  all 0.5236 deg  rank 1.1  24 s
+01:48:30   positions    free     786432  pairs 16.41>16.39 repeat 0.61>0.60 place 16.42>16.35  ref 0.0000  all 0.0115 deg  rank 7.5  19 s
+01:48:50   attention    free   28311552  pairs 16.41>15.16 repeat 0.61>0.21 place 16.42>8.04  ref 0.1858  all 0.2703 deg  rank 3.5  21 s
+01:49:13   mlp          free   56623104  pairs 16.41>15.13 repeat 0.61>1.56 place 16.42>8.27  ref 4.2291  all 0.3294 deg  rank 2.5  22 s
+01:49:32   norms        free      38400  pairs 16.41>16.26 repeat 0.61>0.58 place 16.42>16.22  ref 0.0005  all 0.0150 deg  rank None  19 s
+01:49:52   adapter      free     147456  pairs 16.41>15.06 repeat 0.61>0.37 place 16.42>9.27  ref 3.2632  all 2.3240 deg  rank 1.6  21 s
+01:50:08   last2        free   14177280  pairs 16.41>15.23 repeat 0.61>0.97 place 16.42>8.26  ref 0.4360  all 0.2156 deg  rank 2.5  15 s
+01:50:36   load:pairs   free  124439808  pairs 16.41>13.37 repeat 0.61>13.20 place 16.42>13.09  ref 7.6891  all 0.6850 deg  rank 2.8  28 s
+01:51:03   load:repeat  free  124439808  pairs 16.41>19.26 repeat 0.61>0.07 place 16.42>18.26  ref 3.5254  all 0.5092 deg  rank 2.8  27 s
+01:51:31   load:place   free  124439808  pairs 16.41>18.12 repeat 0.61>17.88 place 16.42>5.45  ref 9.9539  all 0.6214 deg  rank 2.5  28 s
+01:51:31 stanford-crfm/battlestar-gpt2-small-x49: 11 impacts in 262 s
+01:51:34   fetched stanford-crfm/caprica-gpt2-small-x81 (261 MB in 2 s)
+01:52:08   all          free  124439808  pairs 16.61>15.56 repeat 0.43>1.47 place 16.42>7.23  ref 3.4581  all 0.5924 deg  rank 3.4  31 s
+01:52:31   tokens       free   38597376  pairs 16.61>16.39 repeat 0.43>0.41 place 16.42>15.51  ref 0.0010  all 0.5147 deg  rank 1.2  23 s
+01:52:50   positions    free     786432  pairs 16.61>16.59 repeat 0.43>0.41 place 16.42>16.34  ref 0.0000  all 0.0116 deg  rank 7.6  19 s
+01:53:10   attention    free   28311552  pairs 16.61>15.25 repeat 0.43>0.43 place 16.42>8.25  ref 0.1960  all 0.2660 deg  rank 3.8  21 s
+01:53:33   mlp          free   56623104  pairs 16.61>15.96 repeat 0.43>0.82 place 16.42>8.80  ref 3.2491  all 0.3402 deg  rank 2.6  23 s
+01:53:52   norms        free      38400  pairs 16.61>16.43 repeat 0.43>0.42 place 16.42>16.19  ref 0.0008  all 0.0151 deg  rank None  19 s
+01:54:12   adapter      free     147456  pairs 16.61>15.31 repeat 0.43>0.76 place 16.42>8.97  ref 1.7132  all 2.2647 deg  rank 2.1  20 s
+01:54:27   last2        free   14177280  pairs 16.61>15.37 repeat 0.43>0.82 place 16.42>8.39  ref 0.5649  all 0.2164 deg  rank 2.5  15 s
+01:54:56   load:pairs   free  124439808  pairs 16.61>13.50 repeat 0.43>13.29 place 16.42>13.27  ref 7.3246  all 0.6883 deg  rank 2.9  28 s
+01:55:23   load:repeat  free  124439808  pairs 16.61>20.01 repeat 0.43>0.17 place 16.42>18.64  ref 3.9100  all 0.4940 deg  rank 2.9  28 s
+01:55:52   load:place   free  124439808  pairs 16.61>17.22 repeat 0.43>17.05 place 16.42>6.41  ref 9.0549  all 0.6184 deg  rank 2.7  29 s
+01:55:52 stanford-crfm/caprica-gpt2-small-x81: 11 impacts in 261 s
+01:55:55   fetched stanford-crfm/darkmatter-gpt2-small-x343 (261 MB in 2 s)
+01:56:29   all          free  124439808  pairs 16.57>14.97 repeat 0.53>1.09 place 16.23>7.11  ref 4.4745  all 0.5763 deg  rank 3.4  32 s
+01:56:55   tokens       free   38597376  pairs 16.57>16.35 repeat 0.53>0.51 place 16.23>15.30  ref 0.0012  all 0.5181 deg  rank 1.1  26 s
+01:57:14   positions    free     786432  pairs 16.57>16.55 repeat 0.53>0.50 place 16.23>16.15  ref 0.0000  all 0.0116 deg  rank 7.1  19 s
+01:57:35   attention    free   28311552  pairs 16.57>14.99 repeat 0.53>0.46 place 16.23>8.32  ref 0.1701  all 0.2665 deg  rank 3.5  21 s
+01:57:58   mlp          free   56623104  pairs 16.57>15.06 repeat 0.53>1.28 place 16.23>8.41  ref 4.1023  all 0.3173 deg  rank 2.7  23 s
+01:58:17   norms        free      38400  pairs 16.57>16.41 repeat 0.53>0.50 place 16.23>16.05  ref 0.0005  all 0.0149 deg  rank None  19 s
+01:58:37   adapter      free     147456  pairs 16.57>15.08 repeat 0.53>0.55 place 16.23>10.02  ref 1.0315  all 2.2225 deg  rank 1.8  20 s
+01:58:53   last2        free   14177280  pairs 16.57>15.43 repeat 0.53>0.98 place 16.23>7.97  ref 0.5418  all 0.2167 deg  rank 2.5  15 s
+01:59:21   load:pairs   free  124439808  pairs 16.57>13.53 repeat 0.53>13.26 place 16.23>13.11  ref 7.4838  all 0.6879 deg  rank 2.8  29 s
+01:59:51   load:repeat  free  124439808  pairs 16.57>20.29 repeat 0.53>0.46 place 16.23>19.05  ref 3.3113  all 0.4961 deg  rank 3.0  29 s
+02:00:20   load:place   free  124439808  pairs 16.57>19.69 repeat 0.53>19.39 place 16.23>3.96  ref 10.9707  all 0.6247 deg  rank 2.4  29 s
+02:00:20 stanford-crfm/darkmatter-gpt2-small-x343: 11 impacts in 268 s
+02:00:23   fetched stanford-crfm/expanse-gpt2-small-x777 (261 MB in 3 s)
+02:00:58   all          free  124439808  pairs 16.52>15.25 repeat 0.59>1.41 place 16.25>6.53  ref 5.2962  all 0.5863 deg  rank 3.5  32 s
+02:01:24   tokens       free   38597376  pairs 16.52>16.31 repeat 0.59>0.56 place 16.25>15.33  ref 0.0012  all 0.5236 deg  rank 1.2  26 s
+02:01:43   positions    free     786432  pairs 16.52>16.49 repeat 0.59>0.57 place 16.25>16.19  ref 0.0000  all 0.0114 deg  rank 6.9  19 s
+02:02:04   attention    free   28311552  pairs 16.52>14.99 repeat 0.59>0.34 place 16.25>8.24  ref 0.2380  all 0.2652 deg  rank 3.2  21 s
+02:02:26   mlp          free   56623104  pairs 16.52>15.34 repeat 0.59>0.81 place 16.25>7.55  ref 3.8005  all 0.3243 deg  rank 2.6  22 s
+02:02:45   norms        free      38400  pairs 16.52>16.36 repeat 0.59>0.56 place 16.25>16.06  ref 0.0005  all 0.0150 deg  rank None  19 s
+02:03:06   adapter      free     147456  pairs 16.52>15.12 repeat 0.59>0.61 place 16.25>8.95  ref 1.7389  all 2.2961 deg  rank 2.4  20 s
+02:03:21   last2        free   14177280  pairs 16.52>15.38 repeat 0.59>0.99 place 16.25>7.94  ref 0.4993  all 0.2181 deg  rank 2.6  15 s
+02:03:50   load:pairs   free  124439808  pairs 16.52>13.39 repeat 0.59>13.38 place 16.25>13.27  ref 7.7227  all 0.6800 deg  rank 3.0  29 s
+02:04:19   load:repeat  free  124439808  pairs 16.52>20.21 repeat 0.59>0.38 place 16.25>18.68  ref 3.7194  all 0.4919 deg  rank 3.0  29 s
+02:04:47   load:place   free  124439808  pairs 16.52>18.25 repeat 0.59>18.08 place 16.25>5.61  ref 9.8688  all 0.6198 deg  rank 2.6  28 s
+02:04:47 stanford-crfm/expanse-gpt2-small-x777: 11 impacts in 267 s
+exit 3
