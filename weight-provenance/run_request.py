@@ -85,6 +85,13 @@ if req['task'] == 'replies':
         args += ['--deadline', str(deadline - 150)]
     sys.exit(replies.main(args))
 
+if req['task'] == 'specimens':
+    import specimens
+    args = ['--ids', ','.join(req['ids']), '--dir', os.path.join(out, 'specimens')]
+    if deadline:
+        args += ['--deadline', str(deadline - 150)]
+    sys.exit(specimens.main(args))
+
 if req['task'] == 'recheck':
     # every layer, with restoration and the layer-to-layer map, for models the quick reading placed far from their reference
     import csv, glob

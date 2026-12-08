@@ -1,0 +1,1 @@
+{"task": "specimens", "ids": ["MiniLLM/MiniLLM-gpt2-120M", "amitom/DialoGPT-gpt2-TIES", "distilbert/distilgpt2", "microsoft/DialoGPT-small", "skt/kogpt2-base-v2", "stanford-crfm/darkmatter-gpt2-small-x343"], "max_seconds": 3300}
