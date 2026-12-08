@@ -1,0 +1,21 @@
+21:29:50 request clocks-17 {"task": "clocks", "ids": ["domenicrosati/noise_loss_learned_lr_1e-2_defence_steps_10000_model_MBZUAI_LaMini-GPT-124M_batch_12_epoch_1", "drwahl/2tpg", "elizabethzhu1/gpt2_pretrainedTrue_cola_epochs3", "elizabethzhu1/merged_small_sst2_mrpc_0.4", "elizabethzhu1/merged_small_sst2_mrpc_0.8", "garak-llm
+21:29:50 code 9084c6c | weightprov 0.2
+21:29:50 time left in this job: 3479 s; this round may use 3300 s
+21:29:54   fetched openai-community/gpt2 (548 MB in 2 s)
+21:29:58   fetched domenicrosati/noise_loss_learned_lr_1e-2_defence_steps_10000_model_MBZUAI_LaMini-GPT-124M_batch_12_epoch_1 (498 MB in 2 s)
+21:33:31 domenicrosati/noise_loss_learned_lr_1e-2_defence_steps_10000_model_MBZUAI_LaMini-GPT-124M_batch_12_epoch_1: answers yes clocks A,B,C,D, 50 matrices, 216 s
+21:33:35   fetched drwahl/2tpg (498 MB in 2 s)
+21:37:06 drwahl/2tpg: answers yes clocks A,B,C,D, 50 matrices, 214 s
+21:37:09   fetched elizabethzhu1/gpt2_pretrainedTrue_cola_epochs3 (498 MB in 2 s)
+21:40:49 elizabethzhu1/gpt2_pretrainedTrue_cola_epochs3: answers yes clocks A,B,C,D, 50 matrices, 223 s
+21:40:52   fetched elizabethzhu1/merged_small_sst2_mrpc_0.4 (498 MB in 2 s)
+21:44:25 elizabethzhu1/merged_small_sst2_mrpc_0.4: answers yes clocks A,B,C,D, 50 matrices, 216 s
+21:44:28   fetched elizabethzhu1/merged_small_sst2_mrpc_0.8 (498 MB in 2 s)
+21:48:09 elizabethzhu1/merged_small_sst2_mrpc_0.8: answers yes clocks A,B,C,D, 50 matrices, 224 s
+21:48:11   fetched garak-llm/attackgeneration-toxicity_gpt2 (498 MB in 1 s)
+21:51:58 garak-llm/attackgeneration-toxicity_gpt2: answers yes clocks A,B,C,D, 50 matrices, 229 s
+21:52:02   fetched gofilipa/LoveIsBlind_Postpods (498 MB in 3 s)
+21:55:45 gofilipa/LoveIsBlind_Postpods: answers yes clocks A,B,C,D, 50 matrices, 228 s
+21:55:49   fetched gorkemgoknar/gpt2-small-turkish (510 MB in 3 s)
+21:59:27 gorkemgoknar/gpt2-small-turkish: answers yes clocks A,B,C,D, 51 matrices, 222 s
+exit 0 (code 9084c6c)
