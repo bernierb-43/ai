@@ -1,0 +1,57 @@
+04:06:57 request test1-rest-0 {"task": "impacts", "ids": ["microsoft/DialoGPT-small", "skt/kogpt2-base-v2", "uer/gpt2-chinese-cluecorpussmall", "distilbert/distilgpt2"], "only": ["all", "tokens", "positions", "attention", "mlp", "norms", "adapter", "last2", "load:pairs", "load:repeat", "load:place"], "est_seconds": 450, "max_sec
+04:06:57 code ea9047f | weightprov 0.2
+04:06:57 time left in this job: 3478 s; this round may use 1500 s
+04:07:33 roots: openai-gpt2 crfm-x21 crfm-x49 crfm-x81 crfm-x343 crfm-x777 german belgpt2 rinna-ja dialogpt kogpt2 uer-zh distilgpt2 gpt2-medium gpt2-large gpt2-xl
+04:07:35   fetched microsoft/DialoGPT-small (351 MB in 1 s)
+04:07:58   all              free  124439808  pairs 18.66>15.13 repeat 3.97>2.56 place 18.55>8.88  ref 0.7948  all 0.2055 deg  rank 3.8  21 s
+04:08:13   tokens           free   38597376  pairs 18.66>18.07 repeat 3.97>3.82 place 18.55>14.70  ref 0.0728  all 0.1428 deg  rank 1.2  16 s
+04:08:23   positions        free     786432  pairs 18.66>18.65 repeat 3.97>3.96 place 18.55>18.53  ref 0.0000  all 0.0031 deg  rank 11.7  10 s
+04:08:35   attention        free   28311552  pairs 18.66>16.30 repeat 3.97>3.22 place 18.55>15.08  ref 0.1343  all 0.0822 deg  rank 3.8  11 s
+04:08:47   mlp              free   56623104  pairs 18.66>15.66 repeat 3.97>2.96 place 18.55>13.69  ref 0.3523  all 0.1181 deg  rank 3.5  13 s
+04:08:57   norms            free      38400  pairs 18.66>17.95 repeat 3.97>3.82 place 18.55>17.73  ref 0.0108  all 0.0038 deg  rank None  10 s
+04:09:08   adapter          free     147456  pairs 18.66>16.61 repeat 3.97>3.40 place 18.55>15.88  ref 0.1457  all 0.7278 deg  rank 2.8  11 s
+04:09:17   last2            free   14177280  pairs 18.66>17.26 repeat 3.97>3.87 place 18.55>16.06  ref 0.0806  all 0.0647 deg  rank 2.6  8 s
+04:09:32   load:pairs       free  124439808  pairs 18.66>14.14 repeat 3.97>11.87 place 18.55>13.65  ref 1.3801  all 0.2166 deg  rank 3.3  16 s
+04:09:49   load:repeat      free  124439808  pairs 18.66>20.20 repeat 3.97>0.56 place 18.55>19.98  ref 0.9479  all 0.1531 deg  rank 4.8  16 s
+04:10:05   load:place       free  124439808  pairs 18.66>17.20 repeat 3.97>14.03 place 18.55>6.03  ref 1.4516  all 0.2143 deg  rank 2.7  17 s
+04:10:05 microsoft/DialoGPT-small: 11 impacts in 152 s
+04:10:07   fetched skt/kogpt2-base-v2 (513 MB in 2 s)
+04:10:29   all              free  125164032  pairs 15.07>13.92 repeat 7.80>10.00 place 15.24>8.41  ref 4.8723  all 0.6082 deg  rank 2.5  19 s
+04:10:43   tokens           free   39321600  pairs 15.07>14.77 repeat 7.80>7.35 place 15.24>13.40  ref 0.0297  all 0.6102 deg  rank 1.2  14 s
+04:10:53   positions        free     786432  pairs 15.07>15.04 repeat 7.80>7.18 place 15.24>15.02  ref 0.0020  all 0.0157 deg  rank 3.4  10 s
+04:11:04   attention        free   28311552  pairs 15.07>13.70 repeat 7.80>3.84 place 15.24>10.81  ref 2.4305  all 0.2780 deg  rank 2.5  11 s
+04:11:17   mlp              free   56623104  pairs 15.07>13.70 repeat 7.80>4.69 place 15.24>9.49  ref 3.8116  all 0.3759 deg  rank 2.5  13 s
+04:11:27   norms            free      38400  pairs 15.07>15.02 repeat 7.80>7.44 place 15.24>15.14  ref 0.0026  all 0.0183 deg  rank None  10 s
+04:11:38   adapter          free     147456  pairs 15.07>13.79 repeat 7.80>4.24 place 15.24>10.89  ref 2.3037  all 2.3490 deg  rank 1.6  11 s
+04:11:47   last2            free   14177280  pairs 15.07>14.01 repeat 7.80>6.48 place 15.24>9.65  ref 1.9521  all 0.2415 deg  rank 1.7  8 s
+04:12:03   load:pairs       free  125164032  pairs 15.07>13.06 repeat 7.80>13.24 place 15.24>12.83  ref 4.1993  all 0.6785 deg  rank 1.8  16 s
+04:12:19   load:repeat      free  125164032  pairs 15.07>15.30 repeat 7.80>4.14 place 15.24>15.88  ref 6.1980  all 0.5867 deg  rank 2.2  16 s
+04:12:35   load:place       free  125164032  pairs 15.07>17.09 repeat 7.80>17.04 place 15.24>5.74  ref 7.0547  all 0.6563 deg  rank 1.8  16 s
+04:12:35 skt/kogpt2-base-v2: 11 impacts in 150 s
+04:12:37   fetched uer/gpt2-chinese-cluecorpussmall (421 MB in 1 s)
+04:12:52   all              free  102068736  pairs 14.55>13.82 repeat 1.55>0.25 place 14.40>7.67  ref 2.3712  all 0.3493 deg  rank 3.8  14 s
+04:13:01   tokens           free   16226304  pairs 14.55>14.42 repeat 1.55>1.48 place 14.40>13.71  ref 0.0068  all 0.2356 deg  rank 1.1  9 s
+04:13:09   positions        free     786432  pairs 14.55>14.53 repeat 1.55>1.51 place 14.40>14.35  ref 0.0002  all 0.0076 deg  rank 9.1  8 s
+04:13:18   attention        free   28311552  pairs 14.55>13.78 repeat 1.55>0.45 place 14.40>10.88  ref 1.6127  all 0.1749 deg  rank 3.1  9 s
+04:13:29   mlp              free   56623104  pairs 14.55>13.79 repeat 1.55>0.47 place 14.40>9.31  ref 1.7956  all 0.2448 deg  rank 3.1  10 s
+04:13:37   norms            free      38400  pairs 14.55>14.41 repeat 1.55>1.44 place 14.40>14.24  ref 0.0036  all 0.0091 deg  rank None  8 s
+04:13:46   adapter          free     147456  pairs 14.55>13.69 repeat 1.55>0.57 place 14.40>11.42  ref 1.4712  all 1.5582 deg  rank 2.3  9 s
+04:13:53   last2            free   14177280  pairs 14.55>13.93 repeat 1.55>1.36 place 14.40>11.57  ref 0.2862  all 0.1425 deg  rank 2.0  6 s
+04:14:05   load:pairs       free  102068736  pairs 14.55>12.87 repeat 1.55>12.45 place 14.40>12.60  ref 3.5202  all 0.3678 deg  rank 2.7  12 s
+04:14:17   load:repeat      free  102068736  pairs 14.55>20.80 repeat 1.55>0.46 place 14.40>19.88  ref 6.5651  all 0.3089 deg  rank 2.8  12 s
+04:14:29   load:place       free  102068736  pairs 14.55>15.95 repeat 1.55>14.85 place 14.40>5.40  ref 5.6359  all 0.3670 deg  rank 2.4  12 s
+04:14:29 uer/gpt2-chinese-cluecorpussmall: 11 impacts in 114 s
+04:14:30   fetched distilbert/distilgpt2 (353 MB in 1 s)
+04:14:42   all              free   81912576  pairs 16.57>14.58 repeat 0.88>1.03 place 16.05>11.21  ref 0.3614  all 0.1994 deg  rank 2.5  11 s
+04:14:51   tokens           free   38597376  pairs 16.57>16.45 repeat 0.88>0.87 place 16.05>15.37  ref 0.0020  all 0.1657 deg  rank 1.2  9 s
+04:14:58   positions        free     786432  pairs 16.57>16.56 repeat 0.88>0.87 place 16.05>16.02  ref 0.0000  all 0.0040 deg  rank 5.4  7 s
+04:15:05   attention        free   14155776  pairs 16.57>15.17 repeat 0.88>0.59 place 16.05>13.54  ref 0.0195  all 0.0723 deg  rank 2.2  7 s
+04:15:13   mlp              free   28311552  pairs 16.57>14.71 repeat 0.88>0.52 place 16.05>12.04  ref 0.5211  all 0.1044 deg  rank 1.9  8 s
+04:15:19   norms            free      19968  pairs 16.57>16.12 repeat 0.88>0.79 place 16.05>15.50  ref 0.0071  all 0.0037 deg  rank None  6 s
+04:15:26   adapter          free      73728  pairs 16.57>15.30 repeat 0.88>0.43 place 16.05>13.97  ref 0.0684  all 0.6608 deg  rank 2.3  7 s
+04:15:32   last2            free   14177280  pairs 16.57>15.20 repeat 0.88>0.95 place 16.05>13.49  ref 0.0329  all 0.0829 deg  rank 1.9  6 s
+04:15:42   load:pairs       free   81912576  pairs 16.57>13.93 repeat 0.88>9.25 place 16.05>13.57  ref 2.1807  all 0.2139 deg  rank 2.2  10 s
+04:15:52   load:repeat      free   81912576  pairs 16.57>33.33 repeat 0.88>0.03 place 16.05>33.64  ref 4.0220  all 0.1359 deg  rank 3.3  10 s
+04:16:02   load:place       free   81912576  pairs 16.57>17.68 repeat 0.88>10.17 place 16.05>7.72  ref 2.1274  all 0.2162 deg  rank 1.9  10 s
+04:16:02 distilbert/distilgpt2: 11 impacts in 93 s
+exit 0 (code ea9047f)
