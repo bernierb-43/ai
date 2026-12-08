@@ -1,0 +1,1 @@
+{"task": "sweep", "filters": ["gpt2"], "limit": 1200, "shard": [0, 4], "max_seconds": 1300, "workers": 4, "root_table": true}

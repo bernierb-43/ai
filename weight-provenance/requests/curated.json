@@ -1,0 +1,1 @@
+{"task": "batch", "manifest": "manifests/curated.json", "out": "curated.jsonl", "max_seconds": 1400}
