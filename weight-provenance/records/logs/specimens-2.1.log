@@ -1,0 +1,10 @@
+18:07:27 request specimens-2 {"task": "specimens", "ids": ["MiniLLM/MiniLLM-gpt2-120M", "amitom/DialoGPT-gpt2-TIES", "distilbert/distilgpt2", "microsoft/DialoGPT-small", "skt/kogpt2-base-v2", "stanford-crfm/darkmatter-gpt2-small-x343"], "max_seconds": 3300}
+18:07:27 code 5cd306e | weightprov 0.2
+18:07:27 time left in this job: 3479 s; this round may use 3300 s
+18:07:30 MiniLLM/MiniLLM-gpt2-120M: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+18:07:33 amitom/DialoGPT-gpt2-TIES: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+18:07:36 distilbert/distilgpt2: wpe.weight, h.0.attn.c_proj.weight, h.5.attn.c_proj.weight in 3 s
+18:07:39 microsoft/DialoGPT-small: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+18:07:44 skt/kogpt2-base-v2: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 5 s
+18:07:48 stanford-crfm/darkmatter-gpt2-small-x343: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+exit 0 (code 5cd306e)
