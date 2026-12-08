@@ -1,0 +1,33 @@
+01:35:29 request sweep-gpt2-b {"task": "sweep", "filters": ["gpt2"], "limit": 1200, "shard": [1, 4], "max_seconds": 1300, "workers": 4, "root_table": false}
+01:35:34 root openai-gpt2  openai-community/gpt2  12 layers
+01:35:36 root crfm-x21     stanford-crfm/alias-gpt2-small-x21  12 layers
+01:35:39 root crfm-x49     stanford-crfm/battlestar-gpt2-small-x49  12 layers
+01:35:44 root crfm-x81     stanford-crfm/caprica-gpt2-small-x81  12 layers
+01:35:47 root crfm-x343    stanford-crfm/darkmatter-gpt2-small-x343  12 layers
+01:35:52 root crfm-x777    stanford-crfm/expanse-gpt2-small-x777  12 layers
+01:35:55 root german       dbmdz/german-gpt2  12 layers
+01:36:00 root belgpt2      antoiloui/belgpt2  12 layers
+01:36:04 root rinna-ja     rinna/japanese-gpt2-small  12 layers
+01:36:06 root dialogpt     microsoft/DialoGPT-small  12 layers
+01:36:15 root kogpt2       skt/kogpt2-base-v2  12 layers
+01:36:23 root uer-zh       uer/gpt2-chinese-cluecorpussmall  12 layers
+01:36:26 root distilgpt2   distilbert/distilgpt2  6 layers
+01:36:31 root gpt2-medium  openai-community/gpt2-medium  24 layers
+01:36:36 root gpt2-large   openai-community/gpt2-large  36 layers
+01:36:40 root gpt2-xl      openai-community/gpt2-xl  48 layers
+01:36:41 314 models listed, 312 to do
+01:37:36    25/312  55 s  last ai-forever/rugpt3medium_based_on_gpt2 unread None
+01:39:30    50/312  169 s  last Raiff1982/Codette-Ultimate read 0.0526507
+01:41:01    75/312  260 s  last Writer/palmyra-small read 89.9959
+01:42:15   100/312  334 s  last A-240242/legal-gpt2-checkpoints read 89.9952
+01:44:04   125/312  444 s  last BreadAi/MuseCan no reference of this shape None
+01:45:32   150/312  531 s  last opencerebral/Boris-125M read 89.9836
+01:47:04   175/312  624 s  last NibrasShami/DialopGPT-small-HarryPotter read 0.326456
+01:48:37   200/312  717 s  last bekalebendong/pendo-distilgpt2-writing read 2.33545
+01:50:21   225/312  821 s  last jackoyoungblood/TinyStories-v2 read 90.0028
+01:51:37   250/312  896 s  last af1tang/personaGPT unread None
+01:53:23   275/312  1002 s  last zhzh98/gpt2-japanese-english-configD-3k read 89.9711
+01:55:31   300/312  1130 s  last Ray-000/2024s-japanese-gpt2-MTP4 read 89.9901
+01:55:58   312/312  1158 s  last fpadovani/tam-taml-10mb-100mb_seed10 read 89.9708
+01:55:59 wrote 312 rows in 1158 s; 0 left
+exit 0
