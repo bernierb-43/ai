@@ -1,0 +1,60 @@
+{
+ "repo": "potaycat/vinanews-gpt2-kinda",
+ "sha": "ed341d5ed56368af11a3946049a0b6f25e85b9a6",
+ "layers": 12,
+ "turned": false,
+ "src": "internal",
+ "tensors": [
+  {
+   "name": "wpe.weight",
+   "shape": [
+    1024,
+    768
+   ],
+   "file": "wpe_weight.png",
+   "stats": {
+    "n": 786432,
+    "min": -4.72593879699707,
+    "max": 4.074026107788086,
+    "mean": -0.000661481695715338,
+    "sd": 0.1248449832201004,
+    "w99": 0.6977481245994568,
+    "zeros": 0
+   }
+  },
+  {
+   "name": "h.0.attn.c_proj.weight",
+   "shape": [
+    768,
+    768
+   ],
+   "file": "h_0_attn_c_proj_weight.png",
+   "stats": {
+    "n": 589824,
+    "min": -3.277470350265503,
+    "max": 3.2042996883392334,
+    "mean": -0.000193690400919877,
+    "sd": 0.157693013548851,
+    "w99": 0.6374016404151917,
+    "zeros": 0
+   }
+  },
+  {
+   "name": "h.11.attn.c_proj.weight",
+   "shape": [
+    768,
+    768
+   ],
+   "file": "h_11_attn_c_proj_weight.png",
+   "stats": {
+    "n": 589824,
+    "min": -9.142391204833984,
+    "max": 8.950934410095215,
+    "mean": -1.8745402485365048e-05,
+    "sd": 0.18928056955337524,
+    "w99": 0.4747741222381592,
+    "zeros": 0
+   }
+  }
+ ]
+}
