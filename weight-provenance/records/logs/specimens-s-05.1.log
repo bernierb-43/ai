@@ -1,0 +1,12 @@
+22:14:17 request specimens-s-05 {"task": "specimens", "ids": ["openai-community/gpt2-medium", "qikp/hummingbird-350m", "rahul7star/rahul7star-ai-bot-model-v1", "sohammandal01/gpt2-aligned-dpo-full-assignment", "Locutusque/gpt2-xl-conversational", "MLVXN/MicroLLM2", "Socratic-Idiot/GPT-33-Epochs", "aieng-lab/gpt2-xl_requirement-typ
+22:14:17 code 9084c6c | weightprov 0.2
+22:14:17 time left in this job: 3479 s; this round may use 3300 s
+22:14:18 openai-community/gpt2-medium: wpe.weight, h.0.attn.c_proj.weight, h.23.attn.c_proj.weight in 1 s
+22:14:20 qikp/hummingbird-350m: wpe.weight, h.0.attn.c_proj.weight, h.23.attn.c_proj.weight in 2 s
+22:14:22 rahul7star/rahul7star-ai-bot-model-v1: wpe.weight, h.0.attn.c_proj.weight, h.23.attn.c_proj.weight in 2 s
+22:14:25 sohammandal01/gpt2-aligned-dpo-full-assignment: wpe.weight, h.0.attn.c_proj.weight, h.23.attn.c_proj.weight in 3 s
+22:14:27 Locutusque/gpt2-xl-conversational: wpe.weight, h.0.attn.c_proj.weight, h.47.attn.c_proj.weight in 2 s
+22:14:30 MLVXN/MicroLLM2: wpe.weight, h.0.attn.c_proj.weight, h.47.attn.c_proj.weight in 3 s
+22:14:33 Socratic-Idiot/GPT-33-Epochs: wpe.weight, h.0.attn.c_proj.weight, h.47.attn.c_proj.weight in 3 s
+22:14:37 aieng-lab/gpt2-xl_requirement-type: wpe.weight, h.0.attn.c_proj.weight, h.47.attn.c_proj.weight in 3 s
+exit 0 (code 9084c6c)

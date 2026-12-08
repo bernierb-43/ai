@@ -1,0 +1,12 @@
+22:15:13 request specimens-s-07 {"task": "specimens", "ids": ["EasthShin/Youth_Chatbot_Kogpt2-base", "Jinsolllll/2024AI", "KB8407/KoGPT2-PPO", "KingKDB/koGPTV3_contextbasedV3", "UMatterr/teachers_day", "fkskdldh/Delivery-All-Data-5-25", "technicalhub/myGPT_reward_model", "unou/chat2"], "max_seconds": 3300}
+22:15:13 code 9084c6c | weightprov 0.2
+22:15:13 time left in this job: 3479 s; this round may use 3300 s
+22:15:18 EasthShin/Youth_Chatbot_Kogpt2-base: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 5 s
+22:15:21 Jinsolllll/2024AI: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:15:25 KB8407/KoGPT2-PPO: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+22:15:29 KingKDB/koGPTV3_contextbasedV3: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+22:15:33 UMatterr/teachers_day: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+22:15:36 fkskdldh/Delivery-All-Data-5-25: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:15:39 technicalhub/myGPT_reward_model: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:15:42 unou/chat2: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+exit 0 (code 9084c6c)

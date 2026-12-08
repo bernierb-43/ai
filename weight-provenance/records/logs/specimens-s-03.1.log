@@ -1,0 +1,12 @@
+22:11:19 request specimens-s-03 {"task": "specimens", "ids": ["Setpember/Jon_GPT2L_DPO_3props_epi_05", "VladCarare/finetuning-sentiment-model-gpt2-3000-samples-just-head-try2-03072024", "ainize/gpt2-simpsons-script-large", "ma921/gpt2-large_dpo_imdb_noise20_epoch5", "ma921/gpt2-large_dpo_imdb_noise30_epoch5", "menevia16a/DialoGPT-
+22:11:19 code 9084c6c | weightprov 0.2
+22:11:19 time left in this job: 3479 s; this round may use 3300 s
+22:11:23 Setpember/Jon_GPT2L_DPO_3props_epi_05: wpe.weight, h.0.attn.c_proj.weight, h.35.attn.c_proj.weight in 4 s
+22:11:27 VladCarare/finetuning-sentiment-model-gpt2-3000-samples-just-head-try2-03072024: wpe.weight, h.0.attn.c_proj.weight, h.35.attn.c_proj.weight in 4 s
+22:11:32 ainize/gpt2-simpsons-script-large: wpe.weight, h.0.attn.c_proj.weight, h.35.attn.c_proj.weight in 5 s
+22:11:36 ma921/gpt2-large_dpo_imdb_noise20_epoch5: wpe.weight, h.0.attn.c_proj.weight, h.35.attn.c_proj.weight in 4 s
+22:11:39 ma921/gpt2-large_dpo_imdb_noise30_epoch5: wpe.weight, h.0.attn.c_proj.weight, h.35.attn.c_proj.weight in 4 s
+22:11:43 menevia16a/DialoGPT-large-ricksanchez: wpe.weight, h.0.attn.c_proj.weight, h.35.attn.c_proj.weight in 4 s
+22:11:45 openai-community/gpt2-large: wpe.weight, h.0.attn.c_proj.weight, h.35.attn.c_proj.weight in 2 s
+22:11:49 putsan/gpt2-eng-large: wpe.weight, h.0.attn.c_proj.weight, h.35.attn.c_proj.weight in 4 s
+exit 0 (code 9084c6c)

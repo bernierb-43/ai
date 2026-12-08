@@ -1,0 +1,12 @@
+22:15:54 request specimens-s-09 {"task": "specimens", "ids": ["Duino/my-fine-tuned-model-ppo", "FurkanNar/GPT-2_Instruct-v0.5", "Gantenbein/ADDI-FI-GPT2", "GenueAI/InellyOSS-100M", "Gustavosta/MagicPrompt-Dalle", "HamidRezaAttar/gpt2-product-description-generator", "HariVaradhan/AGNI", "Hashif/gpt2_lora-ragV1"], "max_seconds": 330
+22:15:54 code 9084c6c | weightprov 0.2
+22:15:54 time left in this job: 3479 s; this round may use 3300 s
+22:15:57 Duino/my-fine-tuned-model-ppo: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:16:00 FurkanNar/GPT-2_Instruct-v0.5: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:16:03 Gantenbein/ADDI-FI-GPT2: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:16:06 GenueAI/InellyOSS-100M: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:16:09 Gustavosta/MagicPrompt-Dalle: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:16:14 HamidRezaAttar/gpt2-product-description-generator: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+22:16:18 HariVaradhan/AGNI: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 5 s
+22:16:22 Hashif/gpt2_lora-ragV1: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+exit 0 (code 9084c6c)

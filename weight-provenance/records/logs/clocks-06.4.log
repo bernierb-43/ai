@@ -1,0 +1,5 @@
+21:27:46 request clocks-06 {"task": "clocks", "ids": ["abhinav-gothwal-safe-gen-ai/gpt2-dpo-full-safe", "debela-arg/dialogpt-am-medium-context", "deepparag/Aeona", "nikhilkumar42/gpt2-medium-ppo-full-ft", "openai-community/gpt2-medium", "qikp/hummingbird-350m", "rahul7star/rahul7star-ai-bot-model-v1", "sohammandal01/gpt2-alig
+21:27:46 code 9084c6c | weightprov 0.2
+21:27:46 time left in this job: 437 s; this round may use 287 s
+21:27:49 left for the next round: 4 (openai-community/gpt2-medium, qikp/hummingbird-350m, rahul7star/rahul7star-ai-bot-model-v1, sohammandal01/gpt2-aligned-dpo-full-assignment)
+exit 3 (code 9084c6c)

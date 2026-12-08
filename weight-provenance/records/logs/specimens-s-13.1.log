@@ -1,0 +1,12 @@
+22:17:58 request specimens-s-13 {"task": "specimens", "ids": ["ariG23498/gpt-updated", "benjamin/gerpt2", "benjamin/gpt2-wechsel-german", "bhargavi909/Pixprompt", "bigjoedata/trump-gpt2-sm", "blacroc/my-awesome-llm", "blank4hd/airline-sentiment-gpt2-improved-sft", "brando/tfa_output_2025_m02_d02_t23h_28m_54s"], "max_seconds": 3300
+22:17:58 code 9084c6c | weightprov 0.2
+22:17:58 time left in this job: 3479 s; this round may use 3300 s
+22:18:01 ariG23498/gpt-updated: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:18:04 benjamin/gerpt2: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+22:18:09 benjamin/gpt2-wechsel-german: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+22:18:12 bhargavi909/Pixprompt: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:18:16 bigjoedata/trump-gpt2-sm: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+22:18:19 blacroc/my-awesome-llm: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+22:18:22 blank4hd/airline-sentiment-gpt2-improved-sft: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:18:25 brando/tfa_output_2025_m02_d02_t23h_28m_54s: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+exit 0 (code 9084c6c)

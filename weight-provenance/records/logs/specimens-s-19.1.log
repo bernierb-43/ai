@@ -1,0 +1,12 @@
+22:20:14 request specimens-s-19 {"task": "specimens", "ids": ["nicholasbien/gpt2_finetuned-20k-2_4-custom", "nkmallya/aligned-gpt2", "openai-community/gpt2", "pkailin2002/gpt2-tuned-expanded", "polypo/gpt2-expansion", "potaycat/vinanews-gpt2-kinda", "programORdie2/trumpgpt", "qifuning/gpt2-tomatoes"], "max_seconds": 3300}
+22:20:14 code 9084c6c | weightprov 0.2
+22:20:14 time left in this job: 3479 s; this round may use 3300 s
+22:20:18 nicholasbien/gpt2_finetuned-20k-2_4-custom: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:20:20 nkmallya/aligned-gpt2: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:20:22 openai-community/gpt2: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+22:20:27 pkailin2002/gpt2-tuned-expanded: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+22:20:29 polypo/gpt2-expansion: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:20:34 potaycat/vinanews-gpt2-kinda: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+22:20:37 programORdie2/trumpgpt: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:20:40 qifuning/gpt2-tomatoes: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+exit 0 (code 9084c6c)

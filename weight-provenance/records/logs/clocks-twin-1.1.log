@@ -1,0 +1,22 @@
+22:03:05 request clocks-twin-1 {"task": "clocks", "ids": ["openai-community/gpt2-medium", "jackoyoungblood/TinyStoriesProject", "Gantenbein/ADDI-FI-GPT2", "MiniLLM/MiniLLM-gpt2-120M", "PeterMcMaster999/Mymic", "garak-llm/attackgeneration-toxicity_gpt2", "iko-01/gpt2_oasst1_50pct", "mNLP-project/gpt2-finetuned-mcqa-sciq"], "refs":
+22:03:05 code 9084c6c | weightprov 0.2
+22:03:05 time left in this job: 3478 s; this round may use 3300 s
+22:03:08   fetched openai-community/gpt2 (548 MB in 1 s)
+22:03:14   fetched openai-community/gpt2-medium (1520 MB in 4 s)
+22:08:05 openai-community/gpt2-medium: answers yes clocks A,B,C,D, 98 matrices, 296 s
+22:08:08   fetched skt/kogpt2-base-v2 (513 MB in 2 s)
+22:08:11   fetched jackoyoungblood/TinyStoriesProject (498 MB in 2 s)
+22:09:44 jackoyoungblood/TinyStoriesProject: answers yes clocks A,B,C,D, 50 matrices, 96 s
+22:09:47   fetched Gantenbein/ADDI-FI-GPT2 (510 MB in 3 s)
+22:11:21 Gantenbein/ADDI-FI-GPT2: answers yes clocks A,B,C,D, 51 matrices, 97 s
+22:11:25   fetched MiniLLM/MiniLLM-gpt2-120M (498 MB in 3 s)
+22:12:58 MiniLLM/MiniLLM-gpt2-120M: answers yes clocks A,B,C,D, 50 matrices, 97 s
+22:13:01   fetched PeterMcMaster999/Mymic (498 MB in 3 s)
+22:14:34 PeterMcMaster999/Mymic: answers yes clocks A,B,C,D, 50 matrices, 96 s
+22:14:37   fetched garak-llm/attackgeneration-toxicity_gpt2 (498 MB in 2 s)
+22:16:07 garak-llm/attackgeneration-toxicity_gpt2: answers yes clocks A,B,C,D, 50 matrices, 93 s
+22:16:11   fetched iko-01/gpt2_oasst1_50pct (498 MB in 3 s)
+22:17:41 iko-01/gpt2_oasst1_50pct: answers yes clocks A,B,C,D, 50 matrices, 94 s
+22:17:44   fetched mNLP-project/gpt2-finetuned-mcqa-sciq (498 MB in 2 s)
+22:19:16 mNLP-project/gpt2-finetuned-mcqa-sciq: answers yes clocks A,B,C,D, 50 matrices, 95 s
+exit 0 (code 9084c6c)

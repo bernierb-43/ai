@@ -1,0 +1,12 @@
+22:03:17 request clocks-twin-2 {"task": "clocks", "ids": ["muhamaddkhaledd/Skin_Diseases_Chatbot", "nbtpj/bs3v3_gpt2_cnndm", "openai-community/gpt2", "yuntian-deng/gpt2-implicit-cot-multiplication-20-digits"], "refs": {"muhamaddkhaledd/Skin_Diseases_Chatbot": "openai-community/gpt2", "nbtpj/bs3v3_gpt2_cnndm": "openai-community/gp
+22:03:17 code 9084c6c | weightprov 0.2
+22:03:17 time left in this job: 3479 s; this round may use 3300 s
+22:03:25   fetched openai-community/gpt2 (548 MB in 5 s)
+22:03:32   fetched muhamaddkhaledd/Skin_Diseases_Chatbot (498 MB in 5 s)
+22:06:00 muhamaddkhaledd/Skin_Diseases_Chatbot: answers yes clocks A,B,C,D, 50 matrices, 155 s
+22:06:06   fetched nbtpj/bs3v3_gpt2_cnndm (498 MB in 5 s)
+22:08:36 nbtpj/bs3v3_gpt2_cnndm: answers yes clocks A,B,C,D, 50 matrices, 156 s
+22:11:10 openai-community/gpt2: answers yes clocks A,B,C,D, 50 matrices, 153 s
+22:11:16   fetched yuntian-deng/gpt2-implicit-cot-multiplication-20-digits (498 MB in 6 s)
+22:13:59 yuntian-deng/gpt2-implicit-cot-multiplication-20-digits: answers yes clocks A,B,C,D, 50 matrices, 169 s
+exit 0 (code 9084c6c)

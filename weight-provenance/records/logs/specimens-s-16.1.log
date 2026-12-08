@@ -1,0 +1,12 @@
+22:19:00 request specimens-s-16 {"task": "specimens", "ids": ["huggingtweets/femoidfurry", "iamfadi/ecthr-gpt2-pytorch", "ismaelfaro/gpt2-poems.en", "jarod0411/controlGPT", "jarod0411/linker_v6", "joaosollatori/small-agentic-model-1.5B", "jvelja/ppo-ppo-gpt2-imdb-epoch-1-epoch-3", "k1tub/gpt2_sd_prompts"], "max_seconds": 3300}
+22:19:00 code 9084c6c | weightprov 0.2
+22:19:00 time left in this job: 3479 s; this round may use 3300 s
+22:19:03 huggingtweets/femoidfurry: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:19:05 iamfadi/ecthr-gpt2-pytorch: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+22:19:07 ismaelfaro/gpt2-poems.en: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+22:19:09 jarod0411/controlGPT: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+22:19:11 jarod0411/linker_v6: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+22:19:13 joaosollatori/small-agentic-model-1.5B: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+22:19:16 jvelja/ppo-ppo-gpt2-imdb-epoch-1-epoch-3: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+22:19:18 k1tub/gpt2_sd_prompts: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+exit 0 (code 9084c6c)

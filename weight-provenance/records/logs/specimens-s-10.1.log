@@ -1,0 +1,12 @@
+22:16:44 request specimens-s-10 {"task": "specimens", "ids": ["Holarissun/gpt2full-airl_sft-imdb-seqsampler", "JK-TK/gypt-finetuned2", "JakeTurner616/Adonalsium-gpt2", "MHGanainy/gpt2-xl-lora-multi-shared-512-top", "Nagavardhan/gita-text-generation-gpt2", "Notbobjoe/TalkT2-0.1b", "Odd-Guy/my-awesome-llm", "PavanNaik111/gpt2-sugges
+22:16:44 code 9084c6c | weightprov 0.2
+22:16:44 time left in this job: 3479 s; this round may use 3300 s
+22:16:47 Holarissun/gpt2full-airl_sft-imdb-seqsampler: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:16:51 JK-TK/gypt-finetuned2: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:16:54 JakeTurner616/Adonalsium-gpt2: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:16:57 MHGanainy/gpt2-xl-lora-multi-shared-512-top: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:17:00 Nagavardhan/gita-text-generation-gpt2: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:17:04 Notbobjoe/TalkT2-0.1b: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+22:17:06 Odd-Guy/my-awesome-llm: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:17:10 PavanNaik111/gpt2-suggestions-str8bat: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+exit 0 (code 9084c6c)

@@ -1,0 +1,60 @@
+{
+ "repo": "gofilipa/LoveIsBlind_Postpods",
+ "sha": "3aa13f1335360b95f5c10aa85884324c9a94bf0c",
+ "layers": 12,
+ "turned": false,
+ "src": "internal",
+ "tensors": [
+  {
+   "name": "wpe.weight",
+   "shape": [
+    1024,
+    768
+   ],
+   "file": "wpe_weight.png",
+   "stats": {
+    "n": 786432,
+    "min": -4.488892078399658,
+    "max": 4.010373592376709,
+    "mean": -0.0006792458589188755,
+    "sd": 0.1226060539484024,
+    "w99": 0.6904429793357849,
+    "zeros": 0
+   }
+  },
+  {
+   "name": "h.0.attn.c_proj.weight",
+   "shape": [
+    768,
+    768
+   ],
+   "file": "h_0_attn_c_proj_weight.png",
+   "stats": {
+    "n": 589824,
+    "min": -3.2877304553985596,
+    "max": 3.0421013832092285,
+    "mean": -0.00016514395247213542,
+    "sd": 0.1468571573495865,
+    "w99": 0.5874082446098328,
+    "zeros": 0
+   }
+  },
+  {
+   "name": "h.11.attn.c_proj.weight",
+   "shape": [
+    768,
+    768
+   ],
+   "file": "h_11_attn_c_proj_weight.png",
+   "stats": {
+    "n": 589824,
+    "min": -8.87197208404541,
+    "max": 8.694475173950195,
+    "mean": -4.930396971758455e-05,
+    "sd": 0.1819111406803131,
+    "w99": 0.45995578169822693,
+    "zeros": 0
+   }
+  }
+ ]
+}
