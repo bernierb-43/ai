@@ -1,0 +1,12 @@
+22:20:22 request specimens-s-20 {"task": "specimens", "ids": ["refipsai/MMA11", "refipsai/MMN11", "rohan-s/AIKipling", "sachalmalick/gpt2-transprop-ft-featherweight", "sahithdehaze/my-trained-model", "sai52/Medical_QA_GPT2", "samhitmantrala/c1", "suchirsalhan/B-GPT-tr-fineweb-intermediate"], "max_seconds": 3300}
+22:20:22 code 9084c6c | weightprov 0.2
+22:20:22 time left in this job: 3479 s; this round may use 3300 s
+22:20:25 refipsai/MMA11: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:20:27 refipsai/MMN11: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+22:20:30 rohan-s/AIKipling: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+22:20:32 sachalmalick/gpt2-transprop-ft-featherweight: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+22:20:35 sahithdehaze/my-trained-model: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:20:36 sai52/Medical_QA_GPT2: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+22:20:38 samhitmantrala/c1: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+22:20:40 suchirsalhan/B-GPT-tr-fineweb-intermediate: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+exit 0 (code 9084c6c)
