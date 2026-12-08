@@ -1,0 +1,39 @@
+02:23:16 request random-gpt2-5 {"task": "sweep", "filters": ["gpt2"], "limit": 30000, "sort": "createdAt", "random": {"n": 3000, "seed": 1}, "shard": [5, 6], "max_seconds": 1400, "workers": 4}
+02:23:23 root openai-gpt2  openai-community/gpt2  12 layers
+02:23:30 root crfm-x21     stanford-crfm/alias-gpt2-small-x21  12 layers
+02:23:35 root crfm-x49     stanford-crfm/battlestar-gpt2-small-x49  12 layers
+02:23:41 root crfm-x81     stanford-crfm/caprica-gpt2-small-x81  12 layers
+02:23:47 root crfm-x343    stanford-crfm/darkmatter-gpt2-small-x343  12 layers
+02:23:53 root crfm-x777    stanford-crfm/expanse-gpt2-small-x777  12 layers
+02:23:59 root german       dbmdz/german-gpt2  12 layers
+02:24:05 root belgpt2      antoiloui/belgpt2  12 layers
+02:24:11 root rinna-ja     rinna/japanese-gpt2-small  12 layers
+02:24:16 root dialogpt     microsoft/DialoGPT-small  12 layers
+02:24:27 root kogpt2       skt/kogpt2-base-v2  12 layers
+02:24:38 root uer-zh       uer/gpt2-chinese-cluecorpussmall  12 layers
+02:24:41 root distilgpt2   distilbert/distilgpt2  6 layers
+02:24:49 root gpt2-medium  openai-community/gpt2-medium  24 layers
+02:24:57 root gpt2-large   openai-community/gpt2-large  36 layers
+02:25:04 root gpt2-xl      openai-community/gpt2-xl  48 layers
+02:25:15 465 models listed, 460 to do
+02:26:48    25/460  93 s  last jiachenjiang/aligned-GPT2 read 7.94722
+02:27:45    50/460  151 s  last DBangshu/GPT2_4_0 read 1.02855
+02:29:03    75/460  228 s  last YusufBayram-Personal/openai-community-gpt2_ag_news_round_9 read 1.1333
+02:30:16   100/460  302 s  last Darklight0012/MatGPTxl-FineWeb-Edu-10B unread None
+02:31:20   125/460  365 s  last fawern/gpt2-wikitext-text-generation read 0.462723
+02:32:23   150/460  429 s  last nteku1/gpt2_standard read 0.172757
+02:33:56   175/460  522 s  last tensorblock/gpt2-alpaca-GGUF unread None
+02:35:25   200/460  610 s  last DrNicefellow/GPT-2-Large-20k-steps read 90.0001
+02:36:30   225/460  676 s  last ashishc1/ppo_full read 0.140667
+02:37:31   250/460  736 s  last Guinevere22/planarian-gpt2 read 1.04462
+02:38:47   275/460  812 s  last 0rn0/gpt2-30m-tinystories unread None
+02:39:57   300/460  882 s  last francesca9805/swa-100mb-after-wc-uniform-newlex-after-ckpt500-packed-bfdiso_seed10 read 89.1278
+02:41:29   325/460  974 s  last cidacoder/reddit_selfData_WeddingPlanner-model read 0.0303602
+02:42:52   350/460  1057 s  last Alqayed2024/gpt2-medium-finetuned-wikitext2-re2al read 1.45444
+02:43:59   375/460  1124 s  last OpenFinAL/FINGPT_QA_GPT2V10 read 0.56391
+02:45:14   400/460  1199 s  last maanasharma5/dialect-debiasing-gpt2-medium-translated-pnlogmse-e1-r1_eval-n1.0-smaller_lora unread None
+02:46:44   425/460  1290 s  last goldfish-models/vec_latn_10mb no reference of this shape None
+02:47:32   450/460  1338 s  last RichardErkhov/ethzanalytics_-_ai-msgbot-gpt2-XL-dialogue-8bits no reference of this shape None
+02:47:57   460/460  1362 s  last pynk17/distilgpt2-finetuned-toxicity read 1.71591
+02:47:57 wrote 460 rows in 1362 s; 0 left
+exit 0
