@@ -1,10 +1,18 @@
-06:35:01 request replies-1 {"task": "replies", "ids": ["rashidiqra/gpt2-dpo", "iko-01/gpt2_oasst1_50pct", "MiniLLM/init-gpt2-120M", "stanford-crfm/alias-gpt2-small-x21", "stanford-crfm/expanse-gpt2-small-x777", "yuntian-deng/gpt2-implicit-cot-multiplication-20-digits", "skt/kogpt2-base-v2"], "est_seconds": 240, "max_seconds":
-06:35:01 code a176ab1 | weightprov 0.2
-06:35:01 time left in this job: 3479 s; this round may use 3300 s
-Traceback (most recent call last):
-  File "/home/runner/work/_temp/wp-code/run_request.py", line 81, in <module>
-    import replies
-  File "/home/runner/work/_temp/wp-code/replies.py", line 20, in <module>
-    import torch
-ModuleNotFoundError: No module named 'torch'
-exit 1 (code a176ab1)
+06:38:26 request replies-1 {"task": "replies", "ids": ["rashidiqra/gpt2-dpo", "iko-01/gpt2_oasst1_50pct", "MiniLLM/init-gpt2-120M", "stanford-crfm/alias-gpt2-small-x21", "stanford-crfm/expanse-gpt2-small-x777", "yuntian-deng/gpt2-implicit-cot-multiplication-20-digits", "skt/kogpt2-base-v2"], "est_seconds": 240, "max_seconds":
+06:38:26 code 55ad9c9 | weightprov 0.2
+06:38:26 time left in this job: 3479 s; this round may use 3300 s
+06:38:30   fetched rashidiqra/gpt2-dpo (498 MB in 1 s)
+06:38:58 rashidiqra/gpt2-dpo: answers yes, 50 matrices, 30 s
+06:39:00   fetched iko-01/gpt2_oasst1_50pct (498 MB in 1 s)
+06:39:28 iko-01/gpt2_oasst1_50pct: answers yes, 50 matrices, 30 s
+06:39:30   fetched MiniLLM/init-gpt2-120M (498 MB in 1 s)
+06:39:57 MiniLLM/init-gpt2-120M: answers yes, 50 matrices, 29 s
+06:39:59   fetched stanford-crfm/alias-gpt2-small-x21 (261 MB in 1 s)
+06:40:28 stanford-crfm/alias-gpt2-small-x21: answers yes, 51 matrices, 31 s
+06:40:30   fetched stanford-crfm/expanse-gpt2-small-x777 (261 MB in 1 s)
+06:40:58 stanford-crfm/expanse-gpt2-small-x777: answers yes, 51 matrices, 30 s
+06:41:01   fetched yuntian-deng/gpt2-implicit-cot-multiplication-20-digits (498 MB in 1 s)
+06:41:28 yuntian-deng/gpt2-implicit-cot-multiplication-20-digits: answers yes, 50 matrices, 30 s
+06:41:30   fetched skt/kogpt2-base-v2 (513 MB in 1 s)
+06:41:36 skt/kogpt2-base-v2: answers no, 51 matrices, 7 s
+exit 0 (code 55ad9c9)

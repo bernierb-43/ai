@@ -1,0 +1,8 @@
+repo,sha,answers,n_layer,width,vocab_rows,mass_on_numbers,bits_per_answer,matrices,seconds,when,note,src,code
+rashidiqra/gpt2-dpo,d96ab004c57788dfdd1cf99b1ef9b06253a31596,yes,12,768,50257,0.8065,6.1505,50,30.4,2026-12-08 06:38:58,,internal,55ad9c9
+iko-01/gpt2_oasst1_50pct,14c638653fb0de44c030898ea9e2df5892605f6f,yes,12,768,50257,0.8813,5.6601,50,30.3,2026-12-08 06:39:28,,internal,55ad9c9
+MiniLLM/init-gpt2-120M,cef47b6df84c00ef609629d74f1d589e15507e06,yes,12,768,50257,0.6449,4.3775,50,29.2,2026-12-08 06:39:57,,internal,55ad9c9
+stanford-crfm/alias-gpt2-small-x21,ef2e2aa6e81351c5d01ea11ec5a6a0f631c72180,yes,12,768,50257,0.8455,5.3978,51,30.9,2026-12-08 06:40:28,,internal,55ad9c9
+stanford-crfm/expanse-gpt2-small-x777,1a3988b4f158d80cf8f72df885ea258783317434,yes,12,768,50257,0.8213,5.5703,51,30.1,2026-12-08 06:40:58,,internal,55ad9c9
+yuntian-deng/gpt2-implicit-cot-multiplication-20-digits,1cb06c0f06160ad5cb7664a0da702ee6782ce8e7,yes,12,768,50257,0.0271,2.7732,50,29.9,2026-12-08 06:41:28,,internal,55ad9c9
+skt/kogpt2-base-v2,d0c0df48bf2b2c9350dd855021a5b216f560c0c7,no,,,51200,,,51,7.2,2026-12-08 06:41:36,"vocabulary is not GPT-2's, so the numbers are different tokens: optics only",internal,55ad9c9
