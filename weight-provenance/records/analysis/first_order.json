@@ -1,0 +1,130 @@
+{
+ "src": "internal",
+ "models": [
+  "MiniLLM/MiniLLM-gpt2-120M",
+  "MiniLLM/SFT-gpt2-120M",
+  "MiniLLM/init-gpt2-120M",
+  "TahiraAbbas/gpt2-wikitext",
+  "amitom/DialoGPT-gpt2-TIES",
+  "asciibase64/gpt2-c4",
+  "distilbert/distilgpt2",
+  "garak-llm/attackgeneration-toxicity_gpt2",
+  "iko-01/gpt2_oasst1_50pct",
+  "microsoft/DialoGPT-small",
+  "openai-community/gpt2",
+  "rashidiqra/gpt2-dpo",
+  "stanford-crfm/alias-gpt2-small-x21",
+  "stanford-crfm/battlestar-gpt2-small-x49",
+  "stanford-crfm/caprica-gpt2-small-x81",
+  "stanford-crfm/darkmatter-gpt2-small-x343",
+  "stanford-crfm/expanse-gpt2-small-x777"
+ ],
+ "families": [
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "own:asciibase64/gpt2-c4",
+  "distilgpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "dialogpt",
+  "openai-gpt2",
+  "openai-gpt2",
+  "crfm-x21",
+  "crfm-x49",
+  "crfm-x81",
+  "crfm-x343",
+  "crfm-x777"
+ ],
+ "n_models": 17,
+ "n_pairs": 136,
+ "probe_lists": 200,
+ "boot": 200,
+ "noise": {
+  "answer_angle": {
+   "median_se": 0.19945,
+   "median_pi_noise": 165.51,
+   "share_pairs_pi_above_3": 1.0
+  },
+  "simplex": {
+   "median_se": 0.01147,
+   "median_pi_noise": 137.58,
+   "share_pairs_pi_above_3": 1.0
+  },
+  "bounce": {
+   "median_se": 0.94971,
+   "median_pi_noise": 38.54,
+   "share_pairs_pi_above_3": 1.0
+  }
+ },
+ "error_correlation": {
+  "answer_angle|simplex": 0.7128372704758241,
+  "answer_angle|bounce": 0.24297545449836563,
+  "simplex|bounce": 0.16953255058113453
+ },
+ "signal_correlation": {
+  "answer_angle|simplex": {
+   "spearman": 0.9641,
+   "mantel_p": 0.0005
+  },
+  "answer_angle|bounce": {
+   "spearman": 0.2874,
+   "mantel_p": 0.1
+  },
+  "answer_angle|weights_stretch": {
+   "spearman": -0.0874,
+   "mantel_p": 0.5267
+  },
+  "simplex|bounce": {
+   "spearman": 0.1895,
+   "mantel_p": 0.2934
+  },
+  "simplex|weights_stretch": {
+   "spearman": -0.1224,
+   "mantel_p": 0.3863
+  },
+  "bounce|weights_stretch": {
+   "spearman": 0.0642,
+   "mantel_p": 0.6172
+  }
+ },
+ "mswd": {
+  "median": 1068.17,
+  "q25": 401.619,
+  "q75": 1752.975,
+  "share_above_2": 0.9926,
+  "df": 2
+ },
+ "family_score": {
+  "answer_angle": {
+   "score": 0.3175,
+   "ci95": [
+    0.136,
+    0.5042
+   ]
+  },
+  "simplex": {
+   "score": 0.3014,
+   "ci95": [
+    0.133,
+    0.4903
+   ]
+  },
+  "bounce": {
+   "score": 0.4478,
+   "ci95": [
+    0.2451,
+    0.686
+   ]
+  },
+  "weights_stretch": {
+   "score": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ]
+  }
+ }
+}

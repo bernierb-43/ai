@@ -19,13 +19,20 @@ clock is scored against them, the way an unknown age is checked against Fish Can
 
 | Clock | Expected closure | Why |
 |---|---|---|
-| A. Number-list answers (bounce angle, position in the simplex, angle to GPT-2) | Low | Measured: 64.7° of change from SFT alone. Answers follow the recipe. |
+| A. Number-list answers: level (answer angle, simplex position) and bounce | Low | Measured: 64.7° of change from SFT alone. Answers follow the recipe. |
 | B. Rare-token answers | High | Rows of the token table for tokens absent from fine-tune data get no gradient. Plate IV shows the same for positions: rows outside the 64-token windows did not change by a single bit after 100 steps. |
 | C. Unprompted text | Medium, untested | Reflects the pretraining-data prior. Cheap to collect. |
 | D. Long-position answers | High for absolute-position models | Position-table rows beyond a fine-tune's window are not trained. Only for GPT-2-style models; weak for rotary-position models. |
 
-**Bounce angle and position in the simplex are one clock (A), not two.** Both are read off the same answer
-distributions, so their agreement proves nothing. Treat them as two readouts of clock A.
+**Clock A has two readouts, not three.** Step 0 on the 17 models (`records/analysis/first_order.json`) showed:
+- answer angle and position in the simplex are one readout: errors correlate at 0.71 and their pair distances rank
+  alike (Spearman 0.96, Mantel p 0.0005);
+- the bounce profile is partly separate: errors correlate at only 0.24 and 0.17 with the other two, and its distances
+  rank only weakly with them (0.29, p 0.10; 0.19, p 0.29). It measures how answers change along a list, not where they
+  sit;
+- none of the three sorts families: 0.32 (95% 0.14 to 0.50), 0.30 (0.13 to 0.49) and 0.45 (0.25 to 0.69), against
+  1.00 for the weights. Bounce is the least bad, and its interval still includes chance (0.5).
+Keep two readouts of clock A: its level (answer angle) and its bounce.
 
 Clocks B, C and D keep the same answer space as A (the next number from 1 to 100, or the full GPT-2 vocabulary for C).
 Distances therefore stay comparable: the Bhattacharyya angle, arccos Σ√(p q), between distributions.
@@ -73,6 +80,26 @@ Distances therefore stay comparable: the Bhattacharyya angle, arccos Σ√(p q),
   themselves for `replies` and `impacts` requests.
 
 ## Steps
+
+### 0. First-order checks: the standard first step of every run
+
+Before any tuning, optimisation or new clock, run `first_order.py` on whatever data exist and read its output
+(`records/analysis/first_order.json`). It reports, for every readout:
+
+1. the noise floor: a bootstrap over the shared probe lists, paired across models. The probabilities are exact, so this
+   is the noise from which probes were chosen, not sampling noise; the twins (second seed) add sampling noise;
+2. the signal in its own noise, Π_noise = distance / standard error;
+3. the **error correlation** between readouts: correlated errors mean they are not independent measurements;
+4. the signal correlation between readouts and with the weights: Spearman plus a Mantel permutation test;
+5. an **MSWD-style consistency test**: the generalised least-squares mean of the readouts with the bootstrap
+   covariance, and chi-square / (k − 1). Read it with care: the readouts are put on a common scale by their own spread,
+   which is a choice, not a physical unit, and when the noise is very small (Π_noise 38 to 165 on the first run) any
+   two different measures give MSWD far above 1 (median 1,068 on the first run). Error correlation and the Mantel test
+   are the informative checks; MSWD becomes informative once the clocks are put on one physical scale (step 4a);
+6. the family score with a bootstrap interval.
+
+Any later combination of clocks uses inverse-variance weights only if step 3 shows uncorrelated errors; otherwise
+the full covariance. Rerun step 0 whenever new clocks or models arrive.
 
 ### 1. One ruler for weight angles
 
