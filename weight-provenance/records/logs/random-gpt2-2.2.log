@@ -1,0 +1,22 @@
+02:41:33 request random-gpt2-2 {"task": "sweep", "filters": ["gpt2"], "limit": 30000, "sort": "createdAt", "random": {"n": 3000, "seed": 1}, "shard": [2, 6], "max_seconds": 1400, "workers": 4}
+02:41:43 root openai-gpt2  openai-community/gpt2  12 layers
+02:41:52 root crfm-x21     stanford-crfm/alias-gpt2-small-x21  12 layers
+02:42:01 root crfm-x49     stanford-crfm/battlestar-gpt2-small-x49  12 layers
+02:42:10 root crfm-x81     stanford-crfm/caprica-gpt2-small-x81  12 layers
+02:42:19 root crfm-x343    stanford-crfm/darkmatter-gpt2-small-x343  12 layers
+02:42:29 root crfm-x777    stanford-crfm/expanse-gpt2-small-x777  12 layers
+02:42:38 root german       dbmdz/german-gpt2  12 layers
+02:42:49 root belgpt2      antoiloui/belgpt2  12 layers
+02:42:59 root rinna-ja     rinna/japanese-gpt2-small  12 layers
+02:43:07 root dialogpt     microsoft/DialoGPT-small  12 layers
+02:43:24 root kogpt2       skt/kogpt2-base-v2  12 layers
+02:43:42 root uer-zh       uer/gpt2-chinese-cluecorpussmall  12 layers
+02:43:46 root distilgpt2   distilbert/distilgpt2  6 layers
+02:43:55 root gpt2-medium  openai-community/gpt2-medium  24 layers
+02:44:06 root gpt2-large   openai-community/gpt2-large  36 layers
+02:44:15 root gpt2-xl      openai-community/gpt2-xl  48 layers
+02:44:27 511 models listed, 31 to do
+02:46:04    25/31  97 s  last Leavingseason/memory-compressor-1752766313 read 25.8703
+02:46:13    31/31  106 s  last nlparabic/res_nw_arabiangpt1.5 unread None
+02:46:13 wrote 31 rows in 106 s; 0 left
+exit 0
