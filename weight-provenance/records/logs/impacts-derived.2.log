@@ -1,0 +1,51 @@
+02:03:53 request impacts-derived {"task": "impacts", "ids": ["rashidiqra/gpt2-dpo", "TahiraAbbas/gpt2-wikitext", "MiniLLM/init-gpt2-120M", "MiniLLM/SFT-gpt2-120M", "MiniLLM/MiniLLM-gpt2-120M", "iko-01/gpt2_oasst1_50pct", "garak-llm/attackgeneration-toxicity_gpt2", "yuntian-deng/gpt2-implicit-cot-multiplication-20-digits", "asciibas
+02:06:45 roots: openai-gpt2 crfm-x21 crfm-x49 crfm-x81 crfm-x343 crfm-x777 german belgpt2 rinna-ja dialogpt kogpt2 uer-zh distilgpt2 gpt2-medium gpt2-large gpt2-xl
+02:06:50   fetched MiniLLM/MiniLLM-gpt2-120M (498 MB in 4 s)
+02:07:53   all          free  124439808  pairs 16.27>14.85 repeat 1.47>0.45 place 15.76>9.16  ref 0.6880  all 0.1984 deg  rank 2.7  52 s
+02:08:34   tokens       free   38597376  pairs 16.27>16.18 repeat 1.47>1.44 place 15.76>15.28  ref 0.0011  all 0.1460 deg  rank 1.1  41 s
+02:09:07   positions    free     786432  pairs 16.27>16.26 repeat 1.47>1.43 place 15.76>15.74  ref 0.0000  all 0.0033 deg  rank 5.9  33 s
+02:09:42   attention    free   28311552  pairs 16.27>15.10 repeat 1.47>0.18 place 15.76>12.50  ref 0.0230  all 0.0865 deg  rank 2.3  35 s
+02:10:21   mlp          free   56623104  pairs 16.27>14.70 repeat 1.47>0.33 place 15.76>11.87  ref 0.3148  all 0.1220 deg  rank 2.5  39 s
+02:10:54   norms        free      38400  pairs 16.27>15.94 repeat 1.47>0.98 place 15.76>15.41  ref 0.0040  all 0.0041 deg  rank None  33 s
+02:11:29   adapter      free     147456  pairs 16.27>15.03 repeat 1.47>0.10 place 15.76>13.32  ref 0.0675  all 0.7624 deg  rank 2.5  35 s
+02:11:57   last2        free   14177280  pairs 16.27>15.66 repeat 1.47>1.30 place 15.76>14.03  ref 0.0108  all 0.0662 deg  rank 2.0  28 s
+02:12:43   load:pairs   free  124439808  pairs 16.27>14.01 repeat 1.47>9.53 place 15.76>13.64  ref 2.1245  all 0.2042 deg  rank 2.5  46 s
+02:13:30   load:repeat  free  124439808  pairs 16.27>34.55 repeat 1.47>0.53 place 15.76>32.01  ref 0.4996  all 0.1504 deg  rank 3.1  47 s
+02:14:16   load:place   free  124439808  pairs 16.27>18.94 repeat 1.47>9.75 place 15.76>5.94  ref 1.2632  all 0.2113 deg  rank 2.0  46 s
+02:15:02   text:time    free  124439808  pairs 16.27>16.65 repeat 1.47>1.20 place 15.76>16.23  ref 1.7905  all 0.1894 deg  rank 4.7  46 s
+02:15:48   text:space   free  124439808  pairs 16.27>17.09 repeat 1.47>1.14 place 15.76>16.69  ref 1.8106  all 0.1849 deg  rank 4.6  46 s
+02:16:34   text:persona free  124439808  pairs 16.27>17.06 repeat 1.47>1.11 place 15.76>17.06  ref 1.0753  all 0.1848 deg  rank 4.2  46 s
+02:17:21   text:numbers free  124439808  pairs 16.27>16.92 repeat 1.47>1.73 place 15.76>16.65  ref 0.1659  all 0.1850 deg  rank 3.1  47 s
+02:17:55   match:all    free  124439808  pairs 16.27>15.13 repeat 1.47>12.43 place 15.76>7.39  ref 4.3519  all 0.3421 deg  rank 2.9  33 s
+02:18:55   match:tokens free   38597376  pairs 16.27>15.79 repeat 1.47>1.37 place 15.76>13.58  ref 0.0213  all 0.6719 deg  rank 1.1  60 s
+02:21:31   match:positions free     786432  pairs 16.27>16.06 repeat 1.47>1.38 place 15.76>15.30  ref 0.0014  all 0.0476 deg  rank 3.3  157 s
+02:21:56   match:attention free   28311552  pairs 16.27>15.04 repeat 1.47>7.14 place 15.76>10.74  ref 0.1783  all 0.1600 deg  rank 2.4  25 s
+02:22:23   match:mlp    free   56623104  pairs 16.27>14.74 repeat 1.47>7.72 place 15.76>10.36  ref 2.7691  all 0.2263 deg  rank 2.8  27 s
+02:22:58   match:norms  free      38400  pairs 16.27>15.20 repeat 1.47>1.90 place 15.76>14.61  ref 0.0683  all 0.0128 deg  rank None  36 s
+02:23:19   match:last2  free   14177280  pairs 16.27>15.15 repeat 1.47>2.47 place 15.76>12.97  ref 0.0329  all 0.1215 deg  rank 2.0  21 s
+02:23:19 MiniLLM/MiniLLM-gpt2-120M: 22 impacts in 994 s
+02:23:25   fetched iko-01/gpt2_oasst1_50pct (498 MB in 5 s)
+02:24:25   all          free  124439808  pairs 19.15>15.01 repeat 0.91>0.43 place 16.21>9.83  ref 1.3770  all 0.1946 deg  rank 2.7  50 s
+02:25:03   tokens       free   38597376  pairs 19.15>19.00 repeat 0.91>0.90 place 16.21>15.69  ref 0.0003  all 0.1324 deg  rank 1.2  38 s
+02:25:36   positions    free     786432  pairs 19.15>19.14 repeat 0.91>0.91 place 16.21>16.19  ref 0.0000  all 0.0033 deg  rank 6.7  33 s
+02:26:10   attention    free   28311552  pairs 19.15>17.05 repeat 0.91>0.13 place 16.21>12.93  ref 0.0557  all 0.0871 deg  rank 2.6  34 s
+02:26:47   mlp          free   56623104  pairs 19.15>15.74 repeat 0.91>0.15 place 16.21>11.89  ref 0.7420  all 0.1242 deg  rank 2.5  37 s
+02:27:20   norms        free      38400  pairs 19.15>18.51 repeat 0.91>0.83 place 16.21>15.65  ref 0.0132  all 0.0042 deg  rank None  33 s
+02:27:55   adapter      free     147456  pairs 19.15>17.05 repeat 0.91>0.06 place 16.21>13.35  ref 0.2363  all 0.7700 deg  rank 1.8  35 s
+02:28:23   last2        free   14177280  pairs 19.15>17.44 repeat 0.91>0.95 place 16.21>14.33  ref 0.0089  all 0.0687 deg  rank 2.2  29 s
+02:29:10   load:pairs   free  124439808  pairs 19.15>14.12 repeat 0.91>6.86 place 16.21>13.56  ref 2.1177  all 0.2056 deg  rank 2.4  46 s
+02:29:56   load:repeat  free  124439808  pairs 19.15>34.61 repeat 0.91>0.00 place 16.21>28.71  ref 0.5222  all 0.1440 deg  rank 3.8  47 s
+02:30:43   load:place   free  124439808  pairs 19.15>19.70 repeat 0.91>10.33 place 16.21>6.32  ref 2.2138  all 0.2063 deg  rank 2.0  47 s
+02:31:29   text:time    free  124439808  pairs 19.15>17.29 repeat 0.91>1.27 place 16.21>16.44  ref 1.9491  all 0.1815 deg  rank 3.8  46 s
+02:32:17   text:space   free  124439808  pairs 19.15>17.90 repeat 0.91>1.25 place 16.21>17.72  ref 2.2859  all 0.1781 deg  rank 3.9  47 s
+02:33:04   text:persona free  124439808  pairs 19.15>17.65 repeat 0.91>1.30 place 16.21>17.20  ref 1.2268  all 0.1785 deg  rank 3.8  47 s
+02:33:52   text:numbers free  124439808  pairs 19.15>17.77 repeat 0.91>1.13 place 16.21>17.27  ref 0.1635  all 0.1809 deg  rank 2.6  47 s
+02:34:25   match:all    free  124439808  pairs 19.15>15.10 repeat 0.91>11.16 place 16.21>8.39  ref 4.5263  all 0.3410 deg  rank 3.1  34 s
+02:35:09   match:tokens free   38597376  pairs 19.15>18.72 repeat 0.91>0.87 place 16.21>14.62  ref 0.0025  all 0.4144 deg  rank 1.2  44 s
+02:37:43   match:positions free     786432  pairs 19.15>18.90 repeat 0.91>0.96 place 16.21>15.75  ref 0.0013  all 0.0479 deg  rank 2.8  153 s
+02:38:07   match:attention free   28311552  pairs 19.15>16.33 repeat 0.91>5.47 place 16.21>11.64  ref 0.2259  all 0.1601 deg  rank 2.8  24 s
+02:38:33   match:mlp    free   56623104  pairs 19.15>14.88 repeat 0.91>7.37 place 16.21>11.18  ref 2.8299  all 0.2292 deg  rank 2.9  26 s
+02:39:08   match:norms  free      38400  pairs 19.15>17.35 repeat 0.91>1.42 place 16.21>14.81  ref 0.1430  all 0.0131 deg  rank None  36 s
+02:39:29   match:last2  free   14177280  pairs 19.15>16.56 repeat 0.91>1.77 place 16.21>13.37  ref 0.0302  all 0.1238 deg  rank 2.3  21 s
+02:39:29 iko-01/gpt2_oasst1_50pct: 22 impacts in 970 s
+exit 3
