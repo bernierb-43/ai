@@ -1,0 +1,11 @@
+20:36:57 request clocks-05 {"task": "clocks", "ids": ["ma921/gpt2-large_dpo_imdb_noise30_epoch5", "menevia16a/DialoGPT-large-ricksanchez", "openai-community/gpt2-large", "putsan/gpt2-eng-large", "tarsur909/gpt2-large-imdb-sft-1ep-75p", "Aspect11/DialoGPT-Medium-LiSBot", "GabbyDaBUNBUN/DialoGPT-medium-PinkiePie", "Vaneanea/Dia
+20:36:57 code 9084c6c | weightprov 0.2
+20:36:57 time left in this job: 3479 s; this round may use 3300 s
+20:37:00   fetched openai-community/gpt2 (548 MB in 1 s)
+20:37:15   fetched openai-community/gpt2-large (3247 MB in 13 s)
+20:37:23   fetched ma921/gpt2-large_dpo_imdb_noise30_epoch5 (1548 MB in 6 s)
+20:58:38 ma921/gpt2-large_dpo_imdb_noise30_epoch5: answers yes clocks A,B,C,D, 146 matrices, 1282 s
+20:58:53   fetched menevia16a/DialoGPT-large-ricksanchez (3096 MB in 13 s)
+21:21:31 menevia16a/DialoGPT-large-ricksanchez: answers yes clocks A,B,C,D, 146 matrices, 1373 s
+21:21:32 left for the next round: 6 (openai-community/gpt2-large, putsan/gpt2-eng-large, tarsur909/gpt2-large-imdb-sft-1ep-75p, Aspect11/DialoGPT-Medium-LiSBot, GabbyDaBUNBUN/DialoGPT-medium-PinkiePie, Vaneanea/DialoGPT-medium-stewie-p-test-1)
+exit 3 (code 9084c6c)
