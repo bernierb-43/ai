@@ -1,0 +1,12 @@
+22:09:50 request specimens-s-02 {"task": "specimens", "ids": ["mohammad-en/chess-gpt2", "raflimuhammadh12/humanoid-operator-model", "raflimuhammadh12/humanoid-pengamen-model", "raflimuhammadh12/humanoid-villa-model", "revathypriya246/distilgpt2-finetuned-wikitext2", "Atomic-Ai/GPT-Chat-German-Nano", "BroAlanTaps/GPT2-large-128-220
+22:09:50 code 9084c6c | weightprov 0.2
+22:09:50 time left in this job: 3478 s; this round may use 3300 s
+22:09:54 mohammad-en/chess-gpt2: wpe.weight, h.0.attn.c_proj.weight, h.5.attn.c_proj.weight in 4 s
+22:09:57 raflimuhammadh12/humanoid-operator-model: wpe.weight, h.0.attn.c_proj.weight, h.5.attn.c_proj.weight in 3 s
+22:10:01 raflimuhammadh12/humanoid-pengamen-model: wpe.weight, h.0.attn.c_proj.weight, h.5.attn.c_proj.weight in 3 s
+22:10:04 raflimuhammadh12/humanoid-villa-model: wpe.weight, h.0.attn.c_proj.weight, h.5.attn.c_proj.weight in 3 s
+22:10:07 revathypriya246/distilgpt2-finetuned-wikitext2: wpe.weight, h.0.attn.c_proj.weight, h.5.attn.c_proj.weight in 3 s
+22:10:10 Atomic-Ai/GPT-Chat-German-Nano: wpe.weight, h.0.attn.c_proj.weight, h.23.attn.c_proj.weight in 3 s
+22:10:14 BroAlanTaps/GPT2-large-128-22000steps: wpe.weight, h.0.attn.c_proj.weight, h.35.attn.c_proj.weight in 4 s
+22:10:20 Setpember/Jon_GPT2L_DPO_3props_epi_01: wpe.weight, h.0.attn.c_proj.weight, h.35.attn.c_proj.weight in 6 s
+exit 0 (code 9084c6c)
