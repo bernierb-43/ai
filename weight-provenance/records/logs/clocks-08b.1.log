@@ -1,0 +1,18 @@
+23:42:11 request clocks-08b {"task": "clocks", "ids": ["Chanjeans/tfchatbot_1", "Chanjeans/tfchatbot_5", "EasthShin/Youth_Chatbot_Kogpt2-base", "Jinsolllll/2024AI", "KB8407/KoGPT2-PPO", "KingKDB/koGPTV3_contextbasedV3"], "refs": {"Chanjeans/tfchatbot_1": "skt/kogpt2-base-v2", "Chanjeans/tfchatbot_5": "skt/kogpt2-base-v2", "Eas
+23:42:11 code f3b0b96 | weightprov 0.2
+23:42:11 time left in this job: 3478 s; this round may use 3300 s
+23:42:15   fetched openai-community/gpt2 (548 MB in 1 s)
+23:42:18   fetched skt/kogpt2-base-v2 (513 MB in 1 s)
+23:42:21   fetched Chanjeans/tfchatbot_1 (501 MB in 2 s)
+23:42:25 Chanjeans/tfchatbot_1: answers no, 50 matrices, 7 s
+23:42:28   fetched Chanjeans/tfchatbot_5 (501 MB in 2 s)
+23:42:32 Chanjeans/tfchatbot_5: answers no, 50 matrices, 7 s
+23:42:35   fetched EasthShin/Youth_Chatbot_Kogpt2-base (513 MB in 2 s)
+23:42:40 EasthShin/Youth_Chatbot_Kogpt2-base: answers no, 51 matrices, 8 s
+23:42:43   fetched Jinsolllll/2024AI (501 MB in 2 s)
+23:42:48 Jinsolllll/2024AI: answers no, 50 matrices, 7 s
+23:42:51   fetched KB8407/KoGPT2-PPO (501 MB in 3 s)
+23:42:56 KB8407/KoGPT2-PPO: answers no, 50 matrices, 8 s
+23:42:58   fetched KingKDB/koGPTV3_contextbasedV3 (501 MB in 2 s)
+23:43:03 KingKDB/koGPTV3_contextbasedV3: answers no, 50 matrices, 7 s
+exit 0 (code f3b0b96)
