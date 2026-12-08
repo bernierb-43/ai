@@ -1,0 +1,33 @@
+01:50:15 request sweep-gpt2-a {"task": "sweep", "filters": ["gpt2"], "limit": 1200, "shard": [0, 4], "max_seconds": 1300, "workers": 4, "root_table": true}
+01:50:19 root openai-gpt2  openai-community/gpt2  12 layers
+01:50:21 root crfm-x21     stanford-crfm/alias-gpt2-small-x21  12 layers
+01:50:23 root crfm-x49     stanford-crfm/battlestar-gpt2-small-x49  12 layers
+01:50:25 root crfm-x81     stanford-crfm/caprica-gpt2-small-x81  12 layers
+01:50:28 root crfm-x343    stanford-crfm/darkmatter-gpt2-small-x343  12 layers
+01:50:30 root crfm-x777    stanford-crfm/expanse-gpt2-small-x777  12 layers
+01:50:34 root german       dbmdz/german-gpt2  12 layers
+01:50:38 root belgpt2      antoiloui/belgpt2  12 layers
+01:50:41 root rinna-ja     rinna/japanese-gpt2-small  12 layers
+01:50:43 root dialogpt     microsoft/DialoGPT-small  12 layers
+01:50:47 root kogpt2       skt/kogpt2-base-v2  12 layers
+01:50:51 root uer-zh       uer/gpt2-chinese-cluecorpussmall  12 layers
+01:50:54 root distilgpt2   distilbert/distilgpt2  6 layers
+01:51:00 root gpt2-medium  openai-community/gpt2-medium  24 layers
+01:51:09 root gpt2-large   openai-community/gpt2-large  36 layers
+01:51:14 root gpt2-xl      openai-community/gpt2-xl  48 layers
+01:51:18 root table records/roots_matrix.csv
+01:51:19 292 models listed, 290 to do
+01:53:10    25/290  112 s  last AI4PD/ZymCTRL read 89.9859
+01:54:16    50/290  177 s  last flax-community/gpt2-small-indonesian read 89.9316
+01:55:59    75/290  280 s  last AbrahamCain/codeparrot-small-import-requests-backdoor read 1.54528
+01:57:19   100/290  361 s  last Wilsonwin/gpt2-chinese-mini read 89.9615
+01:58:53   125/290  454 s  last wildfellhall/public-poetry-50m no reference of this shape None
+02:00:25   150/290  546 s  last CoderEFE/DialoGPT-marxbot read 19.3112
+02:01:38   175/290  619 s  last ybc-lw/ouatlm no reference of this shape None
+02:03:00   200/290  702 s  last onnx-community/distilgpt2-ONNX unread None
+02:04:33   225/290  795 s  last francesca9805/nor-100mb-after-wc-uniform-newlex-before-ckpt500-packed-bfdiso_seed3407 read 89.2884
+02:06:10   250/290  892 s  last btk/gpt2_data_random unread None
+02:07:39   275/290  981 s  last francesca9805/tam-100mb-after-wc-zipf-newlex-after-ckpt500-packed-bfdiso_seed3407 read 88.2781
+02:08:37   290/290  1039 s  last francesca9805/jpn-100mb-after-wc-from-eng-uniform-newlex-before-ckpt500-packed-bfdiso_seed10 read 87.9943
+02:08:37 wrote 290 rows in 1039 s; 0 left
+exit 0
