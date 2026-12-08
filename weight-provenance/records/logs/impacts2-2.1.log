@@ -1,0 +1,60 @@
+02:03:27 request impacts2-2 {"task": "impacts", "ids": ["skt/kogpt2-base-v2", "uer/gpt2-chinese-cluecorpussmall", "distilbert/distilgpt2", "rashidiqra/gpt2-dpo", "TahiraAbbas/gpt2-wikitext"], "prefix": "text:,match:", "max_seconds": 1400}
+02:05:16 roots: openai-gpt2 crfm-x21 crfm-x49 crfm-x81 crfm-x343 crfm-x777 german belgpt2 rinna-ja dialogpt kogpt2 uer-zh distilgpt2 gpt2-medium gpt2-large gpt2-xl
+02:05:19   fetched skt/kogpt2-base-v2 (513 MB in 2 s)
+02:05:31   match:all    free  125164032  pairs 15.07>13.80 repeat 7.80>14.09 place 15.24>9.20  ref 5.0309  all 1.2231 deg  rank 1.9  10 s
+02:05:38   match:tokens free   39321600  pairs 15.07>14.77 repeat 7.80>7.30 place 15.24>12.41  ref 0.0776  all 0.9720 deg  rank 1.3  7 s
+02:05:54   match:positions free     786432  pairs 15.07>14.78 repeat 7.80>8.37 place 15.24>13.06  ref 0.0460  all 0.0934 deg  rank 4.2  15 s
+02:06:00   match:attention free   28311552  pairs 15.07>13.63 repeat 7.80>13.94 place 15.24>11.57  ref 3.8734  all 0.5853 deg  rank 1.8  6 s
+02:06:06   match:mlp    free   56623104  pairs 15.07>13.91 repeat 7.80>14.27 place 15.24>10.49  ref 4.8174  all 0.8216 deg  rank 1.9  6 s
+02:06:32   match:norms  free      38400  pairs 15.07>14.33 repeat 7.80>9.11 place 15.24>13.98  ref 0.2322  all 0.1782 deg  rank None  25 s
+02:06:36   match:last2  free   14177280  pairs 15.07>13.86 repeat 7.80>11.02 place 15.24>8.93  ref 2.6922  all 0.4415 deg  rank 1.6  5 s
+02:06:36 skt/kogpt2-base-v2: 7 impacts in 80 s
+02:06:39   fetched uer/gpt2-chinese-cluecorpussmall (421 MB in 2 s)
+02:06:46   match:all    free  102068736  pairs 14.55>13.96 repeat 1.55>13.78 place 14.40>7.50  ref 4.4098  all 0.6683 deg  rank 3.0  7 s
+02:06:54   match:tokens free   16226304  pairs 14.55>14.19 repeat 1.55>1.42 place 14.40>12.35  ref 0.0655  all 0.7302 deg  rank 1.0  8 s
+02:07:28   match:positions free     786432  pairs 14.55>14.14 repeat 1.55>1.93 place 14.40>13.26  ref 0.0772  all 0.1069 deg  rank 4.7  34 s
+02:07:33   match:attention free   28311552  pairs 14.55>13.97 repeat 1.55>12.91 place 14.40>9.88  ref 3.3930  all 0.3484 deg  rank 2.9  5 s
+02:07:38   match:mlp    free   56623104  pairs 14.55>14.01 repeat 1.55>13.35 place 14.40>8.80  ref 3.6123  all 0.4876 deg  rank 3.1  5 s
+02:07:56   match:norms  free      38400  pairs 14.55>13.60 repeat 1.55>3.09 place 14.40>13.16  ref 0.3373  all 0.0761 deg  rank None  18 s
+02:07:59   match:last2  free   14177280  pairs 14.55>13.66 repeat 1.55>2.96 place 14.40>10.21  ref 0.6668  all 0.2640 deg  rank 2.2  4 s
+02:07:59 uer/gpt2-chinese-cluecorpussmall: 7 impacts in 83 s
+02:08:01   fetched distilbert/distilgpt2 (353 MB in 2 s)
+02:08:14   text:time    free   81912576  pairs 16.57>18.44 repeat 0.88>0.96 place 16.05>17.60  ref 1.2996  all 0.1954 deg  rank 4.4  10 s
+02:08:23   text:space   free   81912576  pairs 16.57>21.11 repeat 0.88>1.15 place 16.05>20.88  ref 3.1031  all 0.1933 deg  rank 3.9  10 s
+02:08:33   text:persona free   81912576  pairs 16.57>20.64 repeat 0.88>0.97 place 16.05>20.75  ref 1.8462  all 0.1922 deg  rank 3.9  10 s
+02:08:43   text:numbers free   81912576  pairs 16.57>17.87 repeat 0.88>0.75 place 16.05>16.97  ref 0.2291  all 0.1912 deg  rank 3.3  10 s
+02:08:50   match:all    free   81912576  pairs 16.57>14.81 repeat 0.88>13.40 place 16.05>9.28  ref 4.1898  all 0.3426 deg  rank 2.5  7 s
+02:09:01   match:tokens free   38597376  pairs 16.57>16.23 repeat 0.88>0.84 place 16.05>13.99  ref 0.0205  all 0.5157 deg  rank 1.2  10 s
+02:09:29   match:positions free     786432  pairs 16.57>16.30 repeat 0.88>0.94 place 16.05>15.32  ref 0.0042  all 0.0616 deg  rank 2.7  28 s
+02:09:34   match:attention free   14155776  pairs 16.57>14.89 repeat 0.88>5.78 place 16.05>12.97  ref 0.0619  all 0.1286 deg  rank 2.3  5 s
+02:09:39   match:mlp    free   28311552  pairs 16.57>14.72 repeat 0.88>8.24 place 16.05>11.09  ref 3.1533  all 0.1930 deg  rank 2.1  5 s
+02:09:46   match:norms  free      19968  pairs 16.57>15.47 repeat 0.88>1.25 place 16.05>14.75  ref 0.0912  all 0.0115 deg  rank None  7 s
+02:09:51   match:last2  free   14177280  pairs 16.57>14.78 repeat 0.88>2.11 place 16.05>12.53  ref 0.0994  all 0.1476 deg  rank 2.0  5 s
+02:09:51 distilbert/distilgpt2: 11 impacts in 111 s
+02:09:53   fetched rashidiqra/gpt2-dpo (498 MB in 2 s)
+02:10:10   text:time    free  124439808  pairs 16.06>17.93 repeat 0.42>0.34 place 15.68>17.55  ref 3.3799  all 0.1849 deg  rank 4.4  15 s
+02:10:25   text:space   free  124439808  pairs 16.06>18.64 repeat 0.42>0.40 place 15.68>19.89  ref 4.7113  all 0.1743 deg  rank 4.0  14 s
+02:10:39   text:persona free  124439808  pairs 16.06>20.42 repeat 0.42>0.46 place 15.68>21.86  ref 2.1881  all 0.1778 deg  rank 3.8  15 s
+02:10:54   text:numbers free  124439808  pairs 16.06>17.33 repeat 0.42>0.63 place 15.68>16.81  ref 0.3209  all 0.1800 deg  rank 3.5  15 s
+02:11:05   match:all    free  124439808  pairs 16.06>14.84 repeat 0.42>12.61 place 15.68>7.43  ref 4.3564  all 0.3360 deg  rank 2.9  11 s
+02:11:19   match:tokens free   38597376  pairs 16.06>15.68 repeat 0.42>0.39 place 15.68>12.94  ref 0.0656  all 0.4255 deg  rank 1.1  14 s
+02:12:02   match:positions free     786432  pairs 16.06>15.85 repeat 0.42>0.44 place 15.68>15.24  ref 0.0025  all 0.0458 deg  rank 3.1  43 s
+02:12:09   match:attention free   28311552  pairs 16.06>15.04 repeat 0.42>7.22 place 15.68>10.60  ref 0.3911  all 0.1572 deg  rank 2.5  7 s
+02:12:17   match:mlp    free   56623104  pairs 16.06>14.60 repeat 0.42>6.25 place 15.68>10.23  ref 3.1202  all 0.2246 deg  rank 2.6  8 s
+02:12:27   match:norms  free      38400  pairs 16.06>15.02 repeat 0.42>0.76 place 15.68>14.43  ref 0.0921  all 0.0125 deg  rank None  10 s
+02:12:33   match:last2  free   14177280  pairs 16.06>14.96 repeat 0.42>0.95 place 15.68>12.99  ref 0.0382  all 0.1213 deg  rank 2.1  6 s
+02:12:33 rashidiqra/gpt2-dpo: 11 impacts in 163 s
+02:12:38   fetched TahiraAbbas/gpt2-wikitext (498 MB in 3 s)
+02:12:54   text:time    free  124439808  pairs 17.27>17.46 repeat 1.84>1.66 place 17.22>17.08  ref 2.8679  all 0.1856 deg  rank 4.2  14 s
+02:13:09   text:space   free  124439808  pairs 17.27>18.03 repeat 1.84>1.54 place 17.22>17.74  ref 3.5112  all 0.1799 deg  rank 3.9  14 s
+02:13:24   text:persona free  124439808  pairs 17.27>17.75 repeat 1.84>1.99 place 17.22>17.93  ref 1.7159  all 0.1803 deg  rank 3.7  15 s
+02:13:38   text:numbers free  124439808  pairs 17.27>17.01 repeat 1.84>1.54 place 17.22>16.68  ref 0.2732  all 0.1857 deg  rank 3.3  14 s
+02:13:48   match:all    free  124439808  pairs 17.27>14.64 repeat 1.84>11.29 place 17.22>8.64  ref 4.4329  all 0.3320 deg  rank 2.6  10 s
+02:14:01   match:tokens free   38597376  pairs 17.27>16.85 repeat 1.84>1.73 place 17.22>14.66  ref 0.0433  all 0.4069 deg  rank 1.2  13 s
+02:14:44   match:positions free     786432  pairs 17.27>17.00 repeat 1.84>1.70 place 17.22>16.63  ref 0.0008  all 0.0453 deg  rank 2.5  43 s
+02:14:52   match:attention free   28311552  pairs 17.27>14.65 repeat 1.84>6.03 place 17.22>12.13  ref 0.2427  all 0.1590 deg  rank 2.3  7 s
+02:14:59   match:mlp    free   56623104  pairs 17.27>14.39 repeat 1.84>7.80 place 17.22>11.58  ref 2.7202  all 0.2251 deg  rank 2.7  8 s
+02:15:06   match:norms  free      38400  pairs 17.27>16.31 repeat 1.84>1.97 place 17.22>16.10  ref 0.0229  all 0.0073 deg  rank None  7 s
+02:15:12   match:last2  free   14177280  pairs 17.27>15.48 repeat 1.84>2.74 place 17.22>14.20  ref 0.0727  all 0.1220 deg  rank 2.0  6 s
+02:15:12 TahiraAbbas/gpt2-wikitext: 11 impacts in 159 s
+exit 0
