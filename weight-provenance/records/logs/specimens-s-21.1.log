@@ -1,0 +1,12 @@
+22:20:35 request specimens-s-21 {"task": "specimens", "ids": ["tinnguyen/gpt2_toxicity_reduction_finetuned_model_train_refusal_prompt_engineer_1_epochs", "truworthai/test44", "tsureshrao1/gita-text-generation-gpt2", "w11wo/indo-gpt2-small", "wu981526092/MMB8", "yedi-hu/replace_gpt2_cola_gpt2_mnli_mask", "yuntian-deng/gpt2-explicit
+22:20:35 code 9084c6c | weightprov 0.2
+22:20:35 time left in this job: 3479 s; this round may use 3300 s
+22:20:37 tinnguyen/gpt2_toxicity_reduction_finetuned_model_train_refusal_prompt_engineer_1_epochs: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+22:20:38 truworthai/test44: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 1 s
+22:20:40 tsureshrao1/gita-text-generation-gpt2: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+22:20:42 w11wo/indo-gpt2-small: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:20:45 wu981526092/MMB8: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+22:20:47 yedi-hu/replace_gpt2_cola_gpt2_mnli_mask: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+22:20:49 yuntian-deng/gpt2-explicit-cot-multiplication-20-digits: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+22:20:52 PartiallyTyped/gpt2-japanese-pretrained-answerable-tydiqa: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+exit 0 (code 9084c6c)

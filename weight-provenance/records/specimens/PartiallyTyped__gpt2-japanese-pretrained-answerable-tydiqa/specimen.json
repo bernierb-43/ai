@@ -1,0 +1,60 @@
+{
+ "repo": "PartiallyTyped/gpt2-japanese-pretrained-answerable-tydiqa",
+ "sha": "95d3eb5b512245aedd00eb505a464b687687b042",
+ "layers": 12,
+ "turned": false,
+ "src": "internal",
+ "tensors": [
+  {
+   "name": "wpe.weight",
+   "shape": [
+    1024,
+    768
+   ],
+   "file": "wpe_weight.png",
+   "stats": {
+    "n": 786432,
+    "min": -3.1999619007110596,
+    "max": 11.583691596984863,
+    "mean": 0.001377600827254355,
+    "sd": 0.029445968568325043,
+    "w99": 0.08198928087949753,
+    "zeros": 0
+   }
+  },
+  {
+   "name": "h.0.attn.c_proj.weight",
+   "shape": [
+    768,
+    768
+   ],
+   "file": "h_0_attn_c_proj_weight.png",
+   "stats": {
+    "n": 589824,
+    "min": -0.5561452507972717,
+    "max": 0.43805766105651855,
+    "mean": 1.2951744565725676e-06,
+    "sd": 0.028168434277176857,
+    "w99": 0.07605740427970886,
+    "zeros": 0
+   }
+  },
+  {
+   "name": "h.11.attn.c_proj.weight",
+   "shape": [
+    768,
+    768
+   ],
+   "file": "h_11_attn_c_proj_weight.png",
+   "stats": {
+    "n": 589824,
+    "min": -2.960672378540039,
+    "max": 3.7130520343780518,
+    "mean": -3.6066030588699505e-05,
+    "sd": 0.10633496940135956,
+    "w99": 0.2808150351047516,
+    "zeros": 0
+   }
+  }
+ ]
+}
