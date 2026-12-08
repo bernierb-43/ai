@@ -1,0 +1,19 @@
+04:23:32 request test3-8 {"task": "impacts", "ids": ["amitom/DialoGPT-gpt2-TIES"], "prefix": "text3:,match3:", "est_seconds": 700, "max_seconds": 1500}
+04:23:32 code ea9047f | weightprov 0.2
+04:23:32 time left in this job: 3479 s; this round may use 1500 s
+04:24:03 roots: openai-gpt2 crfm-x21 crfm-x49 crfm-x81 crfm-x343 crfm-x777 german belgpt2 rinna-ja dialogpt kogpt2 uer-zh distilgpt2 gpt2-medium gpt2-large gpt2-xl
+04:24:05   fetched amitom/DialoGPT-gpt2-TIES (326 MB in 1 s)
+04:25:12   text3:time       free  124439808  pairs 17.23>16.98 repeat 0.29>0.29 place 16.68>16.49  ref 0.1952  all 0.0325 deg  rank 2.7  52 s  themes time -0.75 spac -0.52 pers -0.47 numb -0.13 cont -0.50
+04:26:02   text3:space      free  124439808  pairs 17.23>17.06 repeat 0.29>0.28 place 16.68>16.56  ref 0.2374  all 0.0327 deg  rank 2.3  50 s  themes time -0.49 spac -0.84 pers -0.44 numb -0.16 cont -0.51
+04:26:52   text3:persona    free  124439808  pairs 17.23>17.09 repeat 0.29>0.28 place 16.68>16.59  ref 0.1603  all 0.0329 deg  rank 2.5  50 s  themes time -0.40 spac -0.42 pers -0.77 numb -0.14 cont -0.48
+04:27:43   text3:numbers    free  124439808  pairs 17.23>17.14 repeat 0.29>0.26 place 16.68>16.59  ref 0.0191  all 0.0368 deg  rank 2.8  50 s  themes time -0.16 spac -0.18 pers -0.14 numb -1.60 cont -0.18
+04:28:33   text3:control    free  124439808  pairs 17.23>17.27 repeat 0.29>0.27 place 16.68>16.80  ref 0.2388  all 0.0326 deg  rank 2.5  50 s  themes time -0.35 spac -0.44 pers -0.41 numb -0.12 cont -1.01
+04:29:25   match3:all       free  124439808  pairs 17.23>16.38 repeat 0.29>0.42 place 16.68>15.54  ref 0.0076  all 0.0138 deg  rank 2.3  53 s  steps 4.594 gain 1.002 yes  themes time -0.03 spac -0.02 pers -0.04 numb -0.04 cont -0.03
+04:30:17   match3:tokens    free   38597376  pairs 17.23>17.00 repeat 0.29>0.27 place 16.68>14.89  ref 0.0326  all 0.2752 deg  rank 1.2  52 s  steps 5.219 gain 1.002 yes  themes time +0.08 spac +0.06 pers +0.10 numb -0.03 cont +0.07
+04:31:04   match3:positions free     786432  pairs 17.23>16.66 repeat 0.29>0.56 place 16.68>15.27  ref 0.0210  all 0.2484 deg  rank 7.5  46 s  steps 5.281 gain 1.002 yes  themes time +0.02 spac +0.01 pers +0.00 numb +0.04 cont +0.03
+04:31:50   match3:attention free   28311552  pairs 17.23>16.39 repeat 0.29>0.43 place 16.68>15.54  ref 0.0037  all 0.0190 deg  rank 2.1  47 s  steps 5.969 gain 1.001 yes  themes time -0.03 spac -0.02 pers -0.04 numb -0.02 cont -0.03
+04:32:36   match3:mlp       free   56623104  pairs 17.23>16.35 repeat 0.29>0.43 place 16.68>15.56  ref 0.0101  all 0.0147 deg  rank 2.2  46 s  steps 5.0 gain 1.002 yes  themes time -0.04 spac -0.03 pers -0.05 numb -0.04 cont -0.03
+04:33:19   match3:norms     free      38400  pairs 17.23>16.29 repeat 0.29>0.48 place 16.68>15.61  ref 0.0365  all 0.0083 deg  rank None  43 s  steps 4.891 gain 1.002 yes  themes time -0.05 spac -0.01 pers -0.05 numb -0.08 cont -0.05
+04:33:58   match3:last2     free   14177280  pairs 17.23>16.51 repeat 0.29>0.40 place 16.68>15.41  ref 0.0050  all 0.0410 deg  rank 2.0  38 s  steps 4.0 gain 1.001 yes  themes time -0.05 spac -0.03 pers -0.04 numb -0.06 cont -0.02
+04:33:58 amitom/DialoGPT-gpt2-TIES: 12 impacts in 595 s
+exit 0 (code ea9047f)
