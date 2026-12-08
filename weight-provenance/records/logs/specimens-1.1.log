@@ -1,0 +1,11 @@
+18:07:25 request specimens-1 {"task": "specimens", "ids": ["GroNLP/gpt2-small-dutch-embeddings", "TahiraAbbas/gpt2-wikitext", "dbmdz/german-gpt2", "jackoyoungblood/TinyStoriesProject", "rinna/japanese-gpt2-small", "stanford-crfm/caprica-gpt2-small-x81", "yuntian-deng/gpt2-implicit-cot-multiplication-20-digits"], "max_seconds": 
+18:07:25 code 5cd306e | weightprov 0.2
+18:07:25 time left in this job: 3480 s; this round may use 3300 s
+18:07:29 GroNLP/gpt2-small-dutch-embeddings: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+18:07:33 TahiraAbbas/gpt2-wikitext: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+18:07:37 dbmdz/german-gpt2: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+18:07:40 jackoyoungblood/TinyStoriesProject: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+18:07:44 rinna/japanese-gpt2-small: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+18:07:48 stanford-crfm/caprica-gpt2-small-x81: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+18:07:52 yuntian-deng/gpt2-implicit-cot-multiplication-20-digits: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+exit 0 (code 5cd306e)

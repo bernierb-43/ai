@@ -1,0 +1,60 @@
+{
+ "repo": "dbmdz/german-gpt2",
+ "sha": "0579faad6d549cb924aa34e53baf3a0b3add7cda",
+ "layers": 12,
+ "turned": false,
+ "src": "internal",
+ "tensors": [
+  {
+   "name": "wpe.weight",
+   "shape": [
+    512,
+    768
+   ],
+   "file": "wpe_weight.png",
+   "stats": {
+    "n": 393216,
+    "min": -3.2248549461364746,
+    "max": 2.9738283157348633,
+    "mean": -0.0014760858612135053,
+    "sd": 0.17024436593055725,
+    "w99": 0.9287030100822449,
+    "zeros": 0
+   }
+  },
+  {
+   "name": "h.0.attn.c_proj.weight",
+   "shape": [
+    768,
+    768
+   ],
+   "file": "h_0_attn_c_proj_weight.png",
+   "stats": {
+    "n": 589824,
+    "min": -2.9125375747680664,
+    "max": 3.021862506866455,
+    "mean": 4.603307752404362e-05,
+    "sd": 0.165778249502182,
+    "w99": 0.4636264741420746,
+    "zeros": 0
+   }
+  },
+  {
+   "name": "h.11.attn.c_proj.weight",
+   "shape": [
+    768,
+    768
+   ],
+   "file": "h_11_attn_c_proj_weight.png",
+   "stats": {
+    "n": 589824,
+    "min": -16.0135440826416,
+    "max": 11.897111892700195,
+    "mean": -3.743892375496216e-05,
+    "sd": 0.2569490969181061,
+    "w99": 0.636151909828186,
+    "zeros": 0
+   }
+  }
+ ]
+}
