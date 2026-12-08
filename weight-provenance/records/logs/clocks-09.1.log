@@ -1,0 +1,22 @@
+20:53:25 request clocks-09 {"task": "clocks", "ids": ["UMatterr/teachers_day", "fkskdldh/Delivery-All-Data-5-25", "jackoyoungblood/TinyStoriesProject", "skt/kogpt2-base-v2", "technicalhub/myGPT_reward_model", "unou/chat2", "Abhinavanand21/gita-text-generation-gpt2", "AdnanRiaz107/GPT2-APPS"], "refs": {"UMatterr/teachers_day":
+20:53:25 code 9084c6c | weightprov 0.2
+20:53:25 time left in this job: 3479 s; this round may use 3300 s
+20:53:28   fetched openai-community/gpt2 (548 MB in 1 s)
+20:53:32   fetched skt/kogpt2-base-v2 (513 MB in 2 s)
+20:53:34   fetched UMatterr/teachers_day (513 MB in 2 s)
+20:53:41 UMatterr/teachers_day: answers no, 51 matrices, 10 s
+20:53:44   fetched fkskdldh/Delivery-All-Data-5-25 (510 MB in 2 s)
+20:53:50 fkskdldh/Delivery-All-Data-5-25: answers no, 74 matrices, 8 s
+20:53:52   fetched jackoyoungblood/TinyStoriesProject (498 MB in 1 s)
+20:57:47 jackoyoungblood/TinyStoriesProject: answers yes clocks A,B,C,D, 50 matrices, 237 s
+20:57:49   fetched skt/kogpt2-base-v2 (513 MB in 1 s)
+20:57:55 skt/kogpt2-base-v2: answers no, 51 matrices, 8 s
+20:57:58   fetched technicalhub/myGPT_reward_model (501 MB in 2 s)
+20:58:04 technicalhub/myGPT_reward_model: answers no, 50 matrices, 9 s
+20:58:07   fetched unou/chat2 (510 MB in 2 s)
+20:58:12 unou/chat2: answers no, 74 matrices, 9 s
+20:58:15   fetched Abhinavanand21/gita-text-generation-gpt2 (498 MB in 2 s)
+21:02:04 Abhinavanand21/gita-text-generation-gpt2: answers yes clocks A,B,C,D, 50 matrices, 231 s
+21:02:06   fetched AdnanRiaz107/GPT2-APPS (498 MB in 2 s)
+21:05:55 AdnanRiaz107/GPT2-APPS: answers yes clocks A,B,C,D, 50 matrices, 232 s
+exit 0 (code 9084c6c)
