@@ -1,0 +1,21 @@
+02:00:37 request sweep-gpt2-d {"task": "sweep", "filters": ["gpt2"], "limit": 1200, "shard": [3, 4], "max_seconds": 1300, "workers": 4, "root_table": false}
+02:00:47 root openai-gpt2  openai-community/gpt2  12 layers
+02:00:55 root crfm-x21     stanford-crfm/alias-gpt2-small-x21  12 layers
+02:01:02 root crfm-x49     stanford-crfm/battlestar-gpt2-small-x49  12 layers
+02:01:09 root crfm-x81     stanford-crfm/caprica-gpt2-small-x81  12 layers
+02:01:16 root crfm-x343    stanford-crfm/darkmatter-gpt2-small-x343  12 layers
+02:01:24 root crfm-x777    stanford-crfm/expanse-gpt2-small-x777  12 layers
+02:01:31 root german       dbmdz/german-gpt2  12 layers
+02:01:39 root belgpt2      antoiloui/belgpt2  12 layers
+02:01:47 root rinna-ja     rinna/japanese-gpt2-small  12 layers
+02:01:53 root dialogpt     microsoft/DialoGPT-small  12 layers
+02:02:07 root kogpt2       skt/kogpt2-base-v2  12 layers
+02:02:20 root uer-zh       uer/gpt2-chinese-cluecorpussmall  12 layers
+02:02:24 root distilgpt2   distilbert/distilgpt2  6 layers
+02:02:33 root gpt2-medium  openai-community/gpt2-medium  24 layers
+02:02:42 root gpt2-large   openai-community/gpt2-large  36 layers
+02:02:52 root gpt2-xl      openai-community/gpt2-xl  48 layers
+02:02:53 286 models listed, 4 to do
+02:03:18     4/4  25 s  last mrkwanzaa/functionalizer-100M-fineweb-edu-seed4 read 89.9976
+02:03:18 wrote 4 rows in 25 s; 0 left
+exit 0
