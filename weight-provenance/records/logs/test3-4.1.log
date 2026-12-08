@@ -1,0 +1,47 @@
+04:06:49 request test3-4 {"task": "impacts", "ids": ["TahiraAbbas/gpt2-wikitext", "MiniLLM/init-gpt2-120M", "MiniLLM/SFT-gpt2-120M"], "prefix": "text3:,match3:", "est_seconds": 700, "max_seconds": 1500}
+04:06:49 code ea9047f | weightprov 0.2
+04:06:49 time left in this job: 3479 s; this round may use 1500 s
+04:07:28 roots: openai-gpt2 crfm-x21 crfm-x49 crfm-x81 crfm-x343 crfm-x777 german belgpt2 rinna-ja dialogpt kogpt2 uer-zh distilgpt2 gpt2-medium gpt2-large gpt2-xl
+04:07:30   fetched TahiraAbbas/gpt2-wikitext (498 MB in 1 s)
+04:08:33   text3:time       free  124439808  pairs 17.27>16.97 repeat 1.84>1.60 place 17.22>16.80  ref 0.1610  all 0.0325 deg  rank 2.9  47 s  themes time -1.08 spac -0.49 pers -0.38 numb -0.32 cont -0.58
+04:09:19   text3:space      free  124439808  pairs 17.27>17.00 repeat 1.84>1.58 place 17.22>16.86  ref 0.1962  all 0.0333 deg  rank 2.4  46 s  themes time -0.70 spac -0.79 pers -0.35 numb -0.35 cont -0.63
+04:10:05   text3:persona    free  124439808  pairs 17.27>17.06 repeat 1.84>1.69 place 17.22>16.95  ref 0.0925  all 0.0322 deg  rank 2.7  46 s  themes time -0.55 spac -0.37 pers -0.66 numb -0.28 cont -0.56
+04:10:50   text3:numbers    free  124439808  pairs 17.27>16.97 repeat 1.84>1.51 place 17.22>16.85  ref 0.0147  all 0.0369 deg  rank 2.9  45 s  themes time -0.32 spac -0.20 pers -0.17 numb -1.71 cont -0.29
+04:11:36   text3:control    free  124439808  pairs 17.27>17.09 repeat 1.84>1.67 place 17.22>16.98  ref 0.1523  all 0.0329 deg  rank 2.4  46 s  themes time -0.57 spac -0.46 pers -0.37 numb -0.30 cont -1.17
+04:12:19   match3:all       free  124439808  pairs 17.27>16.45 repeat 1.84>1.97 place 17.22>16.12  ref 0.0043  all 0.0115 deg  rank 2.1  43 s  steps 3.641 gain 1.000 yes  themes time -0.10 spac -0.05 pers -0.05 numb -0.10 cont -0.08
+04:13:06   match3:tokens    free   38597376  pairs 17.27>17.02 repeat 1.84>1.77 place 17.22>15.50  ref 0.0157  all 0.2770 deg  rank 1.2  47 s  steps 5.266 gain 1.002 yes  themes time +0.01 spac +0.02 pers +0.03 numb -0.01 cont +0.02
+04:13:45   match3:positions free     786432  pairs 17.27>16.67 repeat 1.84>1.85 place 17.22>15.91  ref 0.0091  all 0.2116 deg  rank 5.2  39 s  steps 4.031 gain 1.003 yes  themes time -0.03 spac -0.04 pers -0.01 numb -0.01 cont -0.04
+04:14:25   match3:attention free   28311552  pairs 17.27>16.44 repeat 1.84>2.00 place 17.22>16.11  ref 0.0025  all 0.0157 deg  rank 2.0  39 s  steps 4.469 gain 1.000 yes  themes time -0.08 spac -0.04 pers -0.04 numb -0.07 cont -0.07
+04:15:06   match3:mlp       free   56623104  pairs 17.27>16.43 repeat 1.84>1.97 place 17.22>16.14  ref 0.0053  all 0.0127 deg  rank 2.2  42 s  steps 4.062 gain 1.001 yes  themes time -0.10 spac -0.05 pers -0.05 numb -0.11 cont -0.09
+04:15:43   match3:norms     free      38400  pairs 17.27>16.38 repeat 1.84>1.95 place 17.22>16.18  ref 0.0189  all 0.0067 deg  rank None  36 s  steps 3.625 gain 1.002 yes  themes time -0.18 spac -0.09 pers -0.08 numb -0.18 cont -0.16
+04:16:18   match3:last2     free   14177280  pairs 17.27>16.51 repeat 1.84>2.08 place 17.22>16.03  ref 0.0081  all 0.0409 deg  rank 2.0  35 s  steps 3.984 gain 1.001 yes  themes time -0.05 spac -0.01 pers -0.03 numb -0.07 cont -0.04
+04:16:18 TahiraAbbas/gpt2-wikitext: 12 impacts in 530 s
+04:16:21   fetched MiniLLM/init-gpt2-120M (498 MB in 3 s)
+04:17:20   text3:time       free  124439808  pairs 17.46>17.09 repeat 1.54>1.52 place 17.13>16.69  ref 0.0796  all 0.0312 deg  rank 3.2  45 s  themes time -0.61 spac -0.23 pers -0.29 numb -0.14 cont -0.24
+04:18:05   text3:space      free  124439808  pairs 17.46>17.08 repeat 1.54>1.47 place 17.13>16.76  ref 0.1054  all 0.0317 deg  rank 2.8  45 s  themes time -0.32 spac -0.50 pers -0.28 numb -0.13 cont -0.27
+04:18:50   text3:persona    free  124439808  pairs 17.46>17.12 repeat 1.54>1.60 place 17.13>16.76  ref 0.0588  all 0.0320 deg  rank 2.9  45 s  themes time -0.29 spac -0.17 pers -0.62 numb -0.12 cont -0.26
+04:19:35   text3:numbers    free  124439808  pairs 17.46>17.18 repeat 1.54>1.46 place 17.13>16.86  ref 0.0148  all 0.0356 deg  rank 2.8  45 s  themes time -0.09 spac -0.08 pers -0.09 numb -1.53 cont -0.08
+04:20:20   text3:control    free  124439808  pairs 17.46>17.17 repeat 1.54>1.56 place 17.13>16.87  ref 0.0854  all 0.0310 deg  rank 2.9  45 s  themes time -0.22 spac -0.20 pers -0.26 numb -0.08 cont -0.71
+04:21:03   match3:all       free  124439808  pairs 17.46>16.53 repeat 1.54>1.70 place 17.13>15.93  ref 0.0042  all 0.0119 deg  rank 2.3  43 s  steps 3.766 gain 1.002 yes  themes time -0.06 spac -0.05 pers -0.07 numb -0.08 cont -0.06
+04:21:55   match3:tokens    free   38597376  pairs 17.46>17.15 repeat 1.54>1.49 place 17.13>15.41  ref 0.0020  all 0.3586 deg  rank 1.2  52 s  steps 6.781 gain 1.000 yes  themes time +0.00 spac +0.01 pers +0.01 numb -0.02 cont +0.01
+04:22:31   match3:positions free     786432  pairs 17.46>16.82 repeat 1.54>1.33 place 17.13>15.71  ref 0.0160  all 0.1920 deg  rank 7.6  37 s  steps 3.438 gain 1.001 yes  themes time -0.07 spac -0.06 pers -0.08 numb -0.05 cont -0.06
+04:23:12   match3:attention free   28311552  pairs 17.46>16.55 repeat 1.54>1.70 place 17.13>15.93  ref 0.0017  all 0.0157 deg  rank 2.2  40 s  steps 4.484 gain 1.002 yes  themes time -0.05 spac -0.04 pers -0.05 numb -0.05 cont -0.05
+04:23:55   match3:mlp       free   56623104  pairs 17.46>16.51 repeat 1.54>1.71 place 17.13>15.94  ref 0.0057  all 0.0131 deg  rank 2.3  43 s  steps 4.266 gain 1.002 yes  themes time -0.07 spac -0.05 pers -0.07 numb -0.10 cont -0.07
+04:24:31   match3:norms     free      38400  pairs 17.46>16.45 repeat 1.54>1.67 place 17.13>16.01  ref 0.0255  all 0.0068 deg  rank None  37 s  steps 3.766 gain 1.003 yes  themes time -0.15 spac -0.09 pers -0.14 numb -0.15 cont -0.13
+04:25:07   match3:last2     free   14177280  pairs 17.46>16.70 repeat 1.54>1.75 place 17.13>15.87  ref 0.0030  all 0.0401 deg  rank 2.2  35 s  steps 3.953 gain 1.001 yes  themes time -0.05 spac -0.03 pers -0.03 numb -0.08 cont -0.03
+04:25:07 MiniLLM/init-gpt2-120M: 12 impacts in 529 s
+04:25:09   fetched MiniLLM/SFT-gpt2-120M (498 MB in 1 s)
+04:26:10   text3:time       free  124439808  pairs 30.44>28.57 repeat 11.80>10.85 place 29.90>27.91  ref 0.0813  all 0.0292 deg  rank 3.2  46 s  themes time -1.56 spac -0.83 pers -0.79 numb -0.55 cont -0.67
+04:26:56   text3:space      free  124439808  pairs 30.44>28.51 repeat 11.80>11.05 place 29.90>27.96  ref 0.1179  all 0.0288 deg  rank 2.8  46 s  themes time -0.92 spac -1.41 pers -0.68 numb -0.46 cont -0.68
+04:27:42   text3:persona    free  124439808  pairs 30.44>28.89 repeat 11.80>10.94 place 29.90>28.29  ref 0.0402  all 0.0284 deg  rank 3.0  46 s  themes time -0.77 spac -0.52 pers -1.31 numb -0.42 cont -0.53
+04:28:28   text3:numbers    free  124439808  pairs 30.44>28.60 repeat 11.80>10.83 place 29.90>28.09  ref 0.0128  all 0.0345 deg  rank 2.6  46 s  themes time -0.44 spac -0.35 pers -0.39 numb -4.06 cont -0.40
+04:29:14   text3:control    free  124439808  pairs 30.44>28.89 repeat 11.80>11.05 place 29.90>28.41  ref 0.0652  all 0.0276 deg  rank 3.2  46 s  themes time -0.71 spac -0.62 pers -0.64 numb -0.37 cont -1.25
+04:29:49   match3:all       free  124439808  pairs 30.44>29.54 repeat 11.80>11.36 place 29.90>28.82  ref 0.0004  all 0.0048 deg  rank 3.0  35 s  steps 1.406 gain 1.000 yes  themes time -0.08 spac -0.07 pers -0.08 numb -0.08 cont -0.07
+04:30:36   match3:tokens    free   38597376  pairs 30.44>29.95 repeat 11.80>11.52 place 29.90>28.34  ref 0.0012  all 0.1550 deg  rank 2.3  48 s  steps 5.047 gain 1.003 yes  themes time -0.03 spac -0.00 pers -0.04 numb -0.02 cont -0.03
+04:31:04   match3:positions free     786432  pairs 30.44>29.64 repeat 11.80>11.21 place 29.90>28.70  ref 0.0063  all 0.0394 deg  rank 5.6  28 s  steps 0.469 gain 1.003 yes  themes time -0.10 spac -0.07 pers -0.07 numb -0.14 cont -0.05
+04:31:36   match3:attention free   28311552  pairs 30.44>29.53 repeat 11.80>11.36 place 29.90>28.81  ref 0.0002  all 0.0067 deg  rank 2.4  31 s  steps 1.5 gain 1.010 yes  themes time -0.07 spac -0.06 pers -0.07 numb -0.06 cont -0.05
+04:32:08   match3:mlp       free   56623104  pairs 30.44>29.53 repeat 11.80>11.36 place 29.90>28.82  ref 0.0006  all 0.0064 deg  rank 3.5  33 s  steps 1.719 gain 1.008 yes  themes time -0.08 spac -0.08 pers -0.08 numb -0.09 cont -0.07
+04:32:39   match3:norms     free      38400  pairs 30.44>29.46 repeat 11.80>11.23 place 29.90>28.87  ref 0.0035  all 0.0024 deg  rank None  30 s  steps 1.109 gain 1.009 yes  themes time -0.17 spac -0.14 pers -0.16 numb -0.16 cont -0.13
+04:33:08   match3:last2     free   14177280  pairs 30.44>29.55 repeat 11.80>11.37 place 29.90>28.80  ref 0.0003  all 0.0146 deg  rank 4.1  30 s  steps 1.031 gain 1.014 yes  themes time -0.08 spac -0.06 pers -0.07 numb -0.09 cont -0.06
+04:33:08 MiniLLM/SFT-gpt2-120M: 12 impacts in 482 s
+exit 0 (code ea9047f)
