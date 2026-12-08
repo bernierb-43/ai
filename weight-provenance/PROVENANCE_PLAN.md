@@ -110,6 +110,38 @@ From the sweep records, make a seeded draw of about 200 models, stratified:
 
 Queue `replies` requests (all four clocks) and `specimens` requests of at most 8 models each.
 
+### 4a. Nondimensional groups and tuning (before scoring)
+
+Each clock's angle is already in degrees, but the clocks are only comparable once they are divided by their natural
+scales. Define, for clock c, model m and reference r (its root, or GPT-2):
+
+| Group | Definition | Meaning |
+|---|---|---|
+| Π_noise | θ_c(m, r) / θ_c,twin(m) | signal in units of the clock's own noise floor (twin: same weights, new seed; else a bootstrap over probes) |
+| Π_closure | θ_c(m, r) / θ_w(m, r) | degrees of answer per degree of weight change, on one ruler (high closure ⇒ small) |
+| Π_dose | Δt · η · ‖g‖ / ‖W‖ ≈ ‖ΔW‖ / ‖W‖ | training dose as a relative weight change (no units) |
+| Π_budget | n_probes · I_probe / I_needed | probe information against what separating two families needs (as in the earlier "ideal lists" count) |
+| Π_mass | P(answer space) | share of probability left on the answers the clock reads; a validity check, not a signal |
+| Π_window | probe position / fine-tune window length | clock D can only work when this is above 1 |
+| Π_exposure | f_finetune(token) / f_pretrain(token) | clock B can only work when this is near 0 for its tokens |
+| T | sampling temperature | a serving confound; held at 1 here |
+
+Scaling and combining:
+
+- Every clock enters the analysis as Π_noise, in units of its own noise, the way ages are weighted by their analytical
+  uncertainty.
+- Clocks are combined with inverse-variance weights only if their errors test as independent (the Mantel and Jaccard
+  checks in step 4). Otherwise use the full covariance (generalised least squares) and report the reduced chi-square of
+  the fit, the analogue of an MSWD.
+
+Tuning (the probe settings: number of rare tokens, filler length, probes per clock):
+
+- Choose settings that maximise family separation per probe, measured in Π_noise.
+- **Tune on one half of the reference standards and score on the other half**, split by family with a fixed seed. Tuning
+  and scoring on the same models would report the tuning, not the clock. Report results on the held-out half only.
+- Check that the chosen settings sit where Π_window > 1, Π_exposure ≈ 0 and Π_mass is high. A setting that "works" with
+  these out of range is working for some other reason, and must be explained before it is kept.
+
 ### 4. Scoring each clock against the standards
 
 For each clock, on the models whose families are known from their weights:
