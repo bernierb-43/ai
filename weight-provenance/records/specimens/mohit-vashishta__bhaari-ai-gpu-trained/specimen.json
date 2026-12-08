@@ -1,0 +1,60 @@
+{
+ "repo": "mohit-vashishta/bhaari-ai-gpu-trained",
+ "sha": "a6b89fc6dc53fd50e43448bd20e5ea13ad56e4c2",
+ "layers": 12,
+ "turned": false,
+ "src": "internal",
+ "tensors": [
+  {
+   "name": "wpe.weight",
+   "shape": [
+    1024,
+    768
+   ],
+   "file": "wpe_weight.png",
+   "stats": {
+    "n": 786432,
+    "min": -4.539109230041504,
+    "max": 4.065432548522949,
+    "mean": -0.0006782705895602703,
+    "sd": 0.12263718247413635,
+    "w99": 0.6905736327171326,
+    "zeros": 0
+   }
+  },
+  {
+   "name": "h.0.attn.c_proj.weight",
+   "shape": [
+    768,
+    768
+   ],
+   "file": "h_0_attn_c_proj_weight.png",
+   "stats": {
+    "n": 589824,
+    "min": -3.317856788635254,
+    "max": 3.0592093467712402,
+    "mean": -0.00016076974861789495,
+    "sd": 0.14737893640995026,
+    "w99": 0.5900667309761047,
+    "zeros": 0
+   }
+  },
+  {
+   "name": "h.11.attn.c_proj.weight",
+   "shape": [
+    768,
+    768
+   ],
+   "file": "h_11_attn_c_proj_weight.png",
+   "stats": {
+    "n": 589824,
+    "min": -8.877456665039062,
+    "max": 8.699090003967285,
+    "mean": -5.3518349886871874e-05,
+    "sd": 0.1818406730890274,
+    "w99": 0.4599258601665497,
+    "zeros": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "repo": "marzieh-maleki/defeasible-atomic-gpt2-tuned",
+ "sha": "096bb1f69dbc5d072175d05cd7e0ff37a6455330",
+ "layers": 12,
+ "turned": false,
+ "src": "internal",
+ "tensors": [
+  {
+   "name": "wpe.weight",
+   "shape": [
+    1024,
+    768
+   ],
+   "file": "wpe_weight.png",
+   "stats": {
+    "n": 786432,
+    "min": -4.537928581237793,
+    "max": 4.065727710723877,
+    "mean": -0.0006787047605030239,
+    "sd": 0.12269163876771927,
+    "w99": 0.690916121006012,
+    "zeros": 0
+   }
+  },
+  {
+   "name": "h.0.attn.c_proj.weight",
+   "shape": [
+    768,
+    768
+   ],
+   "file": "h_0_attn_c_proj_weight.png",
+   "stats": {
+    "n": 589824,
+    "min": -3.317125082015991,
+    "max": 3.0605361461639404,
+    "mean": -0.00016119464999064803,
+    "sd": 0.1474599987268448,
+    "w99": 0.5907382965087891,
+    "zeros": 0
+   }
+  },
+  {
+   "name": "h.11.attn.c_proj.weight",
+   "shape": [
+    768,
+    768
+   ],
+   "file": "h_11_attn_c_proj_weight.png",
+   "stats": {
+    "n": 589824,
+    "min": -8.881575584411621,
+    "max": 8.703176498413086,
+    "mean": -5.368053825804964e-05,
+    "sd": 0.18192441761493683,
+    "w99": 0.4602540135383606,
+    "zeros": 0
+   }
+  }
+ ]
+}
