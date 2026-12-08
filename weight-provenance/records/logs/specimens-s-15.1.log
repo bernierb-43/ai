@@ -1,0 +1,12 @@
+22:18:40 request specimens-s-15 {"task": "specimens", "ids": ["elizabethzhu1/merged_small_sst2_mrpc_0.8", "gofilipa/LoveIsBlind_Postpods", "gorkemgoknar/gpt2-small-turkish", "gritukan/gpt2-pdp-sp0.75", "harishussain12/SkyeMed", "huggingartists/eminem", "huggingartists/morgenshtern", "huggingtweets/ebeggin1"], "max_seconds": 3300}
+22:18:40 code 9084c6c | weightprov 0.2
+22:18:40 time left in this job: 3479 s; this round may use 3300 s
+22:18:43 elizabethzhu1/merged_small_sst2_mrpc_0.8: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:18:46 gofilipa/LoveIsBlind_Postpods: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:18:49 gorkemgoknar/gpt2-small-turkish: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:18:54 gritukan/gpt2-pdp-sp0.75: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 5 s
+22:18:57 harishussain12/SkyeMed: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:19:01 huggingartists/eminem: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+22:19:05 huggingartists/morgenshtern: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+22:19:10 huggingtweets/ebeggin1: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 5 s
+exit 0 (code 9084c6c)
