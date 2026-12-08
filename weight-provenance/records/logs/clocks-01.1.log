@@ -1,0 +1,22 @@
+20:36:54 request clocks-01 {"task": "clocks", "ids": ["stanford-crfm/caprica-gpt2-small-x81", "ABBHISHEK/DialoGPT-small-harrypotter", "Gowtham25/DialoGPT-small-jackie", "Hamas/DialoGPT-large-jake4", "HarryPuttar/HarryPotterDC", "LuangMV97/DialoGPT_EmpAI3_2_FineTuned", "LuangMV97/Roberta-DialoGPT_EmpAI_1024", "bishoy1/swim-cha
+20:36:54 code 9084c6c | weightprov 0.2
+20:36:54 time left in this job: 3479 s; this round may use 3300 s
+20:37:08   fetched openai-community/gpt2 (548 MB in 12 s)
+20:37:12   fetched stanford-crfm/caprica-gpt2-small-x81 (261 MB in 2 s)
+20:39:52 stanford-crfm/caprica-gpt2-small-x81: answers yes clocks A,B,C,D, 51 matrices, 164 s
+20:39:58   fetched microsoft/DialoGPT-small (351 MB in 5 s)
+20:40:06   fetched ABBHISHEK/DialoGPT-small-harrypotter (510 MB in 7 s)
+20:43:01 ABBHISHEK/DialoGPT-small-harrypotter: answers yes clocks A,B,C,D, 51 matrices, 183 s
+20:43:08   fetched Gowtham25/DialoGPT-small-jackie (510 MB in 6 s)
+20:45:50 Gowtham25/DialoGPT-small-jackie: answers yes clocks A,B,C,D, 51 matrices, 169 s
+20:45:56   fetched Hamas/DialoGPT-large-jake4 (510 MB in 5 s)
+20:48:38 Hamas/DialoGPT-large-jake4: answers yes clocks A,B,C,D, 51 matrices, 168 s
+20:48:45   fetched HarryPuttar/HarryPotterDC (510 MB in 5 s)
+20:51:32 HarryPuttar/HarryPotterDC: answers yes clocks A,B,C,D, 51 matrices, 174 s
+20:51:38   fetched LuangMV97/DialoGPT_EmpAI3_2_FineTuned (498 MB in 4 s)
+20:54:21 LuangMV97/DialoGPT_EmpAI3_2_FineTuned: answers yes clocks A,B,C,D, 50 matrices, 168 s
+20:54:35   fetched LuangMV97/Roberta-DialoGPT_EmpAI_1024 (498 MB in 13 s)
+20:57:23 LuangMV97/Roberta-DialoGPT_EmpAI_1024: answers yes clocks A,B,C,D, 50 matrices, 182 s
+20:57:29   fetched bishoy1/swim-chat_bot (498 MB in 5 s)
+21:00:07 bishoy1/swim-chat_bot: answers yes clocks A,B,C,D, 50 matrices, 164 s
+exit 0 (code 9084c6c)
