@@ -1,0 +1,21 @@
+21:36:58 request clocks-20 {"task": "clocks", "ids": ["lgaalves/gpt2-dolly", "lightsout19/gpt2-mrpc", "mNLP-project/gpt2-dpo-with-cosine-lr-scheduler", "mNLP-project/gpt2-finetuned-mcqa-sciq", "marzieh-maleki/anno-atomic-gpt2-tuned", "marzieh-maleki/anno-social-gpt2-tuned", "marzieh-maleki/defeasible-atomic-gpt2-tuned", "mcdi
+21:36:58 code 9084c6c | weightprov 0.2
+21:36:58 time left in this job: 3478 s; this round may use 3300 s
+21:37:02   fetched openai-community/gpt2 (548 MB in 2 s)
+21:37:05   fetched lgaalves/gpt2-dolly (249 MB in 1 s)
+21:40:40 lgaalves/gpt2-dolly: answers yes clocks A,B,C,D, 50 matrices, 217 s
+21:40:43   fetched lightsout19/gpt2-mrpc (498 MB in 2 s)
+21:44:14 lightsout19/gpt2-mrpc: answers yes clocks A,B,C,D, 50 matrices, 214 s
+21:44:18   fetched mNLP-project/gpt2-dpo-with-cosine-lr-scheduler (498 MB in 3 s)
+21:47:46 mNLP-project/gpt2-dpo-with-cosine-lr-scheduler: answers yes clocks A,B,C,D, 50 matrices, 212 s
+21:47:49   fetched mNLP-project/gpt2-finetuned-mcqa-sciq (498 MB in 2 s)
+21:51:18 mNLP-project/gpt2-finetuned-mcqa-sciq: answers yes clocks A,B,C,D, 50 matrices, 212 s
+21:51:21   fetched marzieh-maleki/anno-atomic-gpt2-tuned (498 MB in 2 s)
+21:55:02 marzieh-maleki/anno-atomic-gpt2-tuned: answers yes clocks A,B,C,D, 51 matrices, 224 s
+21:55:05   fetched marzieh-maleki/anno-social-gpt2-tuned (498 MB in 2 s)
+21:58:33 marzieh-maleki/anno-social-gpt2-tuned: answers yes clocks A,B,C,D, 51 matrices, 211 s
+21:58:38   fetched marzieh-maleki/defeasible-atomic-gpt2-tuned (498 MB in 4 s)
+22:02:07 marzieh-maleki/defeasible-atomic-gpt2-tuned: answers yes clocks A,B,C,D, 51 matrices, 214 s
+22:02:10   fetched mcding/GPT2-Small-PKU-Help-10K-Reward (498 MB in 2 s)
+22:05:37 mcding/GPT2-Small-PKU-Help-10K-Reward: answers yes clocks A,B,C,D, 50 matrices, 210 s
+exit 0 (code 9084c6c)
