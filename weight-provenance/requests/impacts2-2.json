@@ -1,0 +1,1 @@
+{"task": "impacts", "ids": ["skt/kogpt2-base-v2", "uer/gpt2-chinese-cluecorpussmall", "distilbert/distilgpt2", "rashidiqra/gpt2-dpo", "TahiraAbbas/gpt2-wikitext"], "prefix": "text:,match:", "max_seconds": 1400}

@@ -1,0 +1,1 @@
+{"task": "impacts", "ids": ["stanford-crfm/expanse-gpt2-small-x777", "dbmdz/german-gpt2", "antoiloui/belgpt2", "rinna/japanese-gpt2-small", "microsoft/DialoGPT-small"], "prefix": "text:,match:", "max_seconds": 1400}

@@ -1,0 +1,1 @@
+{"task": "impacts", "ids": ["openai-community/gpt2", "stanford-crfm/alias-gpt2-small-x21", "stanford-crfm/battlestar-gpt2-small-x49", "stanford-crfm/caprica-gpt2-small-x81", "stanford-crfm/darkmatter-gpt2-small-x343"], "prefix": "text:,match:", "max_seconds": 1400}

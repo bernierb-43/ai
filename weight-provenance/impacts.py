@@ -59,11 +59,24 @@ IMPACTS = collections.OrderedDict([
     ('last2', dict(train='last2')),
     ('load:pairs', dict(train='.', loads=('pairs',))),
     ('load:repeat', dict(train='.', loads=('repeat',))),
-    ('load:place', dict(train='.', loads=('place',)))])
+    ('load:place', dict(train='.', loads=('place',))),
+    # everyday-language loads about time, space, a consistent first-person character, and number lists (GPT-2 vocabulary only)
+    ('text:time', dict(train='.', text='time')), ('text:space', dict(train='.', text='space')),
+    ('text:persona', dict(train='.', text='persona')), ('text:numbers', dict(train='.', text='numbers')),
+    # matched effort: each part trained until the two learnable rules improve by 1 bit on average (48 steps at most)
+    ('match:all', dict(train='.', match=True)), ('match:tokens', dict(train=GROUPS['tokens'], match=True)),
+    ('match:positions', dict(train=GROUPS['positions'], match=True)),
+    ('match:attention', dict(train=r'^h\.\d+\.attn\.c_(attn|proj)\.weight$', match=True)),
+    ('match:mlp', dict(train=r'^h\.\d+\.mlp\.c_(fc|proj)\.weight$', match=True)),
+    ('match:norms', dict(train=GROUPS['norms'], match=True)), ('match:last2', dict(train='last2', match=True))])
+MATCH_GAIN, MATCH_CAP, MATCH_LR = 1.0, 48, 3e-4
+THEMES = ('time', 'space', 'persona', 'numbers')
+TEXTS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'loads_text.json')))
 COLS = ['repo', 'sha', 'impact', 'weights_free', 'steps', 'lr', 'pairs_before', 'pairs_after', 'repeat_before', 'repeat_after',
         'place_before', 'place_after', 'ref_shift_bits', 'deg_all', 'deg_blocks', 'deg_tokens', 'deg_positions', 'deg_attn_qkv',
         'deg_attn_out', 'deg_mlp_in', 'deg_mlp_out', 'deg_norms', 'same', 'rank_med', 'bits_med', 'root_before', 'root_before_deg',
-        'root_after', 'root_after_deg', 'root_next_deg', 'n_layer', 'width', 'vocab_rows', 'seconds', 'when', 'note', 'src']
+        'root_after', 'root_after_deg', 'root_next_deg',
+        'time_before', 'time_after', 'space_before', 'space_after', 'persona_before', 'persona_after', 'numbers_before', 'numbers_after', 'reached', 'n_layer', 'width', 'vocab_rows', 'seconds', 'when', 'note', 'src']
 
 
 def gelu_tanh(x):
@@ -128,6 +141,22 @@ def rule_loss(P, cfg, ids, fixed, extra=None):
     tgt = ids[:, 1:]
     m = fixed[:, 1:]
     return F.cross_entropy(logits[m], tgt[m])
+
+
+def text_windows(theme, part, n=None, rng=None):
+    ids = TEXTS[theme]
+    cut = int(len(ids) * 0.7)
+    seg = ids[:cut] if part == 'train' else ids[cut:]
+    if part == 'train':
+        st = rng.integers(0, len(seg) - T, n)
+    else:
+        st = list(range(0, len(seg) - T + 1, 16))
+    return torch.tensor([seg[i:i + T] for i in st])
+
+
+def text_loss(P, cfg, ids, extra=None):
+    logits = forward(P, ids[:, :-1], cfg, extra)
+    return F.cross_entropy(logits.reshape(-1, logits.shape[-1]), ids[:, 1:].reshape(-1))
 
 
 def sigma1(d, iters=30):
@@ -245,17 +274,22 @@ def run_model(spec, roots, save=None, impacts=None, log=print, steps=STEPS):
     load = make_load()
     ev = {k: batch(load, k, 4, np.random.default_rng(900 + i)) for i, k in enumerate(('pairs', 'repeat', 'place'))}
     ref = torch.tensor([[t % P0['wte.weight'].shape[0] for t in REF]])
+    gpt2_vocab = P0['wte.weight'].shape[0] == 50257
+    tev = {k: text_windows(k, 'eval') for k in THEMES} if gpt2_vocab else {}
     with torch.no_grad():
         before = {k: float(rule_loss(P0, cfg, *ev[k])) / math.log(2) for k in ev}
+        tbefore = {k: float(text_loss(P0, cfg, tev[k])) / math.log(2) for k in tev}
         ref0 = F.log_softmax(forward(P0, ref, cfg), -1)
     rb = nearest_root(P0, roots)
     rows = []
     for name, imp in IMPACTS.items():
         if impacts and name not in impacts:
             continue
+        if imp.get('text') and not gpt2_vocab:
+            continue
         t1 = time.time()
         P = collections.OrderedDict((k, v.clone()) for k, v in P0.items())
-        extra, lr = None, imp.get('lr', LR)
+        extra, lr = None, imp.get('lr', MATCH_LR if imp.get('match') else LR)
         if imp['train'] == 'adapter':
             g = torch.Generator().manual_seed(7)
             extra = {}
@@ -275,27 +309,45 @@ def run_model(spec, roots, save=None, impacts=None, log=print, steps=STEPS):
         opt = torch.optim.Adam(free, lr=lr)
         loads = imp.get('loads', ('pairs', 'repeat', 'place'))
         per = 6 // len(loads)
-        for s in range(steps):
+        done_steps, reached = 0, ''
+        for s in range(MATCH_CAP if imp.get('match') else steps):
             rng = np.random.default_rng(100000 + s)
-            loss = sum(rule_loss(P, cfg, *batch(load, k, per, rng), extra=extra) for k in loads) / len(loads)
+            if imp.get('text'):
+                loss = text_loss(P, cfg, text_windows(imp['text'], 'train', 6, rng), extra=extra)
+            elif imp.get('match'):
+                loss = sum(rule_loss(P, cfg, *batch(load, k, 3, rng), extra=extra) for k in ('pairs', 'place')) / 2
+            else:
+                loss = sum(rule_loss(P, cfg, *batch(load, k, per, rng), extra=extra) for k in loads) / len(loads)
             opt.zero_grad()
             loss.backward()
             opt.step()
+            done_steps = s + 1
+            if imp.get('match') and done_steps % 4 == 0:
+                with torch.no_grad():
+                    now = sum(float(rule_loss(P, cfg, *ev[k])) for k in ('pairs', 'place')) / 2 / math.log(2)
+                if (before['pairs'] + before['place']) / 2 - now >= MATCH_GAIN:
+                    reached = 'yes'
+                    break
+        if imp.get('match') and not reached:
+            reached = 'no'
         with torch.no_grad():
             if extra is not None:
                 for k, (a, b) in extra.items():
                     P[k] = P[k] + a @ b
             P = collections.OrderedDict((k, v.detach()) for k, v in P.items())
             after = {k: float(rule_loss(P, cfg, *ev[k])) / math.log(2) for k in ev}
+            tafter = {k: float(text_loss(P, cfg, tev[k])) / math.log(2) for k in tev}
             ref1 = F.log_softmax(forward(P, ref, cfg), -1)
             shift = float((ref0.exp() * (ref0 - ref1)).sum(-1).mean()) / math.log(2)
             rd = readings(P0, P, cfg)
         ra = nearest_root(P, roots)
-        row = dict(base, impact=name, weights_free=nfree, steps=steps, lr=lr, ref_shift_bits=shift, seconds=round(time.time() - t1, 1),
+        row = dict(base, impact=name, weights_free=nfree, steps=done_steps, lr=lr, reached=reached, ref_shift_bits=shift, seconds=round(time.time() - t1, 1),
                    when=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), root_before=rb[0], root_before_deg=rb[1],
                    root_after=ra[0], root_after_deg=ra[1], root_next_deg=ra[2], **rd)
         for k in ev:
             row[k + '_before'], row[k + '_after'] = before[k], after[k]
+        for k in tev:
+            row[k + '_before'], row[k + '_after'] = tbefore[k], tafter[k]
         rows.append(row)
         log('  %-12s free %10d  pairs %.2f>%.2f repeat %.2f>%.2f place %.2f>%.2f  ref %.4f  all %.4f deg  rank %s  %.0f s' % (
             name, nfree, before['pairs'], after['pairs'], before['repeat'], after['repeat'], before['place'], after['place'],
@@ -340,7 +392,10 @@ def main(argv):
             left += 1
             continue
         try:
-            rows = run_model({'path': rid} if os.path.exists(rid) else {'repo': rid}, roots, save=opt('--save'), log=log)
+            only = set(opt('--impacts').split(',')) if opt('--impacts') else None
+            if opt('--prefix'):
+                only = set(k for k in IMPACTS if k.startswith(tuple(opt('--prefix').split(','))))
+            rows = run_model({'path': rid} if os.path.exists(rid) else {'repo': rid}, roots, save=opt('--save'), log=log, impacts=only)
         except Exception as ex:
             rows = [dict(repo=rid, impact='', note=('%s: %s' % (type(ex).__name__, ex))[:200], src='internal')]
             log('%s failed: %s' % (rid, rows[0]['note']))
