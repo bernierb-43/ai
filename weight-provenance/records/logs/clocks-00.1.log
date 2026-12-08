@@ -1,0 +1,22 @@
+20:37:02 request clocks-00 {"task": "clocks", "ids": ["amitom/DialoGPT-gpt2-TIES", "antoiloui/belgpt2", "antoinelouis/belgpt2", "rIsHu009/codeparrot-gpt2-trainer", "stanford-crfm/alias-gpt2-small-x21", "stanford-crfm/darkmatter-gpt2-small-x343", "stanford-crfm/battlestar-gpt2-small-x49", "stanford-crfm/expanse-gpt2-small-x777
+20:37:02 code 9084c6c | weightprov 0.2
+20:37:02 time left in this job: 3478 s; this round may use 3300 s
+20:37:16   fetched openai-community/gpt2 (548 MB in 11 s)
+20:37:21   fetched amitom/DialoGPT-gpt2-TIES (326 MB in 3 s)
+20:40:27 amitom/DialoGPT-gpt2-TIES: answers yes clocks A,B,C,D, 51 matrices, 190 s
+20:40:50   fetched antoiloui/belgpt2 (548 MB in 22 s)
+20:44:05 antoiloui/belgpt2: answers yes clocks A,B,C,D, 50 matrices, 218 s
+20:44:10   fetched antoiloui/belgpt2 (548 MB in 4 s)
+20:44:24   fetched antoinelouis/belgpt2 (548 MB in 14 s)
+20:47:27 antoinelouis/belgpt2: answers yes clocks A,B,C,D, 50 matrices, 197 s
+20:47:51   fetched rIsHu009/codeparrot-gpt2-trainer (497 MB in 23 s)
+20:47:55 rIsHu009/codeparrot-gpt2-trainer: answers no, 50 matrices, 28 s
+20:47:59   fetched stanford-crfm/alias-gpt2-small-x21 (261 MB in 3 s)
+20:51:05 stanford-crfm/alias-gpt2-small-x21: answers yes clocks A,B,C,D, 51 matrices, 190 s
+20:51:15   fetched stanford-crfm/darkmatter-gpt2-small-x343 (261 MB in 9 s)
+20:54:18 stanford-crfm/darkmatter-gpt2-small-x343: answers yes clocks A,B,C,D, 51 matrices, 194 s
+20:54:22   fetched stanford-crfm/battlestar-gpt2-small-x49 (261 MB in 3 s)
+20:57:39 stanford-crfm/battlestar-gpt2-small-x49: answers yes clocks A,B,C,D, 51 matrices, 200 s
+20:57:42   fetched stanford-crfm/expanse-gpt2-small-x777 (261 MB in 2 s)
+21:00:51 stanford-crfm/expanse-gpt2-small-x777: answers yes clocks A,B,C,D, 51 matrices, 192 s
+exit 0 (code 9084c6c)
