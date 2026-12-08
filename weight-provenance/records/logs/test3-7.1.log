@@ -1,0 +1,32 @@
+04:22:04 request test3-7 {"task": "impacts", "ids": ["rIsHu009/codeparrot-gpt2-trainer", "GroNLP/gpt2-small-dutch-embeddings", "GroNLP/gpt2-small-dutch"], "prefix": "text3:,match3:", "est_seconds": 700, "max_seconds": 1500}
+04:22:04 code ea9047f | weightprov 0.2
+04:22:04 time left in this job: 3479 s; this round may use 1500 s
+04:22:38 roots: openai-gpt2 crfm-x21 crfm-x49 crfm-x81 crfm-x343 crfm-x777 german belgpt2 rinna-ja dialogpt kogpt2 uer-zh distilgpt2 gpt2-medium gpt2-large gpt2-xl
+04:22:39   fetched rIsHu009/codeparrot-gpt2-trainer (497 MB in 1 s)
+04:23:15   match3:all       free  124242432  pairs 17.46>16.91 repeat 1.66>1.84 place 17.43>16.06  ref 0.0717  all 0.0527 deg  rank 2.6  32 s  steps 3.531 gain 1.004 yes
+04:23:46   match3:tokens    free   38400000  pairs 17.46>17.16 repeat 1.66>1.58 place 17.43>15.76  ref 0.0162  all 1.1343 deg  rank 1.2  31 s  steps 4.047 gain 1.002 yes
+04:24:02   match3:positions free     786432  pairs 17.46>17.11 repeat 1.66>2.37 place 17.43>15.68  ref 0.0847  all 0.1978 deg  rank 8.5  16 s  steps 0.5 gain 1.014 yes
+04:24:24   match3:attention free   28311552  pairs 17.46>16.92 repeat 1.66>1.87 place 17.43>16.08  ref 0.0772  all 0.0499 deg  rank 2.7  22 s  steps 2.812 gain 1.000 yes
+04:24:57   match3:mlp       free   56623104  pairs 17.46>16.87 repeat 1.66>1.85 place 17.43>16.07  ref 0.0801  all 0.0670 deg  rank 2.6  33 s  steps 5.25 gain 1.001 yes
+04:27:12   match3:norms     free      38400  pairs 17.46>16.81 repeat 1.66>1.85 place 17.43>16.35  ref 0.1520  all 0.3405 deg  rank None  135 s  steps 48 gain 0.902 no
+04:27:32   match3:last2     free   14177280  pairs 17.46>16.83 repeat 1.66>1.63 place 17.43>16.18  ref 0.1651  all 0.1431 deg  rank 2.0  21 s  steps 2.828 gain 1.003 yes
+04:27:32 rIsHu009/codeparrot-gpt2-trainer: 7 impacts in 295 s
+04:27:34   fetched GroNLP/gpt2-small-dutch-embeddings (479 MB in 1 s)
+04:28:09   match3:all       free  116562432  pairs 16.40>15.68 repeat 1.32>1.44 place 16.43>15.18  ref 0.1134  all 0.0112 deg  rank 2.0  32 s  steps 4.016 gain 1.002 yes
+04:28:39   match3:tokens    free   30720000  pairs 16.40>16.18 repeat 1.32>1.25 place 16.43>14.71  ref 0.0122  all 0.2384 deg  rank 1.2  30 s  steps 5.328 gain 1.002 yes
+04:28:59   match3:positions free     786432  pairs 16.40>15.99 repeat 1.32>1.33 place 16.43>14.82  ref 0.0391  all 0.1295 deg  rank 8.5  20 s  steps 2.203 gain 1.004 yes
+04:29:25   match3:attention free   28311552  pairs 16.40>15.69 repeat 1.32>1.47 place 16.43>15.16  ref 0.1290  all 0.0145 deg  rank 1.9  26 s  steps 4.531 gain 1.000 yes
+04:29:53   match3:mlp       free   56623104  pairs 16.40>15.66 repeat 1.32>1.45 place 16.43>15.20  ref 0.1184  all 0.0131 deg  rank 2.0  28 s  steps 4.703 gain 1.002 yes
+04:30:18   match3:norms     free      38400  pairs 16.40>15.55 repeat 1.32>1.47 place 16.43>15.32  ref 0.1327  all 0.0077 deg  rank None  25 s  steps 4.953 gain 1.001 yes
+04:30:40   match3:last2     free   14177280  pairs 16.40>15.87 repeat 1.32>1.54 place 16.43>15.02  ref 0.0775  all 0.0343 deg  rank 2.0  22 s  steps 3.578 gain 1.002 yes
+04:30:40 GroNLP/gpt2-small-dutch-embeddings: 7 impacts in 187 s
+04:30:41   fetched GroNLP/gpt2-small-dutch (479 MB in 1 s)
+04:31:13   match3:all       free  116562432  pairs 16.92>16.12 repeat 0.84>0.98 place 16.80>15.50  ref 0.1049  all 0.0104 deg  rank 1.8  28 s  steps 3.656 gain 1.003 yes
+04:31:38   match3:tokens    free   30720000  pairs 16.92>16.75 repeat 0.84>0.80 place 16.80>14.98  ref 0.0230  all 0.1658 deg  rank 1.2  25 s  steps 3.484 gain 1.001 yes
+04:31:58   match3:positions free     786432  pairs 16.92>16.41 repeat 0.84>0.86 place 16.80>15.14  ref 0.0436  all 0.1284 deg  rank 7.3  20 s  steps 2.156 gain 1.005 yes
+04:32:24   match3:attention free   28311552  pairs 16.92>16.12 repeat 0.84>1.01 place 16.80>15.47  ref 0.1106  all 0.0140 deg  rank 1.7  27 s  steps 4.281 gain 1.001 yes
+04:32:53   match3:mlp       free   56623104  pairs 16.92>16.09 repeat 0.84>0.99 place 16.80>15.53  ref 0.1150  all 0.0121 deg  rank 1.8  28 s  steps 4.25 gain 1.001 yes
+04:33:18   match3:norms     free      38400  pairs 16.92>15.99 repeat 0.84>0.98 place 16.80>15.63  ref 0.1358  all 0.0071 deg  rank None  25 s  steps 4.438 gain 1.001 yes
+04:33:37   match3:last2     free   14177280  pairs 16.92>16.29 repeat 0.84>1.02 place 16.80>15.41  ref 0.0752  all 0.0300 deg  rank 1.7  19 s  steps 2.953 gain 1.001 yes
+04:33:37 GroNLP/gpt2-small-dutch: 7 impacts in 177 s
+exit 0 (code ea9047f)
