@@ -1,0 +1,23 @@
+20:37:01 request clocks-03 {"task": "clocks", "ids": ["distilbert/distilgpt2", "iMarkWang25/my_awesome_eli5_clm-model", "mohammad-en/chess-gpt2", "raflimuhammadh12/humanoid-operator-model", "raflimuhammadh12/humanoid-pengamen-model", "raflimuhammadh12/humanoid-villa-model", "revathypriya246/distilgpt2-finetuned-wikitext2", "A
+20:37:01 code 9084c6c | weightprov 0.2
+20:37:01 time left in this job: 3479 s; this round may use 3300 s
+20:37:04   fetched openai-community/gpt2 (548 MB in 1 s)
+20:37:06   fetched distilbert/distilgpt2 (353 MB in 1 s)
+20:39:16 distilbert/distilgpt2: answers yes clocks A,B,C,D, 26 matrices, 131 s
+20:39:18   fetched distilbert/distilgpt2 (353 MB in 1 s)
+20:39:20   fetched iMarkWang25/my_awesome_eli5_clm-model (328 MB in 2 s)
+20:41:30 iMarkWang25/my_awesome_eli5_clm-model: answers yes clocks A,B,C,D, 26 matrices, 132 s
+20:41:32   fetched mohammad-en/chess-gpt2 (328 MB in 1 s)
+20:43:41 mohammad-en/chess-gpt2: answers yes clocks A,B,C,D, 26 matrices, 131 s
+20:43:44   fetched raflimuhammadh12/humanoid-operator-model (328 MB in 2 s)
+20:45:51 raflimuhammadh12/humanoid-operator-model: answers yes clocks A,B,C,D, 26 matrices, 130 s
+20:45:54   fetched raflimuhammadh12/humanoid-pengamen-model (328 MB in 2 s)
+20:48:04 raflimuhammadh12/humanoid-pengamen-model: answers yes clocks A,B,C,D, 26 matrices, 133 s
+20:48:07   fetched raflimuhammadh12/humanoid-villa-model (328 MB in 2 s)
+20:50:08 raflimuhammadh12/humanoid-villa-model: answers yes clocks A,B,C,D, 26 matrices, 123 s
+20:50:10   fetched revathypriya246/distilgpt2-finetuned-wikitext2 (328 MB in 1 s)
+20:52:20 revathypriya246/distilgpt2-finetuned-wikitext2: answers yes clocks A,B,C,D, 26 matrices, 132 s
+20:52:22   fetched dbmdz/german-gpt2 (509 MB in 2 s)
+20:52:25   fetched Atomic-Ai/GPT-Chat-German-Nano (419 MB in 2 s)
+20:52:35 Atomic-Ai/GPT-Chat-German-Nano: answers no, 98 matrices, 13 s
+exit 0 (code 9084c6c)
