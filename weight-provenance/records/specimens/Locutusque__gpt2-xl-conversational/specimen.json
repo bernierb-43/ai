@@ -1,0 +1,60 @@
+{
+ "repo": "Locutusque/gpt2-xl-conversational",
+ "sha": "9fd3876e33dd4e1f64d0bb7615efe457ebe13152",
+ "layers": 48,
+ "turned": false,
+ "src": "internal",
+ "tensors": [
+  {
+   "name": "wpe.weight",
+   "shape": [
+    1024,
+    1600
+   ],
+   "file": "wpe_weight.png",
+   "stats": {
+    "n": 1638400,
+    "min": -2.056640625,
+    "max": 1.2744140625,
+    "mean": -0.00010175601346418262,
+    "sd": 0.015281767584383488,
+    "w99": 0.07861328125,
+    "zeros": 10
+   }
+  },
+  {
+   "name": "h.0.attn.c_proj.weight",
+   "shape": [
+    1600,
+    1600
+   ],
+   "file": "h_0_attn_c_proj_weight.png",
+   "stats": {
+    "n": 2560000,
+    "min": -0.86767578125,
+    "max": 0.85595703125,
+    "mean": 7.13309191269218e-06,
+    "sd": 0.016968704760074615,
+    "w99": 0.0504150390625,
+    "zeros": 6
+   }
+  },
+  {
+   "name": "h.47.attn.c_proj.weight",
+   "shape": [
+    1600,
+    1600
+   ],
+   "file": "h_47_attn_c_proj_weight.png",
+   "stats": {
+    "n": 2560000,
+    "min": -1.5595703125,
+    "max": 1.9765625,
+    "mean": 5.586160568782361e-06,
+    "sd": 0.04302264004945755,
+    "w99": 0.10687255859375,
+    "zeros": 3
+   }
+  }
+ ]
+}
