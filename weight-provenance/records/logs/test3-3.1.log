@@ -1,0 +1,42 @@
+04:06:51 request test3-3 {"task": "impacts", "ids": ["uer/gpt2-chinese-cluecorpussmall", "distilbert/distilgpt2", "rashidiqra/gpt2-dpo"], "prefix": "text3:,match3:", "est_seconds": 700, "max_seconds": 1500}
+04:06:51 code ea9047f | weightprov 0.2
+04:06:51 time left in this job: 3479 s; this round may use 1500 s
+04:08:42 roots: openai-gpt2 crfm-x21 crfm-x49 crfm-x81 crfm-x343 crfm-x777 german belgpt2 rinna-ja dialogpt kogpt2 uer-zh distilgpt2 gpt2-medium gpt2-large gpt2-xl
+04:08:45   fetched uer/gpt2-chinese-cluecorpussmall (421 MB in 2 s)
+04:09:08   match3:all       free  102068736  pairs 14.55>13.89 repeat 1.55>2.62 place 14.40>13.14  ref 0.2366  all 0.0294 deg  rank 2.2  21 s  steps 4.781 gain 1.002 yes
+04:09:26   match3:tokens    free   16226304  pairs 14.55>14.28 repeat 1.55>1.45 place 14.40>12.76  ref 0.0386  all 0.5775 deg  rank 1.0  19 s  steps 6.25 gain 1.001 yes
+04:09:38   match3:positions free     786432  pairs 14.55>14.04 repeat 1.55>3.33 place 14.40>12.93  ref 0.2049  all 0.3093 deg  rank 12.6  12 s  steps 2.047 gain 1.003 yes
+04:09:56   match3:attention free   28311552  pairs 14.55>13.89 repeat 1.55>2.98 place 14.40>13.15  ref 0.3685  all 0.0392 deg  rank 2.1  17 s  steps 5.219 gain 1.002 yes
+04:10:14   match3:mlp       free   56623104  pairs 14.55>13.88 repeat 1.55>2.48 place 14.40>13.12  ref 0.1831  all 0.0351 deg  rank 2.1  19 s  steps 5.594 gain 1.001 yes
+04:10:52   match3:norms     free      38400  pairs 14.55>13.68 repeat 1.55>2.80 place 14.40>13.31  ref 0.2637  all 0.0649 deg  rank None  38 s  steps 19.812 gain 1.000 yes
+04:11:04   match3:last2     free   14177280  pairs 14.55>14.04 repeat 1.55>1.82 place 14.40>12.97  ref 0.0730  all 0.0759 deg  rank 2.1  12 s  steps 3.172 gain 1.001 yes
+04:11:04 uer/gpt2-chinese-cluecorpussmall: 7 impacts in 142 s
+04:11:06   fetched distilbert/distilgpt2 (353 MB in 1 s)
+04:11:31   text3:time       free   81912576  pairs 16.57>16.50 repeat 0.88>1.08 place 16.05>15.86  ref 0.1214  all 0.0326 deg  rank 3.0  19 s  themes time -0.47 spac -0.23 pers -0.16 numb -0.07 cont -0.16
+04:11:51   text3:space      free   81912576  pairs 16.57>16.56 repeat 0.88>1.02 place 16.05>15.90  ref 0.1568  all 0.0331 deg  rank 2.7  20 s  themes time -0.26 spac -0.48 pers -0.14 numb -0.04 cont -0.15
+04:12:11   text3:persona    free   81912576  pairs 16.57>16.64 repeat 0.88>1.02 place 16.05>16.08  ref 0.0791  all 0.0329 deg  rank 3.0  20 s  themes time -0.22 spac -0.17 pers -0.40 numb +0.01 cont -0.20
+04:12:31   text3:numbers    free   81912576  pairs 16.57>16.48 repeat 0.88>0.85 place 16.05>15.91  ref 0.0100  all 0.0359 deg  rank 3.0  20 s  themes time -0.05 spac -0.05 pers -0.03 numb -1.08 cont -0.04
+04:12:52   text3:control    free   81912576  pairs 16.57>16.67 repeat 0.88>1.02 place 16.05>16.16  ref 0.1076  all 0.0333 deg  rank 2.7  21 s  themes time -0.18 spac -0.19 pers -0.15 numb +0.01 cont -0.52
+04:13:16   match3:all       free   81912576  pairs 16.57>15.79 repeat 0.88>1.09 place 16.05>14.97  ref 0.0089  all 0.0161 deg  rank 1.9  24 s  steps 5.219 gain 1.001 yes  themes time -0.06 spac -0.04 pers -0.04 numb -0.06 cont -0.03
+04:13:39   match3:tokens    free   38597376  pairs 16.57>16.30 repeat 0.88>0.85 place 16.05>14.37  ref 0.0123  all 0.4247 deg  rank 1.2  23 s  steps 6.484 gain 1.001 yes  themes time +0.02 spac +0.03 pers +0.03 numb +0.00 cont +0.03
+04:13:54   match3:positions free     786432  pairs 16.57>16.09 repeat 0.88>1.13 place 16.05>14.72  ref 0.0213  all 0.2188 deg  rank 6.3  15 s  steps 3.172 gain 1.001 yes  themes time -0.08 spac -0.04 pers -0.06 numb -0.04 cont -0.02
+04:14:14   match3:attention free   14155776  pairs 16.57>15.87 repeat 0.88>1.07 place 16.05>14.96  ref 0.0053  all 0.0206 deg  rank 1.7  20 s  steps 7.75 gain 1.001 yes  themes time -0.08 spac -0.05 pers -0.04 numb -0.04 cont -0.04
+04:14:32   match3:mlp       free   28311552  pairs 16.57>15.75 repeat 0.88>1.11 place 16.05>14.98  ref 0.0120  all 0.0144 deg  rank 1.7  18 s  steps 5.531 gain 1.002 yes  themes time -0.04 spac -0.03 pers -0.03 numb -0.07 cont -0.03
+04:14:49   match3:norms     free      19968  pairs 16.57>15.70 repeat 0.88>1.10 place 16.05>15.03  ref 0.0417  all 0.0083 deg  rank None  17 s  steps 5.453 gain 1.002 yes  themes time -0.09 spac -0.04 pers -0.04 numb -0.12 cont -0.03
+04:15:03   match3:last2     free   14177280  pairs 16.57>15.79 repeat 0.88>1.11 place 16.05>14.87  ref 0.0059  all 0.0379 deg  rank 2.1  14 s  steps 2.797 gain 1.000 yes  themes time -0.01 spac +0.02 pers -0.00 numb -0.06 cont +0.00
+04:15:03 distilbert/distilgpt2: 12 impacts in 239 s
+04:15:07   fetched rashidiqra/gpt2-dpo (498 MB in 3 s)
+04:15:47   text3:time       free  124439808  pairs 16.06>15.97 repeat 0.42>0.34 place 15.68>15.62  ref 0.1330  all 0.0320 deg  rank 3.2  32 s  themes time -0.55 spac -0.27 pers -0.21 numb -0.06 cont -0.26
+04:16:20   text3:space      free  124439808  pairs 16.06>16.06 repeat 0.42>0.37 place 15.68>15.72  ref 0.1741  all 0.0319 deg  rank 2.7  33 s  themes time -0.29 spac -0.53 pers -0.19 numb -0.09 cont -0.26
+04:16:52   text3:persona    free  124439808  pairs 16.06>16.14 repeat 0.42>0.36 place 15.68>15.80  ref 0.1090  all 0.0323 deg  rank 3.0  32 s  themes time -0.20 spac -0.19 pers -0.42 numb -0.04 cont -0.24
+04:17:23   text3:numbers    free  124439808  pairs 16.06>16.05 repeat 0.42>0.35 place 15.68>15.69  ref 0.0111  all 0.0365 deg  rank 3.1  31 s  themes time -0.09 spac -0.08 pers -0.04 numb -1.38 cont -0.08
+04:17:55   text3:control    free  124439808  pairs 16.06>16.23 repeat 0.42>0.33 place 15.68>15.90  ref 0.1859  all 0.0326 deg  rank 2.5  32 s  themes time -0.20 spac -0.23 pers -0.17 numb -0.01 cont -0.72
+04:18:31   match3:all       free  124439808  pairs 16.06>15.23 repeat 0.42>0.64 place 15.68>14.48  ref 0.0108  all 0.0176 deg  rank 2.0  36 s  steps 6.0 gain 1.001 yes  themes time -0.04 spac -0.01 pers -0.01 numb -0.03 cont +0.00
+04:19:03   match3:tokens    free   38597376  pairs 16.06>15.84 repeat 0.42>0.40 place 15.68>13.89  ref 0.0215  all 0.2821 deg  rank 1.2  32 s  steps 5.125 gain 1.002 yes  themes time +0.03 spac +0.03 pers +0.05 numb -0.00 cont +0.03
+04:19:29   match3:positions free     786432  pairs 16.06>15.53 repeat 0.42>0.68 place 15.68>14.26  ref 0.0136  all 0.2596 deg  rank 7.5  26 s  steps 5.484 gain 1.000 yes  themes time -0.01 spac +0.01 pers +0.00 numb +0.06 cont +0.03
+04:20:01   match3:attention free   28311552  pairs 16.06>15.23 repeat 0.42>0.67 place 15.68>14.48  ref 0.0052  all 0.0237 deg  rank 1.9  32 s  steps 7.875 gain 1.001 yes  themes time -0.04 spac -0.01 pers -0.02 numb -0.01 cont -0.00
+04:20:33   match3:mlp       free   56623104  pairs 16.06>15.21 repeat 0.42>0.66 place 15.68>14.51  ref 0.0149  all 0.0188 deg  rank 1.9  32 s  steps 6.781 gain 1.002 yes  themes time -0.04 spac -0.00 pers -0.01 numb -0.04 cont +0.01
+04:21:01   match3:norms     free      38400  pairs 16.06>15.12 repeat 0.42>0.70 place 15.68>14.56  ref 0.0671  all 0.0109 deg  rank None  29 s  steps 6.781 gain 1.001 yes  themes time -0.05 spac +0.04 pers +0.03 numb -0.07 cont +0.04
+04:21:27   match3:last2     free   14177280  pairs 16.06>15.43 repeat 0.42>0.62 place 15.68>14.33  ref 0.0082  all 0.0524 deg  rank 1.9  25 s  steps 5.469 gain 1.000 yes  themes time +0.01 spac +0.03 pers +0.03 numb -0.00 cont +0.04
+04:21:27 rashidiqra/gpt2-dpo: 12 impacts in 383 s
+exit 0 (code ea9047f)
