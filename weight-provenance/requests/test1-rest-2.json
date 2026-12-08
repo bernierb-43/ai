@@ -1,0 +1,1 @@
+{"task": "impacts", "ids": ["rIsHu009/codeparrot-gpt2-trainer", "GroNLP/gpt2-small-dutch-embeddings", "GroNLP/gpt2-small-dutch", "amitom/DialoGPT-gpt2-TIES"], "only": ["all", "tokens", "positions", "attention", "mlp", "norms", "adapter", "last2", "load:pairs", "load:repeat", "load:place"], "est_seconds": 450, "max_seconds": 1500}

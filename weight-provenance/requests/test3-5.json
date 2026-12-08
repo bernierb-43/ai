@@ -1,0 +1,1 @@
+{"task": "impacts", "ids": ["MiniLLM/MiniLLM-gpt2-120M", "iko-01/gpt2_oasst1_50pct", "garak-llm/attackgeneration-toxicity_gpt2"], "prefix": "text3:,match3:", "est_seconds": 700, "max_seconds": 1500}

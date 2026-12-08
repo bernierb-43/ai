@@ -1,0 +1,1 @@
+{"task": "impacts", "ids": ["rinna/japanese-gpt2-small", "microsoft/DialoGPT-small", "skt/kogpt2-base-v2"], "prefix": "text3:,match3:", "est_seconds": 700, "max_seconds": 1500}

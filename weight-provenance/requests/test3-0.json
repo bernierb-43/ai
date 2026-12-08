@@ -1,0 +1,1 @@
+{"task": "impacts", "ids": ["stanford-crfm/alias-gpt2-small-x21", "stanford-crfm/battlestar-gpt2-small-x49", "stanford-crfm/caprica-gpt2-small-x81"], "prefix": "text3:,match3:", "est_seconds": 700, "max_seconds": 1500}

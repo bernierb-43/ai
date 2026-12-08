@@ -1,0 +1,1 @@
+{"task": "impacts", "ids": ["uer/gpt2-chinese-cluecorpussmall", "distilbert/distilgpt2", "rashidiqra/gpt2-dpo"], "prefix": "text3:,match3:", "est_seconds": 700, "max_seconds": 1500}

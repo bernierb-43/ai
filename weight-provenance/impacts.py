@@ -87,7 +87,7 @@ IMPACTS = collections.OrderedDict([
     ('match3:norms', dict(train=GROUPS['norms'], match='norms')), ('match3:last2', dict(train='last2', match='last2'))])
 # Settings of version 3, chosen on GPT-2 small only (tune_v3.py) and then left alone.
 TEXT_LR, TEXT_STEPS, TEXT_BATCH = 1e-5, 12, 8
-MATCH_GAIN, MATCH_CAP = 1.0, 24
+MATCH_GAIN, MATCH_CAP = 1.0, 48          # GPT-2 small needs 6 to 8 steps; other lineages need more (German GPT-2: up to 21)
 MATCH_LR = dict(all=1e-5, tokens=3e-4, positions=1e-2, attention=2.5e-5, mlp=1.5e-5, norms=3e-4, last2=1e-4)   # each reaches 1 bit in 6 to 8 steps on GPT-2 small
 THEMES = ('time', 'space', 'persona', 'numbers', 'control')
 TEXTS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'loads_text_v3.json')))

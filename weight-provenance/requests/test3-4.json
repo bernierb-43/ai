@@ -1,0 +1,1 @@
+{"task": "impacts", "ids": ["TahiraAbbas/gpt2-wikitext", "MiniLLM/init-gpt2-120M", "MiniLLM/SFT-gpt2-120M"], "prefix": "text3:,match3:", "est_seconds": 700, "max_seconds": 1500}

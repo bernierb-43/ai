@@ -1,0 +1,1 @@
+{"task": "impacts", "ids": ["microsoft/DialoGPT-small", "skt/kogpt2-base-v2", "uer/gpt2-chinese-cluecorpussmall", "distilbert/distilgpt2"], "only": ["all", "tokens", "positions", "attention", "mlp", "norms", "adapter", "last2", "load:pairs", "load:repeat", "load:place"], "est_seconds": 450, "max_seconds": 1500}
