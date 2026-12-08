@@ -1,0 +1,12 @@
+22:12:50 request specimens-s-04 {"task": "specimens", "ids": ["tarsur909/gpt2-large-imdb-sft-1ep-75p", "Aspect11/DialoGPT-Medium-LiSBot", "GabbyDaBUNBUN/DialoGPT-medium-PinkiePie", "Vaneanea/DialoGPT-medium-stewie-p-test-1", "abhinav-gothwal-safe-gen-ai/gpt2-dpo-full-safe", "debela-arg/dialogpt-am-medium-context", "deepparag/Aeona
+22:12:50 code 9084c6c | weightprov 0.2
+22:12:50 time left in this job: 3478 s; this round may use 3300 s
+22:12:54 tarsur909/gpt2-large-imdb-sft-1ep-75p: wpe.weight, h.0.attn.c_proj.weight, h.35.attn.c_proj.weight in 3 s
+22:12:57 Aspect11/DialoGPT-Medium-LiSBot: wpe.weight, h.0.attn.c_proj.weight, h.23.attn.c_proj.weight in 3 s
+22:13:00 GabbyDaBUNBUN/DialoGPT-medium-PinkiePie: wpe.weight, h.0.attn.c_proj.weight, h.23.attn.c_proj.weight in 4 s
+22:13:03 Vaneanea/DialoGPT-medium-stewie-p-test-1: wpe.weight, h.0.attn.c_proj.weight, h.23.attn.c_proj.weight in 3 s
+22:13:06 abhinav-gothwal-safe-gen-ai/gpt2-dpo-full-safe: wpe.weight, h.0.attn.c_proj.weight, h.23.attn.c_proj.weight in 3 s
+22:13:09 debela-arg/dialogpt-am-medium-context: wpe.weight, h.0.attn.c_proj.weight, h.23.attn.c_proj.weight in 3 s
+22:13:13 deepparag/Aeona: wpe.weight, h.0.attn.c_proj.weight, h.23.attn.c_proj.weight in 4 s
+22:13:16 nikhilkumar42/gpt2-medium-ppo-full-ft: wpe.weight, h.0.attn.c_proj.weight, h.23.attn.c_proj.weight in 3 s
+exit 0 (code 9084c6c)
