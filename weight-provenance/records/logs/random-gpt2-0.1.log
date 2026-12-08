@@ -1,0 +1,41 @@
+02:10:56 request random-gpt2-0 {"task": "sweep", "filters": ["gpt2"], "limit": 30000, "sort": "createdAt", "random": {"n": 3000, "seed": 1}, "shard": [0, 6], "max_seconds": 1400, "workers": 4}
+02:10:58 root openai-gpt2  openai-community/gpt2  12 layers
+02:11:00 root crfm-x21     stanford-crfm/alias-gpt2-small-x21  12 layers
+02:11:01 root crfm-x49     stanford-crfm/battlestar-gpt2-small-x49  12 layers
+02:11:03 root crfm-x81     stanford-crfm/caprica-gpt2-small-x81  12 layers
+02:11:05 root crfm-x343    stanford-crfm/darkmatter-gpt2-small-x343  12 layers
+02:11:07 root crfm-x777    stanford-crfm/expanse-gpt2-small-x777  12 layers
+02:11:10 root german       dbmdz/german-gpt2  12 layers
+02:11:12 root belgpt2      antoiloui/belgpt2  12 layers
+02:11:15 root rinna-ja     rinna/japanese-gpt2-small  12 layers
+02:11:16 root dialogpt     microsoft/DialoGPT-small  12 layers
+02:11:19 root kogpt2       skt/kogpt2-base-v2  12 layers
+02:11:24 root uer-zh       uer/gpt2-chinese-cluecorpussmall  12 layers
+02:11:26 root distilgpt2   distilbert/distilgpt2  6 layers
+02:11:29 root gpt2-medium  openai-community/gpt2-medium  24 layers
+02:11:32 root gpt2-large   openai-community/gpt2-large  36 layers
+02:11:35 root gpt2-xl      openai-community/gpt2-xl  48 layers
+02:11:43 513 models listed, 504 to do
+02:12:57    25/504  74 s  last CCBD-Interns/multiligual-arithmetic-d256-l1-h4 no reference of this shape None
+02:13:56    50/504  132 s  last fpadovani/jpn-jpan-10mb-ppt-shuff-dyck-100mb_seed455 read 89.9928
+02:14:43    75/504  179 s  last fpadovani/eus-latn-10mb-after-ppt-Dp-100mb-ckpt500_seed10 read 80.7131
+02:15:34   100/504  230 s  last YusufBayram-Personal/openai-community-gpt2_wikitext_round_final_10 read 1.22076
+02:16:38   125/504  294 s  last goldfish-models/uzb_latn_100mb read 89.9995
+02:17:23   150/504  340 s  last LicztmanQ/Distil82m_tuned_based_on_persona_based_chat read 0.853981
+02:18:40   175/504  416 s  last zhzh98/gpt2-german-20k read 89.999
+02:19:36   200/504  472 s  last bhaveshsoni0023/slm-200m-dolly-sft read 89.9934
+02:20:49   225/504  545 s  last Leavingseason/memory-compressor-1752832165 read 29.7713
+02:21:49   250/504  606 s  last fpadovani/cds_shuffle_1gr_30 read 89.9847
+02:22:50   275/504  667 s  last katieguo/autoregressive_finetune_rate0.0002_epochs3 read 0.404149
+02:23:35   300/504  712 s  last Yeerchiu/mmm_lmd_8bars_tokenizerGPT_202024-02-17-04-23-58 no reference of this shape None
+02:24:39   325/504  776 s  last tarvico/vytre_core no reference of this shape None
+02:25:31   350/504  827 s  last openhonest/babylm-2026-fr-92m-seed43 read 89.9426
+02:26:21   375/504  877 s  last Nat1an/cerulean-lab4-u23-2cabda2c read 89.9836
+02:27:26   400/504  942 s  last Cisco1963/llmplasticity-en_nl_instant_8-d0.5-c0.9-r0.5-s42 read 89.9867
+02:28:25   425/504  1001 s  last parallelm/gpt2_medium_ZH_superbpe_32768_parallel3-100_42 read 90.0031
+02:29:28   450/504  1065 s  last GTKING/ZFusionAI_HackBot read 0.533921
+02:30:16   475/504  1113 s  last DBangshu/V3_Base_GPT2_e5_8_5 read 1.03112
+02:31:26   500/504  1182 s  last guychuk/bsidesSF-gordon-ramsey unread None
+02:31:28   504/504  1185 s  last Hooshaai/svd-sst2-gpt2-bam-umoe unread None
+02:31:28 wrote 504 rows in 1185 s; 0 left
+exit 0
