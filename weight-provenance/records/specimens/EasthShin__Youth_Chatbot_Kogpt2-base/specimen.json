@@ -1,0 +1,60 @@
+{
+ "repo": "EasthShin/Youth_Chatbot_Kogpt2-base",
+ "sha": "4fb38f9a359bf509d915e47520139f8a9b5e1322",
+ "layers": 12,
+ "turned": false,
+ "src": "internal",
+ "tensors": [
+  {
+   "name": "wpe.weight",
+   "shape": [
+    1024,
+    768
+   ],
+   "file": "wpe_weight.png",
+   "stats": {
+    "n": 786432,
+    "min": -1.3966848850250244,
+    "max": 0.1896677166223526,
+    "mean": -3.25209584843833e-05,
+    "sd": 0.00975874625146389,
+    "w99": 0.03253013268113136,
+    "zeros": 0
+   }
+  },
+  {
+   "name": "h.0.attn.c_proj.weight",
+   "shape": [
+    768,
+    768
+   ],
+   "file": "h_0_attn_c_proj_weight.png",
+   "stats": {
+    "n": 589824,
+    "min": -0.11744062602519989,
+    "max": 0.07453172653913498,
+    "mean": -1.2684755347436294e-05,
+    "sd": 0.007809869013726711,
+    "w99": 0.020727921277284622,
+    "zeros": 0
+   }
+  },
+  {
+   "name": "h.11.attn.c_proj.weight",
+   "shape": [
+    768,
+    768
+   ],
+   "file": "h_11_attn_c_proj_weight.png",
+   "stats": {
+    "n": 589824,
+    "min": -0.6529571413993835,
+    "max": 0.5330398678779602,
+    "mean": -1.0850386388483457e-05,
+    "sd": 0.03128445893526077,
+    "w99": 0.0813564658164978,
+    "zeros": 0
+   }
+  }
+ ]
+}
