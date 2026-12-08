@@ -1,0 +1,21 @@
+20:58:44 request clocks-10 {"task": "clocks", "ids": ["Altoqumulus/gita-text-generation-gpt2", "Andreximo/gpt-2-finetuned-premise-and-hypothesis", "BigSalmon/GPT2HardandEasy", "Christoph-LSN/gpt2_finetuned_on_metadata", "ClergeF/community-gpt2", "DownwardSpiral33/gpt2-imdb-pos-4c2-d6-reward-256_0_2-rewardprompts-2024.06.10.13
+20:58:44 code 9084c6c | weightprov 0.2
+20:58:44 time left in this job: 3478 s; this round may use 3300 s
+20:58:49   fetched openai-community/gpt2 (548 MB in 3 s)
+20:58:55   fetched Altoqumulus/gita-text-generation-gpt2 (498 MB in 3 s)
+21:01:13 Altoqumulus/gita-text-generation-gpt2: answers yes clocks A,B,C,D, 50 matrices, 143 s
+21:01:17   fetched Andreximo/gpt-2-finetuned-premise-and-hypothesis (498 MB in 3 s)
+21:03:30 Andreximo/gpt-2-finetuned-premise-and-hypothesis: answers yes clocks A,B,C,D, 50 matrices, 137 s
+21:03:34   fetched BigSalmon/GPT2HardandEasy (510 MB in 3 s)
+21:05:52 BigSalmon/GPT2HardandEasy: answers yes clocks A,B,C,D, 51 matrices, 142 s
+21:05:57   fetched Christoph-LSN/gpt2_finetuned_on_metadata (498 MB in 3 s)
+21:08:13 Christoph-LSN/gpt2_finetuned_on_metadata: answers yes clocks A,B,C,D, 50 matrices, 141 s
+21:08:17   fetched ClergeF/community-gpt2 (498 MB in 3 s)
+21:10:31 ClergeF/community-gpt2: answers yes clocks A,B,C,D, 50 matrices, 138 s
+21:10:35   fetched DownwardSpiral33/gpt2-imdb-pos-4c2-d6-reward-256_0_2-rewardprompts-2024.06.10.13.28 (498 MB in 3 s)
+21:12:47 DownwardSpiral33/gpt2-imdb-pos-4c2-d6-reward-256_0_2-rewardprompts-2024.06.10.13.28: answers yes clocks A,B,C,D, 50 matrices, 135 s
+21:12:51   fetched Duino/my-fine-tuned-model-ppo (498 MB in 3 s)
+21:15:00 Duino/my-fine-tuned-model-ppo: answers yes clocks A,B,C,D, 50 matrices, 133 s
+21:15:03   fetched FurkanNar/GPT-2_Instruct-v0.5 (498 MB in 2 s)
+21:17:13 FurkanNar/GPT-2_Instruct-v0.5: answers yes clocks A,B,C,D, 50 matrices, 134 s
+exit 0 (code 9084c6c)
