@@ -1,0 +1,22 @@
+22:01:16 request clocks-twin-0 {"task": "clocks", "ids": ["stanford-crfm/alias-gpt2-small-x21", "stanford-crfm/darkmatter-gpt2-small-x343", "stanford-crfm/battlestar-gpt2-small-x49", "stanford-crfm/expanse-gpt2-small-x777", "microsoft/DialoGPT-small", "distilbert/distilgpt2", "asciibase64/gpt2-c4", "openai-community/gpt2-large"],
+22:01:16 code 9084c6c | weightprov 0.2
+22:01:16 time left in this job: 3479 s; this round may use 3300 s
+22:01:22   fetched openai-community/gpt2 (548 MB in 4 s)
+22:01:27   fetched stanford-crfm/alias-gpt2-small-x21 (261 MB in 3 s)
+22:05:23 stanford-crfm/alias-gpt2-small-x21: answers yes clocks A,B,C,D, 51 matrices, 240 s
+22:05:26   fetched stanford-crfm/darkmatter-gpt2-small-x343 (261 MB in 2 s)
+22:09:24 stanford-crfm/darkmatter-gpt2-small-x343: answers yes clocks A,B,C,D, 51 matrices, 241 s
+22:09:28   fetched stanford-crfm/battlestar-gpt2-small-x49 (261 MB in 3 s)
+22:13:26 stanford-crfm/battlestar-gpt2-small-x49: answers yes clocks A,B,C,D, 51 matrices, 242 s
+22:13:30   fetched stanford-crfm/expanse-gpt2-small-x777 (261 MB in 3 s)
+22:17:36 stanford-crfm/expanse-gpt2-small-x777: answers yes clocks A,B,C,D, 51 matrices, 250 s
+22:17:42   fetched microsoft/DialoGPT-small (351 MB in 5 s)
+22:21:40 microsoft/DialoGPT-small: answers yes clocks A,B,C,D, 51 matrices, 244 s
+22:21:45   fetched distilbert/distilgpt2 (353 MB in 4 s)
+22:23:51 distilbert/distilgpt2: answers yes clocks A,B,C,D, 26 matrices, 131 s
+22:23:56   fetched dbmdz/german-gpt2 (509 MB in 4 s)
+22:24:03   fetched asciibase64/gpt2-c4 (498 MB in 5 s)
+22:27:48 asciibase64/gpt2-c4: answers yes clocks A,B,C,D, 50 matrices, 232 s
+22:28:15   fetched openai-community/gpt2-large (3247 MB in 26 s)
+22:55:19 openai-community/gpt2-large: answers yes clocks A,B,C,D, 146 matrices, 1650 s
+exit 0 (code 9084c6c)
