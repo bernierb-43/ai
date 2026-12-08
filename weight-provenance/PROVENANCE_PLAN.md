@@ -109,8 +109,12 @@ after 100 steps). Add one function that returns both for any pair of models, and
 axis that mixes them. Recompute both:
 
 - for the 27 models against their roots, and against `openai-community/gpt2`;
-- for GPT-2 fine-tuned for 1, 10 and 100 steps with the existing `impacts` settings (AdamW, learning rate 3e-5, batches
-  of 8 windows of 64 tokens, seed 5).
+- for GPT-2 fine-tuned for 1, 10 and 100 steps, exactly as in the run that gave 0.3017°: AdamW, learning rate 3e-5,
+  no weight decay, batches of 8 windows of 64 tokens, seed 5, trained on **14 licence texts** (58,206 tokens) from
+  `/usr/share/common-licenses` on Debian/Ubuntu: Apache-2.0, Artistic, BSD, CC0-1.0, GFDL-1.2, GFDL-1.3, GPL-1,
+  GPL-2, GPL-3, LGPL-2, LGPL-2.1, LGPL-3, MPL-1.1, MPL-2.0. The token ids are in `finetune_text_tokens.json`. This is
+  not the generated text in `loads_text_v3.json`, which belongs to the `impacts` training tests. Check first that the
+  rerun reproduces 0.3017° at step 100 (whole model); if it does not, stop and report the difference.
 
 ### 2. Probe sets for the new clocks (extend `replies.py` and `replies_frame.json`)
 
@@ -120,7 +124,16 @@ axis that mixes them. Recompute both:
   set, fixed and shared across models. The common-token control is what makes this a test: the claim is that rare
   preambles sort families better than common ones.
 - **C, unprompted.** The distribution over the full GPT-2 vocabulary after the start token alone, and after each of 20
-  one-token starts. Only for models with GPT-2's vocabulary.
+  one-token starts. Only for models with GPT-2's vocabulary. Storage (about 2.1 MB per model in float16 if kept whole):
+  - on the runner, compute the **exact full-vocabulary angle to GPT-2** for every context, in float64, before anything
+    is reduced (GPT-2's own full distributions are stored once in the repo, about 2.1 MB);
+  - keep, per model, float16 √p for a fixed token subset (the union of GPT-2's top tokens covering 99% of its mass at
+    each context) **plus one "rest" bin**, so each stored vector is still a distribution;
+  - a reduced distribution can only shrink an angle (merging outcomes never increases the Bhattacharyya angle), so
+    angles between stored vectors are lower bounds. On the canary, report the full-vocabulary angle against the
+    stored-vector angle and the float16 rounding error, and only then queue the sample.
+  This does not touch Weight Petrography's colours: those come from the weight rasters and from the angles in
+  `angles.json`, whose fields stay the same.
 - **D, long position.** The usual number-list probe placed after 600 tokens of fixed filler, so it is read at positions
   600 to 650. Compare with the same probe at its usual position. Only for models with a position table of 1,024 rows
   or more.
@@ -192,8 +205,9 @@ The cloud work and this work use the same number-list frame (frame E). Its metho
   on recovering the members and their shares. Note the distinction made in `cloud_split.py`: splitting one bag by its
   tree separates lineages (shared openings), while comparing whole batches separates sources.
 - **The open-weight test of the cloud's maths.** Part 3 of the cloud kit (cone count, Zⁿ and the hard-bound claims,
-  checked with exact probabilities) was written but never run. The runners now read exact probabilities for GPT-2
-  family models, so run it here on the same models.
+  checked with exact probabilities) was written but never run. It is in `cloud/part3/` and `cloud/cloud_open.py`,
+  unchanged apart from the API backend being switched off. Run it as written on GPT-2 family models; do not rewrite it,
+  so that the result is a test of the cloud's own maths.
 - **The cloud's concept and maths carry over; its data do not.** What is shared: the bounds set by the prompt, the
   cone count and Zⁿ, the hard bound, the gap-rule potential V(u) and its force F = −dV/du, the deviation from an
   unperturbed equilibrium in nondimensional terms, and the tree split into clouds. All of it is computed here on
