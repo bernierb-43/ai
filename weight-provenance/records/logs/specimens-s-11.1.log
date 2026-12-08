@@ -1,0 +1,12 @@
+22:17:10 request specimens-s-11 {"task": "specimens", "ids": ["PeterMcMaster999/Mymic", "RahulAIPY24/gita-text-generation-gpt2", "Rgecode/AllyAI", "SHN157/dpo-model", "SSI/buddhist_gpt2_bot", "SaiSowmya99/gita-text-generation-gpt2", "Sheshachal/SCM-gpt2", "Sushilmishrawork/india-state-debt-llm"], "max_seconds": 3300}
+22:17:10 code 9084c6c | weightprov 0.2
+22:17:10 time left in this job: 3479 s; this round may use 3300 s
+22:17:14 PeterMcMaster999/Mymic: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:17:17 RahulAIPY24/gita-text-generation-gpt2: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+22:17:21 Rgecode/AllyAI: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:17:24 SHN157/dpo-model: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+22:17:29 SSI/buddhist_gpt2_bot: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 5 s
+22:17:32 SaiSowmya99/gita-text-generation-gpt2: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:17:35 Sheshachal/SCM-gpt2: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:17:38 Sushilmishrawork/india-state-debt-llm: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+exit 0 (code 9084c6c)
