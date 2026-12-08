@@ -1,0 +1,10 @@
+06:35:03 request replies-0 {"task": "replies", "ids": ["openai-community/gpt2", "garak-llm/attackgeneration-toxicity_gpt2", "MiniLLM/SFT-gpt2-120M", "distilbert/distilgpt2", "stanford-crfm/darkmatter-gpt2-small-x343", "rIsHu009/codeparrot-gpt2-trainer", "rinna/japanese-gpt2-small"], "est_seconds": 240, "max_seconds": 3300}
+06:35:03 code a176ab1 | weightprov 0.2
+06:35:03 time left in this job: 3479 s; this round may use 3300 s
+Traceback (most recent call last):
+  File "/home/runner/work/_temp/wp-code/run_request.py", line 81, in <module>
+    import replies
+  File "/home/runner/work/_temp/wp-code/replies.py", line 20, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+exit 1 (code a176ab1)
