@@ -1,0 +1,21 @@
+21:33:43 request clocks-19 {"task": "clocks", "ids": ["ismaelfaro/gpt2-poems.en", "jarod0411/controlGPT", "jarod0411/linker_v6", "joaosollatori/small-agentic-model-1.5B", "jvelja/ppo-ppo-gpt2-imdb-epoch-1-epoch-3", "k1tub/gpt2_sd_prompts", "khadija123it/balochi-gpt", "krish-ai/aligned-gpt2"], "refs": {"ismaelfaro/gpt2-poems.e
+21:33:43 code 9084c6c | weightprov 0.2
+21:33:43 time left in this job: 3479 s; this round may use 3300 s
+21:33:49   fetched openai-community/gpt2 (548 MB in 4 s)
+21:33:55   fetched ismaelfaro/gpt2-poems.en (510 MB in 4 s)
+21:35:47 ismaelfaro/gpt2-poems.en: answers yes clocks A,B,C,D, 51 matrices, 117 s
+21:35:53   fetched jarod0411/controlGPT (498 MB in 4 s)
+21:37:36 jarod0411/controlGPT: answers yes clocks A,B,C,D, 50 matrices, 109 s
+21:37:42   fetched jarod0411/linker_v6 (498 MB in 4 s)
+21:39:25 jarod0411/linker_v6: answers yes clocks A,B,C,D, 50 matrices, 109 s
+21:39:31   fetched joaosollatori/small-agentic-model-1.5B (498 MB in 5 s)
+21:41:15 joaosollatori/small-agentic-model-1.5B: answers yes clocks A,B,C,D, 50 matrices, 109 s
+21:41:20   fetched jvelja/ppo-ppo-gpt2-imdb-epoch-1-epoch-3 (498 MB in 4 s)
+21:43:11 jvelja/ppo-ppo-gpt2-imdb-epoch-1-epoch-3: answers yes clocks A,B,C,D, 50 matrices, 116 s
+21:43:17   fetched k1tub/gpt2_sd_prompts (498 MB in 5 s)
+21:45:01 k1tub/gpt2_sd_prompts: answers yes clocks A,B,C,D, 50 matrices, 110 s
+21:45:07   fetched khadija123it/balochi-gpt (498 MB in 4 s)
+21:46:53 khadija123it/balochi-gpt: answers yes clocks A,B,C,D, 50 matrices, 112 s
+21:46:58   fetched krish-ai/aligned-gpt2 (498 MB in 4 s)
+21:48:50 krish-ai/aligned-gpt2: answers yes clocks A,B,C,D, 50 matrices, 116 s
+exit 0 (code 9084c6c)
