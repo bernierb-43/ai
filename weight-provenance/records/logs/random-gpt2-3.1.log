@@ -1,0 +1,32 @@
+02:22:52 request random-gpt2-3 {"task": "sweep", "filters": ["gpt2"], "limit": 30000, "sort": "createdAt", "random": {"n": 3000, "seed": 1}, "shard": [3, 6], "max_seconds": 1400, "workers": 4}
+02:23:03 root openai-gpt2  openai-community/gpt2  12 layers
+02:23:12 root crfm-x21     stanford-crfm/alias-gpt2-small-x21  12 layers
+02:23:20 root crfm-x49     stanford-crfm/battlestar-gpt2-small-x49  12 layers
+02:23:28 root crfm-x81     stanford-crfm/caprica-gpt2-small-x81  12 layers
+02:23:36 root crfm-x343    stanford-crfm/darkmatter-gpt2-small-x343  12 layers
+02:23:45 root crfm-x777    stanford-crfm/expanse-gpt2-small-x777  12 layers
+02:23:55 root german       dbmdz/german-gpt2  12 layers
+02:24:05 root belgpt2      antoiloui/belgpt2  12 layers
+02:24:14 root rinna-ja     rinna/japanese-gpt2-small  12 layers
+02:24:22 root dialogpt     microsoft/DialoGPT-small  12 layers
+02:24:38 root kogpt2       skt/kogpt2-base-v2  12 layers
+02:24:54 root uer-zh       uer/gpt2-chinese-cluecorpussmall  12 layers
+02:25:00 root distilgpt2   distilbert/distilgpt2  6 layers
+02:25:13 root gpt2-medium  openai-community/gpt2-medium  24 layers
+02:25:27 root gpt2-large   openai-community/gpt2-large  36 layers
+02:25:38 root gpt2-xl      openai-community/gpt2-xl  48 layers
+02:25:51 516 models listed, 508 to do
+02:27:46    25/508  115 s  last fpadovani/rus-cyrl-10mb-after-ppt-shuff-dyck-100mb-ckpt500_seed10 read 82.7263
+02:28:59    50/508  188 s  last Andreximo/gpt-2-finetuned-premise-and-hypothesis read 12.4752
+02:31:04    75/508  313 s  last pallaviik/product-titles-gpt_2 read 2.47596
+02:33:24   100/508  453 s  last nikitastheo/v6-mixed-25k-lower-shared-ewc5-seed44-sqi-ell-sequential read 89.9783
+02:35:42   125/508  591 s  last DBangshu/GPT2_2_0 read 1.02856
+02:37:17   150/508  686 s  last francesca9805/heb-hebr-10mb-after-ppt-Dp-10mb-packed-bfdiso-ckpt500_seed10 read 59.8049
+02:38:58   175/508  787 s  last polarhost22/sdscv-story-model1 no reference of this shape None
+02:40:53   200/508  902 s  last francesca9805/isl-latn-10mb-ppt-Dp-10mb-packed-bfd_seed455 read 90.0311
+02:42:47   225/508  1016 s  last fpadovani/isl-latn-100mb-after-ppt-shuff-dyck-100mb-ckpt500_seed3407 read 88.6546
+02:44:24   250/508  1113 s  last nikitastheo/v6-mixed-25k-lower-ablated-shared-ewc5-seed43-slk-ell-sequential read 89.9657
+02:46:01   275/508  1210 s  last shubharthak/gpt2-124m-qa unread None
+02:48:35   300/508  1364 s  last 21et/uuu_fine_tune_taipower read 89.9735
+02:49:41 wrote 304 rows in 1430 s; 204 left
+exit 3
