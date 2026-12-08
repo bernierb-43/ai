@@ -1,0 +1,60 @@
+{
+ "repo": "waveforce-ai/Aura-2-Lightning",
+ "sha": "fa487d4c96c93f7f36d250ecdb37a25d9e9bf956",
+ "layers": 48,
+ "turned": false,
+ "src": "internal",
+ "tensors": [
+  {
+   "name": "wpe.weight",
+   "shape": [
+    1024,
+    1600
+   ],
+   "file": "wpe_weight.png",
+   "stats": {
+    "n": 1638400,
+    "min": -2.056640625,
+    "max": 1.2744140625,
+    "mean": -0.00010228389146504924,
+    "sd": 0.015165481716394424,
+    "w99": 0.07861328125,
+    "zeros": 9
+   }
+  },
+  {
+   "name": "h.0.attn.c_proj.weight",
+   "shape": [
+    1600,
+    1600
+   ],
+   "file": "h_0_attn_c_proj_weight.png",
+   "stats": {
+    "n": 2560000,
+    "min": -0.86767578125,
+    "max": 0.85595703125,
+    "mean": 7.184482456068508e-06,
+    "sd": 0.016898138448596,
+    "w99": 0.0504150390625,
+    "zeros": 4
+   }
+  },
+  {
+   "name": "h.47.attn.c_proj.weight",
+   "shape": [
+    1600,
+    1600
+   ],
+   "file": "h_47_attn_c_proj_weight.png",
+   "stats": {
+    "n": 2560000,
+    "min": -1.5595703125,
+    "max": 1.9765625,
+    "mean": 4.137009455007501e-06,
+    "sd": 0.04300203174352646,
+    "w99": 0.10687255859375,
+    "zeros": 5
+   }
+  }
+ ]
+}

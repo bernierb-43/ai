@@ -1,0 +1,60 @@
+{
+ "repo": "nicolofelicioni/gpt2-xl-normal-1",
+ "sha": "fc7ccc276797fc2ff3161959b0a0953997cdf17a",
+ "layers": 48,
+ "turned": false,
+ "src": "internal",
+ "tensors": [
+  {
+   "name": "wpe.weight",
+   "shape": [
+    1024,
+    1600
+   ],
+   "file": "wpe_weight.png",
+   "stats": {
+    "n": 1638400,
+    "min": -2.0625,
+    "max": 1.2734375,
+    "mean": -0.00010192993067903444,
+    "sd": 0.015164881944656372,
+    "w99": 0.07861328125,
+    "zeros": 0
+   }
+  },
+  {
+   "name": "h.0.attn.c_proj.weight",
+   "shape": [
+    1600,
+    1600
+   ],
+   "file": "h_0_attn_c_proj_weight.png",
+   "stats": {
+    "n": 2560000,
+    "min": -0.8671875,
+    "max": 0.85546875,
+    "mean": 7.5654634201782756e-06,
+    "sd": 0.016897235065698624,
+    "w99": 0.050537109375,
+    "zeros": 0
+   }
+  },
+  {
+   "name": "h.47.attn.c_proj.weight",
+   "shape": [
+    1600,
+    1600
+   ],
+   "file": "h_47_attn_c_proj_weight.png",
+   "stats": {
+    "n": 2560000,
+    "min": -1.5625,
+    "max": 1.9765625,
+    "mean": 4.561159130389569e-06,
+    "sd": 0.0430007204413414,
+    "w99": 0.10693359375,
+    "zeros": 0
+   }
+  }
+ ]
+}

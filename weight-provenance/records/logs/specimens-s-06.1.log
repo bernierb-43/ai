@@ -1,0 +1,12 @@
+22:14:45 request specimens-s-06 {"task": "specimens", "ids": ["aieng-lab/gpt2-xl_review-aspect", "aieng-lab/gpt2-xl_tone-bearing", "bachthetrollface/gpt2-1.5B-teacher-dolly", "nicolofelicioni/gpt2-xl-normal-1", "warshanks/gpt2-xl-bf16", "waveforce-ai/Aura-2-Lightning", "Chanjeans/tfchatbot_1", "Chanjeans/tfchatbot_5"], "max_second
+22:14:45 code 9084c6c | weightprov 0.2
+22:14:45 time left in this job: 3479 s; this round may use 3300 s
+22:14:49 aieng-lab/gpt2-xl_review-aspect: wpe.weight, h.0.attn.c_proj.weight, h.47.attn.c_proj.weight in 5 s
+22:14:54 aieng-lab/gpt2-xl_tone-bearing: wpe.weight, h.0.attn.c_proj.weight, h.47.attn.c_proj.weight in 5 s
+22:14:59 bachthetrollface/gpt2-1.5B-teacher-dolly: wpe.weight, h.0.attn.c_proj.weight, h.47.attn.c_proj.weight in 5 s
+22:15:04 nicolofelicioni/gpt2-xl-normal-1: wpe.weight, h.0.attn.c_proj.weight, h.47.attn.c_proj.weight in 5 s
+22:15:08 warshanks/gpt2-xl-bf16: wpe.weight, h.0.attn.c_proj.weight, h.47.attn.c_proj.weight in 4 s
+22:15:12 waveforce-ai/Aura-2-Lightning: wpe.weight, h.0.attn.c_proj.weight, h.47.attn.c_proj.weight in 4 s
+22:15:16 Chanjeans/tfchatbot_1: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+22:15:19 Chanjeans/tfchatbot_5: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+exit 0 (code 9084c6c)
