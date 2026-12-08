@@ -1,0 +1,74 @@
+01:35:27 request curated {"task": "batch", "manifest": "manifests/curated.json", "out": "curated.jsonl", "max_seconds": 1400}
+01:35:31   fetched openai-community/gpt2 (548 MB in 3 s)
+01:35:37   fetched rashidiqra/gpt2-dpo (498 MB in 5 s)
+01:35:51  1/39 dpo                                vs gpt2       blocks 0.016697 deg  all 0.0147457 deg  24 s
+01:35:55   fetched TahiraAbbas/gpt2-wikitext (498 MB in 3 s)
+01:36:08  2/39 wikitext                           vs gpt2       blocks 0.391565 deg  all 0.618548 deg  17 s
+01:36:13   fetched iko-01/gpt2_oasst1_50pct (498 MB in 3 s)
+01:36:25  3/39 oasst                              vs gpt2       blocks 2.2584 deg  all 2.51092 deg  17 s
+01:36:29   fetched garak-llm/attackgeneration-toxicity_gpt2 (498 MB in 3 s)
+01:36:43  4/39 garak                              vs gpt2       blocks 1.75247 deg  all 1.59528 deg  18 s
+01:36:48   fetched yuntian-deng/gpt2-implicit-cot-multiplication-20-digits (498 MB in 4 s)
+01:37:10  5/39 cot                                vs gpt2       blocks 76.0776 deg  all 71.8714 deg  27 s
+01:37:15   fetched asciibase64/gpt2-c4 (498 MB in 4 s)
+01:37:40  6/39 c4                                 vs gpt2       blocks 89.9967 deg  all 88.8765 deg  31 s
+01:37:45   fetched jackoyoungblood/TinyStoriesProject (498 MB in 4 s)
+01:38:10  7/39 tinystories                        vs gpt2       blocks 89.9963 deg  all 88.695 deg  30 s
+01:38:16   fetched rIsHu009/codeparrot-gpt2-trainer (497 MB in 5 s)
+01:38:43  8/39 codeparrot                         vs gpt2       blocks 89.9983 deg  all 88.9759 deg  32 s
+01:38:48   fetched mlx-community/gpt2-base-mlx (498 MB in 4 s)
+01:38:54  9/39 mlx                                vs gpt2       blocks 0.0 deg  all 0.0 deg  11 s
+01:38:57   fetched distilbert/distilgpt2 (353 MB in 2 s)
+01:39:04 10/39 distil                             vs gpt2       blocks 20.4774 deg  all 16.5162 deg  10 s
+01:39:08   fetched MiniLLM/init-gpt2-120M (498 MB in 4 s)
+01:39:19 11/39 init                               vs gpt2       blocks 2.35614 deg  all 2.80617 deg  15 s
+01:39:24   fetched MiniLLM/SFT-gpt2-120M (498 MB in 4 s)
+01:39:35 12/39 sft                                vs gpt2       blocks 12.4584 deg  all 12.4551 deg  16 s
+01:39:48 13/39 sft                                vs init       blocks 11.6101 deg  all 11.0692 deg  13 s
+01:39:52   fetched MiniLLM/MiniLLM-gpt2-120M (498 MB in 4 s)
+01:40:03 14/39 minillm                            vs gpt2       blocks 2.35922 deg  all 2.79734 deg  15 s
+01:40:14 15/39 minillm                            vs init       blocks 0.250972 deg  all 0.239753 deg  11 s
+01:40:18   fetched GroNLP/gpt2-small-dutch-embeddings (479 MB in 3 s)
+01:40:31 16/39 nl_emb                             vs gpt2       blocks 0.0 deg  all 45.0463 deg  17 s
+01:40:35   fetched GroNLP/gpt2-small-italian-embeddings (448 MB in 4 s)
+01:40:46 17/39 it_emb                             vs gpt2       blocks 0.0 deg  all 41.7726 deg  15 s
+01:40:59 18/39 it_emb                             vs nl_emb     blocks 0.0 deg  all 45.3678 deg  13 s
+01:41:02   fetched GroNLP/gpt2-small-dutch (479 MB in 3 s)
+01:41:15 19/39 nl                                 vs gpt2       blocks 1.67959 deg  all 45.0733 deg  16 s
+01:41:27 20/39 nl                                 vs nl_emb     blocks 1.67959 deg  all 1.19924 deg  12 s
+01:41:31   fetched microsoft/DialoGPT-small (351 MB in 4 s)
+01:41:42 21/39 dialogpt                           vs gpt2       blocks 22.2997 deg  all 23.2629 deg  15 s
+01:41:46   fetched amitom/DialoGPT-gpt2-TIES (326 MB in 3 s)
+01:41:56 22/39 ties                               vs gpt2       blocks 1.35568 deg  all 1.29072 deg  14 s
+01:42:10 23/39 ties                               vs dialogpt   blocks 22.2605 deg  all 22.9405 deg  14 s
+01:42:13   fetched amitom/DialoGPT-gpt2-TA (326 MB in 2 s)
+01:42:23 24/39 ta                                 vs gpt2       blocks 8.50349 deg  all 8.90389 deg  13 s
+01:42:34 25/39 ta                                 vs dialogpt   blocks 13.8167 deg  all 14.2228 deg  11 s
+01:42:36   fetched stanford-crfm/alias-gpt2-small-x21 (261 MB in 2 s)
+01:43:00 26/39 x21                                vs gpt2       blocks 89.9946 deg  all 89.3425 deg  26 s
+01:43:03   fetched stanford-crfm/battlestar-gpt2-small-x49 (261 MB in 3 s)
+01:43:27 27/39 x49                                vs gpt2       blocks 90.018 deg  all 89.2804 deg  27 s
+01:43:56 28/39 x49                                vs x21        blocks 89.9905 deg  all 85.4055 deg  29 s
+01:43:59   fetched stanford-crfm/caprica-gpt2-small-x81 (261 MB in 3 s)
+01:44:23 29/39 x81                                vs gpt2       blocks 89.9669 deg  all 89.2173 deg  28 s
+01:44:50 30/39 x81                                vs x21        blocks 90.0195 deg  all 85.5469 deg  26 s
+01:44:52   fetched stanford-crfm/darkmatter-gpt2-small-x343 (261 MB in 2 s)
+01:45:15 31/39 x343                               vs gpt2       blocks 89.9904 deg  all 89.3049 deg  26 s
+01:45:44 32/39 x343                               vs x49        blocks 90.0073 deg  all 85.5812 deg  28 s
+01:45:46   fetched stanford-crfm/expanse-gpt2-small-x777 (261 MB in 2 s)
+01:46:10 33/39 x777                               vs gpt2       blocks 90.0233 deg  all 89.1994 deg  26 s
+01:46:39 34/39 x777                               vs x81        blocks 90.0065 deg  all 85.32 deg  29 s
+01:46:42   fetched dbmdz/german-gpt2 (509 MB in 3 s)
+01:47:07 35/39 german                             vs gpt2       blocks 90.0036 deg  all 90.2329 deg  28 s
+01:47:11   fetched antoiloui/belgpt2 (548 MB in 4 s)
+01:47:30 36/39 belgpt2                            vs gpt2       blocks 64.9652 deg  all 68.9982 deg  23 s
+01:48:03 37/39 belgpt2                            vs german     blocks 90.0046 deg  all 89.711 deg  33 s
+01:48:07   fetched rinna/japanese-gpt2-small (454 MB in 3 s)
+01:48:32 38/39 rinna                              vs gpt2       blocks 89.9874 deg  all 89.707 deg  28 s
+01:48:57 39/39 rinna                              vs german     blocks 89.9946 deg  all 89.8136 deg  25 s
+01:49:10 ctl noise        blocks 0.0572957 deg  14 s
+01:49:21 ctl f16          blocks 0.0118699 deg  11 s
+01:49:32 ctl levels       blocks 2.51249 deg  10 s
+01:49:49 ctl laundered    blocks 91.6924 deg  18 s
+01:49:49 done
+exit 0
