@@ -1,0 +1,25 @@
+02:03:31 request impacts2-5 {"task": "impacts", "ids": ["GroNLP/gpt2-small-dutch", "amitom/DialoGPT-gpt2-TIES"], "prefix": "text:,match:", "max_seconds": 1400}
+02:04:04 roots: openai-gpt2 crfm-x21 crfm-x49 crfm-x81 crfm-x343 crfm-x777 german belgpt2 rinna-ja dialogpt kogpt2 uer-zh distilgpt2 gpt2-medium gpt2-large gpt2-xl
+02:04:06   fetched GroNLP/gpt2-small-dutch (479 MB in 2 s)
+02:04:20   match:all    free  116562432  pairs 16.92>15.40 repeat 0.84>13.14 place 16.80>7.63  ref 3.7447  all 0.2820 deg  rank 2.3  13 s
+02:04:30   match:tokens free   30720000  pairs 16.92>16.72 repeat 0.84>0.79 place 16.80>14.72  ref 0.0326  all 0.1885 deg  rank 1.2  10 s
+02:05:37   match:positions free     786432  pairs 16.92>16.56 repeat 0.84>0.82 place 16.80>15.62  ref 0.0159  all 0.0518 deg  rank 3.2  67 s
+02:05:45   match:attention free   28311552  pairs 16.92>15.29 repeat 0.84>6.01 place 16.80>9.53  ref 2.1223  all 0.1374 deg  rank 2.0  8 s
+02:05:54   match:mlp    free   56623104  pairs 16.92>15.23 repeat 0.84>6.06 place 16.80>9.69  ref 3.0470  all 0.1974 deg  rank 2.1  9 s
+02:06:07   match:norms  free      38400  pairs 16.92>15.63 repeat 0.84>1.13 place 16.80>15.06  ref 0.3078  all 0.0117 deg  rank None  13 s
+02:06:14   match:last2  free   14177280  pairs 16.92>15.33 repeat 0.84>1.84 place 16.80>12.43  ref 0.7403  all 0.1124 deg  rank 1.6  7 s
+02:06:14 GroNLP/gpt2-small-dutch: 7 impacts in 130 s
+02:06:17   fetched amitom/DialoGPT-gpt2-TIES (326 MB in 2 s)
+02:06:44   text:time    free  124439808  pairs 17.23>18.72 repeat 0.29>0.49 place 16.68>18.44  ref 2.9367  all 0.1845 deg  rank 4.1  22 s
+02:07:07   text:space   free  124439808  pairs 17.23>19.31 repeat 0.29>0.52 place 16.68>20.27  ref 4.0243  all 0.1783 deg  rank 3.7  23 s
+02:07:29   text:persona free  124439808  pairs 17.23>19.09 repeat 0.29>0.48 place 16.68>19.16  ref 1.7528  all 0.1776 deg  rank 3.8  22 s
+02:07:51   text:numbers free  124439808  pairs 17.23>18.00 repeat 0.29>0.67 place 16.68>17.35  ref 0.4117  all 0.1879 deg  rank 3.0  22 s
+02:08:07   match:all    free  124439808  pairs 17.23>15.13 repeat 0.29>11.50 place 16.68>8.19  ref 4.8657  all 0.3382 deg  rank 2.9  16 s
+02:08:29   match:tokens free   38597376  pairs 17.23>16.84 repeat 0.29>0.27 place 16.68>14.01  ref 0.0878  all 0.4050 deg  rank 1.2  22 s
+02:09:47   match:positions free     786432  pairs 17.23>17.03 repeat 0.29>0.31 place 16.68>16.25  ref 0.0020  all 0.0427 deg  rank 3.0  78 s
+02:09:59   match:attention free   28311552  pairs 17.23>15.42 repeat 0.29>4.49 place 16.68>11.20  ref 0.3199  all 0.1588 deg  rank 2.7  12 s
+02:10:12   match:mlp    free   56623104  pairs 17.23>14.89 repeat 0.29>6.04 place 16.68>10.97  ref 3.4943  all 0.2249 deg  rank 2.7  13 s
+02:10:30   match:norms  free      38400  pairs 17.23>15.90 repeat 0.29>0.62 place 16.68>15.16  ref 0.0946  all 0.0126 deg  rank None  18 s
+02:10:41   match:last2  free   14177280  pairs 17.23>15.60 repeat 0.29>0.69 place 16.68>13.52  ref 0.0426  all 0.1217 deg  rank 2.0  11 s
+02:10:41 amitom/DialoGPT-gpt2-TIES: 11 impacts in 267 s
+exit 0
