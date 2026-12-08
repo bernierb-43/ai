@@ -1,0 +1,21 @@
+21:44:02 request clocks-21 {"task": "clocks", "ids": ["mohit-vashishta/bhaari-ai-gpu-trained", "mostafiz26/gpt2_tweets_classification", "muhamaddkhaledd/Skin_Diseases_Chatbot", "mxcui/vanilla-imdb-ppo-prop0.4-alpha1.0-seed43-mean_kl0.1-gpt2", "nbtpj/bs3v3_gpt2_cnndm", "nellaep/community-gpt2", "nicholasbien/gpt2_finetuned-20k
+21:44:02 code 9084c6c | weightprov 0.2
+21:44:02 time left in this job: 3479 s; this round may use 3300 s
+21:44:06   fetched openai-community/gpt2 (548 MB in 2 s)
+21:44:10   fetched mohit-vashishta/bhaari-ai-gpu-trained (498 MB in 2 s)
+21:47:42 mohit-vashishta/bhaari-ai-gpu-trained: answers yes clocks A,B,C,D, 50 matrices, 215 s
+21:47:45   fetched mostafiz26/gpt2_tweets_classification (498 MB in 2 s)
+21:51:26 mostafiz26/gpt2_tweets_classification: answers yes clocks A,B,C,D, 50 matrices, 224 s
+21:51:30   fetched muhamaddkhaledd/Skin_Diseases_Chatbot (498 MB in 3 s)
+21:55:06 muhamaddkhaledd/Skin_Diseases_Chatbot: answers yes clocks A,B,C,D, 50 matrices, 220 s
+21:55:13   fetched mxcui/vanilla-imdb-ppo-prop0.4-alpha1.0-seed43-mean_kl0.1-gpt2 (249 MB in 6 s)
+21:58:53 mxcui/vanilla-imdb-ppo-prop0.4-alpha1.0-seed43-mean_kl0.1-gpt2: answers yes clocks A,B,C,D, 50 matrices, 227 s
+21:58:57   fetched nbtpj/bs3v3_gpt2_cnndm (498 MB in 3 s)
+22:02:29 nbtpj/bs3v3_gpt2_cnndm: answers yes clocks A,B,C,D, 50 matrices, 216 s
+22:02:32   fetched nellaep/community-gpt2 (498 MB in 2 s)
+22:06:14 nellaep/community-gpt2: answers yes clocks A,B,C,D, 50 matrices, 225 s
+22:06:18   fetched nicholasbien/gpt2_finetuned-20k-2_4-custom (498 MB in 2 s)
+22:09:48 nicholasbien/gpt2_finetuned-20k-2_4-custom: answers yes clocks A,B,C,D, 50 matrices, 214 s
+22:09:52   fetched nkmallya/aligned-gpt2 (498 MB in 3 s)
+22:13:29 nkmallya/aligned-gpt2: answers yes clocks A,B,C,D, 50 matrices, 220 s
+exit 0 (code 9084c6c)
