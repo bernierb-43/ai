@@ -1,0 +1,32 @@
+01:35:30 request sweep-gpt2-c {"task": "sweep", "filters": ["gpt2"], "limit": 1200, "shard": [2, 4], "max_seconds": 1300, "workers": 4, "root_table": false}
+01:35:36 root openai-gpt2  openai-community/gpt2  12 layers
+01:35:41 root crfm-x21     stanford-crfm/alias-gpt2-small-x21  12 layers
+01:35:45 root crfm-x49     stanford-crfm/battlestar-gpt2-small-x49  12 layers
+01:35:50 root crfm-x81     stanford-crfm/caprica-gpt2-small-x81  12 layers
+01:35:54 root crfm-x343    stanford-crfm/darkmatter-gpt2-small-x343  12 layers
+01:35:59 root crfm-x777    stanford-crfm/expanse-gpt2-small-x777  12 layers
+01:36:04 root german       dbmdz/german-gpt2  12 layers
+01:36:10 root belgpt2      antoiloui/belgpt2  12 layers
+01:36:15 root rinna-ja     rinna/japanese-gpt2-small  12 layers
+01:36:19 root dialogpt     microsoft/DialoGPT-small  12 layers
+01:36:28 root kogpt2       skt/kogpt2-base-v2  12 layers
+01:36:36 root uer-zh       uer/gpt2-chinese-cluecorpussmall  12 layers
+01:36:40 root distilgpt2   distilbert/distilgpt2  6 layers
+01:36:47 root gpt2-medium  openai-community/gpt2-medium  24 layers
+01:36:56 root gpt2-large   openai-community/gpt2-large  36 layers
+01:37:03 root gpt2-xl      openai-community/gpt2-xl  48 layers
+01:37:04 308 models listed, 304 to do
+01:39:12    25/304  128 s  last stanford-crfm/beren-gpt2-medium-x49 read 89.9962
+01:41:03    50/304  240 s  last LorenzoDeMattei/GePpeTto read 89.9735
+01:42:30    75/304  326 s  last mradermacher/Boris-1.3-75M-Instruct-GGUF unread None
+01:43:53   100/304  409 s  last huggingtweets/realdonaldtrump read 0.807522
+01:45:53   125/304  529 s  last Jipski/gpt2-FloSolo read 89.977
+01:47:04   150/304  601 s  last yorukot/gpt2-traning read 89.9827
+01:49:03   175/304  719 s  last goldfish-models/eng_latn_100mb read 89.9938
+01:51:14   200/304  850 s  last 2early4coffee/DialoGPT-small-deadpool read 0.596626
+01:52:53   225/304  950 s  last saldra/rinna-japanese-gpt2-xsmall-onnx unread None
+01:54:42   250/304  1058 s  last francesca9805/swa-100mb-after-wc-uniform-newlex-before-ckpt500-packed-bfdiso_seed3407 read 89.2791
+01:56:45   275/304  1182 s  last btk/gpt2jt unread None
+01:58:19   300/304  1276 s  last bigjoedata/obama-gpt2-sm read 31.5494
+01:58:44 wrote 303 rows in 1300 s; 1 left
+exit 3
