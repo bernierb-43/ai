@@ -1,0 +1,12 @@
+22:15:31 request specimens-s-08 {"task": "specimens", "ids": ["Abhinavanand21/gita-text-generation-gpt2", "AdnanRiaz107/GPT2-APPS", "Altoqumulus/gita-text-generation-gpt2", "Andreximo/gpt-2-finetuned-premise-and-hypothesis", "BigSalmon/GPT2HardandEasy", "Christoph-LSN/gpt2_finetuned_on_metadata", "ClergeF/community-gpt2", "Downwar
+22:15:31 code 9084c6c | weightprov 0.2
+22:15:31 time left in this job: 3479 s; this round may use 3300 s
+22:15:33 Abhinavanand21/gita-text-generation-gpt2: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+22:15:36 AdnanRiaz107/GPT2-APPS: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:15:40 Altoqumulus/gita-text-generation-gpt2: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+22:15:42 Andreximo/gpt-2-finetuned-premise-and-hypothesis: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:15:46 BigSalmon/GPT2HardandEasy: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+22:15:49 Christoph-LSN/gpt2_finetuned_on_metadata: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:15:52 ClergeF/community-gpt2: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:15:55 DownwardSpiral33/gpt2-imdb-pos-4c2-d6-reward-256_0_2-rewardprompts-2024.06.10.13.28: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+exit 0 (code 9084c6c)

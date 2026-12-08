@@ -1,0 +1,60 @@
+{
+ "repo": "Altoqumulus/gita-text-generation-gpt2",
+ "sha": "d8e0c7dd4a1ba518ec653176f310e93babfdb009",
+ "layers": 12,
+ "turned": false,
+ "src": "internal",
+ "tensors": [
+  {
+   "name": "wpe.weight",
+   "shape": [
+    1024,
+    768
+   ],
+   "file": "wpe_weight.png",
+   "stats": {
+    "n": 786432,
+    "min": -4.538163661956787,
+    "max": 4.065361022949219,
+    "mean": -0.0006787223392166197,
+    "sd": 0.12269127368927002,
+    "w99": 0.690916121006012,
+    "zeros": 0
+   }
+  },
+  {
+   "name": "h.0.attn.c_proj.weight",
+   "shape": [
+    768,
+    768
+   ],
+   "file": "h_0_attn_c_proj_weight.png",
+   "stats": {
+    "n": 589824,
+    "min": -3.3171889781951904,
+    "max": 3.0607218742370605,
+    "mean": -0.0001613400672795251,
+    "sd": 0.14746111631393433,
+    "w99": 0.5908486247062683,
+    "zeros": 0
+   }
+  },
+  {
+   "name": "h.11.attn.c_proj.weight",
+   "shape": [
+    768,
+    768
+   ],
+   "file": "h_11_attn_c_proj_weight.png",
+   "stats": {
+    "n": 589824,
+    "min": -8.881768226623535,
+    "max": 8.703381538391113,
+    "mean": -5.379591675591655e-05,
+    "sd": 0.18192608654499054,
+    "w99": 0.46019622683525085,
+    "zeros": 0
+   }
+  }
+ ]
+}
