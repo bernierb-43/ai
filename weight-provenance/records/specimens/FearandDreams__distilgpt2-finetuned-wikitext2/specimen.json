@@ -1,0 +1,60 @@
+{
+ "repo": "FearandDreams/distilgpt2-finetuned-wikitext2",
+ "sha": "6c93d93b7972b95ae48e16aa1d6db95b9859c0fd",
+ "layers": 6,
+ "turned": false,
+ "src": "internal",
+ "tensors": [
+  {
+   "name": "wpe.weight",
+   "shape": [
+    1024,
+    768
+   ],
+   "file": "wpe_weight.png",
+   "stats": {
+    "n": 786432,
+    "min": -4.556914329528809,
+    "max": 4.081684589385986,
+    "mean": -0.0006780647672712803,
+    "sd": 0.1226152628660202,
+    "w99": 0.6906450390815735,
+    "zeros": 0
+   }
+  },
+  {
+   "name": "h.0.attn.c_proj.weight",
+   "shape": [
+    768,
+    768
+   ],
+   "file": "h_0_attn_c_proj_weight.png",
+   "stats": {
+    "n": 589824,
+    "min": -3.0909924507141113,
+    "max": 2.9009361267089844,
+    "mean": -0.00027323036920279264,
+    "sd": 0.14728888869285583,
+    "w99": 0.593710720539093,
+    "zeros": 0
+   }
+  },
+  {
+   "name": "h.5.attn.c_proj.weight",
+   "shape": [
+    768,
+    768
+   ],
+   "file": "h_5_attn_c_proj_weight.png",
+   "stats": {
+    "n": 589824,
+    "min": -8.272481918334961,
+    "max": 7.995327949523926,
+    "mean": -7.706123869866133e-05,
+    "sd": 0.17941440641880035,
+    "w99": 0.4648512899875641,
+    "zeros": 0
+   }
+  }
+ ]
+}

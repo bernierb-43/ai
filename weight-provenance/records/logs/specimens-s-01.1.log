@@ -1,0 +1,12 @@
+22:08:13 request specimens-s-01 {"task": "specimens", "ids": ["busras/chatED-dialoGPT", "qazws345/dialogGPT", "velgor/DialoGPT-small", "ADHIZ/gpt5outputsv999", "FearandDreams/distilgpt2-finetuned-wikitext2", "Saibadarinadh/financial-assistant-distilgpt2", "arthurbittencourt/distillGPT2-dblp_2_a-fold9", "iMarkWang25/my_awesome_eli5
+22:08:13 code 9084c6c | weightprov 0.2
+22:08:13 time left in this job: 3479 s; this round may use 3300 s
+22:08:17 busras/chatED-dialoGPT: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:08:20 qazws345/dialogGPT: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:08:23 velgor/DialoGPT-small: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:08:26 ADHIZ/gpt5outputsv999: wpe.weight, h.0.attn.c_proj.weight, h.5.attn.c_proj.weight in 3 s
+22:08:28 FearandDreams/distilgpt2-finetuned-wikitext2: wpe.weight, h.0.attn.c_proj.weight, h.5.attn.c_proj.weight in 3 s
+22:08:32 Saibadarinadh/financial-assistant-distilgpt2: wpe.weight, h.0.attn.c_proj.weight, h.5.attn.c_proj.weight in 3 s
+22:08:35 arthurbittencourt/distillGPT2-dblp_2_a-fold9: wpe.weight, h.0.attn.c_proj.weight, h.5.attn.c_proj.weight in 3 s
+22:08:38 iMarkWang25/my_awesome_eli5_clm-model: wpe.weight, h.0.attn.c_proj.weight, h.5.attn.c_proj.weight in 3 s
+exit 0 (code 9084c6c)
