@@ -1,0 +1,11 @@
+18:07:27 request specimens-0 {"task": "specimens", "ids": ["GroNLP/gpt2-small-dutch", "MiniLLM/init-gpt2-120M", "asciibase64/gpt2-c4", "iko-01/gpt2_oasst1_50pct", "rashidiqra/gpt2-dpo", "stanford-crfm/battlestar-gpt2-small-x49", "uer/gpt2-chinese-cluecorpussmall"], "max_seconds": 3300}
+18:07:27 code 5cd306e | weightprov 0.2
+18:07:27 time left in this job: 3479 s; this round may use 3300 s
+18:07:29 GroNLP/gpt2-small-dutch: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+18:07:31 MiniLLM/init-gpt2-120M: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+18:07:33 asciibase64/gpt2-c4: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+18:07:35 iko-01/gpt2_oasst1_50pct: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+18:07:38 rashidiqra/gpt2-dpo: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+18:07:40 stanford-crfm/battlestar-gpt2-small-x49: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+18:07:41 uer/gpt2-chinese-cluecorpussmall: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 1 s
+exit 0 (code 5cd306e)
