@@ -1,0 +1,1 @@
+{"task": "clocks", "ids": ["openai-community/gpt2", "MiniLLM/SFT-gpt2-120M", "stanford-crfm/alias-gpt2-small-x21", "distilbert/distilgpt2"], "refs": {"MiniLLM/SFT-gpt2-120M": "openai-community/gpt2"}, "seed": 0, "est_seconds": 300, "max_seconds": 3300}

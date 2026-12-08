@@ -85,6 +85,32 @@ if req['task'] == 'replies':
         args += ['--deadline', str(deadline - 150)]
     sys.exit(replies.main(args))
 
+if req['task'] == 'clocks':
+    # all four clocks over the capture grid, and both weight rulers against GPT-2 and the root ("refs": model -> root repository)
+    import replies
+    seed = int(req.get('seed', 0))
+    args = ['--clocks', '--seed', str(seed), '--ids', ','.join(req['ids']), '--out', os.path.join(out, 'parts', name + '.csv'),
+            '--dir', os.path.join(out, 'clocks' if seed == 0 else 'clocks_twin'), '--est', str(req.get('est_seconds', 300)),
+            '--refs', json.dumps(req.get('refs', {}))]
+    if deadline:
+        args += ['--deadline', str(deadline - 150)]
+    sys.exit(replies.main(args))
+
+if req['task'] == 'finetune':
+    # GPT-2 small trained on the licence texts as in the 0.3017 deg run; both rulers at each mark, then the clocks on each checkpoint
+    import finetune, replies
+    marks = tuple(int(s) for s in req.get('marks', [1, 10, 100]))
+    res = finetune.run(marks=marks, save='/tmp/wp_ft', log=log)
+    res['code'] = wp.CODE
+    os.makedirs(os.path.join(out, 'analysis'), exist_ok=True)
+    json.dump(res, open(os.path.join(out, 'analysis', 'finetune_angles_runner.json'), 'w'), indent=1)
+    paths = ['/tmp/wp_ft/gpt2-licences-step%d.safetensors' % s for s in marks]
+    args = ['--clocks', '--ids', ','.join(paths), '--out', os.path.join(out, 'parts', name + '.csv'), '--dir', os.path.join(out, 'clocks'),
+            '--refs', json.dumps({p: replies.GPT2 for p in paths})]
+    if deadline:
+        args += ['--deadline', str(deadline - 150)]
+    sys.exit(replies.main(args))
+
 if req['task'] == 'specimens':
     import specimens
     args = ['--ids', ','.join(req['ids']), '--dir', os.path.join(out, 'specimens')]

@@ -21,7 +21,7 @@ import itertools
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, '/home/claude/cloudsplit')
+sys.path.insert(0, os.path.join(HERE, 'cloud'))
 import cloud_split as cs   # noqa: E402
 
 

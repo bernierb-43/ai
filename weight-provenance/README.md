@@ -20,8 +20,14 @@ independently trained roots.
 | `impacts.py` | The standard training test |
 | `make_loads.py`, `loads_text_v3.json` | The generated text loads of test version 3, and how they are made |
 | `tune_v3.py` | How the settings of version 3 were chosen, on GPT-2 small only |
+| `replies.py`, `replies_frame.json` | Answers on the number-list frame; with `--clocks`, the four black-box clocks over the capture grid and both weight rulers (`records/clocks/`, twins in `records/clocks_twin/`) |
+| `make_probes.py` | How the probe material of clocks B, C and D in `replies_frame.json` was made, on GPT-2 small |
+| `finetune.py`, `finetune_text_tokens.json` | GPT-2 small trained 1, 10 and 100 steps on the licence texts, read on both rulers |
+| `make_sample.py`, `manifests/sample_v1.json` | The seeded, stratified sample of about 200 models and its request files |
+| `standards.py`, `first_order.py` | The reference standards (families by weights) and the first-order checks |
+| `cloud/` | Conversation Cloud methods (no API data) |
 | `run_request.py`, `merge_records.py` | Runs one request; merges the part files |
-| `tests/` | Offline checks: `test_pipeline.py`, `test_sweep.py` (with `hubstub.py`, a local stand-in for the hub) |
+| `tests/` | Offline checks: `test_pipeline.py`, `test_clocks.py`, `test_sweep.py` (with `hubstub.py`, a local stand-in for the hub) |
 | `roots.json`, `manifests/`, `requests/` | What was asked for |
 
 ## Running more

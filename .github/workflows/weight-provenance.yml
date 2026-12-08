@@ -68,7 +68,7 @@ jobs:
       - name: install
         run: |
           python -m pip install -q numpy scipy
-          if grep -qE '"(impacts|replies)"' "weight-provenance/requests/$REQUEST"; then python -m pip install -q torch --index-url https://download.pytorch.org/whl/cpu; fi
+          if grep -qE '"(impacts|replies|clocks|finetune)"' "weight-provenance/requests/$REQUEST"; then python -m pip install -q torch --index-url https://download.pytorch.org/whl/cpu; fi
       - name: run
         working-directory: weight-provenance
         run: |
@@ -80,7 +80,7 @@ jobs:
           CODE="$RUNNER_TEMP/wp-code"
           mkdir -p "$CODE" records/logs
           cp ./*.py ./*.json "$CODE"/
-          cp -r manifests "$CODE"/
+          cp -r manifests cloud "$CODE"/
           cp "requests/$REQUEST" "$CODE/request.json"
           save() {
             git add records

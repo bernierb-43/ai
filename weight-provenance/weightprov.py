@@ -1085,6 +1085,26 @@ def pair_readings(A, B, deep=True, do_restore='auto', do_invariants=True, deep_n
     return _r(rec)
 
 
+def two_rulers(A, B):
+    """Both weight angles of B against A, in degrees, on the definitions pair_readings uses (without its layer map):
+      deg_all         the angle of the whole model: every shared tensor pooled into one vector;
+      deg_blocks_med  the median over block matrices (tensors with a layer number and two or more axes) of each one's angle.
+    Use only matching measures on any axis that mixes models."""
+    pairs, flipped = reconcile(A, B)
+    tot, blk = [0.0, 0.0, 0.0], []
+    for k, (a, b, note) in pairs.items():
+        if note == 't?':
+            b = B.t[k]
+        sa, sb, sd = _sums(np.ascontiguousarray(a), np.ascontiguousarray(b))
+        tot = [tot[0] + sa, tot[1] + sb, tot[2] + sd]
+        if split_role(k)[1] is not None and a.ndim >= 2:
+            blk.append(angle_from_sums(sa, sb, sd))
+    is_blk = lambda T: sum(1 for k, a in T.items() if split_role(k)[1] is not None and a.ndim >= 2)
+    ok = bool(blk) and len(blk) == is_blk(A.t) == is_blk(B.t)        # every block matrix of both models was matched
+    return dict(comparable=ok, deg_all=angle_from_sums(*tot) if ok else None, deg_blocks_med=float(np.median(blk)) if ok else None,
+                n_blocks=len(blk), shared=len(pairs), turned=bool(flipped), moved_all=math.sqrt(tot[2] / tot[0]) if ok and tot[0] > 0 else None)
+
+
 # ---------------------------------------------------------------- copies with a known history
 
 def make_control(A, kind, seed=7):
