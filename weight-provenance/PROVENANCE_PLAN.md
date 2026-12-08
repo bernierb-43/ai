@@ -56,6 +56,7 @@ Distances therefore stay comparable: the Bhattacharyya angle, arccos Σ√(p q),
 - The five Stanford seeds have unrelated weights but answer most alike.
 - `records/analysis/angles_v1.json`: the current bounce angles, angles to GPT-2 and the PCA of √p (two components
   hold 52% of the variance, 17 models × 10 places).
+- `cloud/`: the Conversation Cloud's methods (no API data); see step 4b.
 - `records/parts/*.csv`: the sweep read 3,252 of 4,153 models. `deg_blocks_med` is the median angle over blocks
   against the model's root.
 
@@ -175,6 +176,26 @@ Capture first, optimise after (the order is deliberate):
   clock. Both halves are captured in the same pass, so nothing is run twice.
 - **Check the groups.** The chosen settings must sit where Π_window > 1, Π_exposure ≈ 0 and Π_mass is high. A setting
   that "works" with these out of range is working for some other reason and must be explained before it is kept.
+
+### 4b. Integration with the Conversation Cloud (methods shared, data kept apart)
+
+The cloud work and this work use the same number-list frame (frame E). Its methods are in `cloud/`:
+
+- **Readout A3, the gap-rule settings.** Fit `gap_rule.py` to each model's sampled lists: six settings and beta form a
+  compact signature of clock A. Run it through step 0 with the other readouts; like the bounce, it depends on the last
+  answer, so test whether it is a separate readout or a copy of the bounce.
+- **The serving-temperature confound.** Before calling two batches different sources, run `setting_or_source`: it
+  separates "the same model at another temperature-like setting" from "another source", samples only.
+- **Unmixing pooled samples.** The stated goal is a classifier that splits each model out of pooled ranges after
+  large-n sampling, as detrital ages are unmixed into sources. Build pooled test bags from the open-weight standards
+  (known mixtures of 2 to 5 models, known proportions) and score `group_batches` and the tree split (`find_clouds`)
+  on recovering the members and their shares. Note the distinction made in `cloud_split.py`: splitting one bag by its
+  tree separates lineages (shared openings), while comparing whole batches separates sources.
+- **The open-weight test of the cloud's maths.** Part 3 of the cloud kit (cone count, Zⁿ and the hard-bound claims,
+  checked with exact probabilities) was written but never run. The runners now read exact probabilities for GPT-2
+  family models, so run it here on the same models.
+- **Never**: no Claude API replies enter this repo, and no provenance or lineage label is assigned to a Claude model.
+  The cloud's goal for Claude models is prediction, not lineage.
 
 ### 4. Scoring each clock against the standards
 
