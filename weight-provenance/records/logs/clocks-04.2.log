@@ -1,0 +1,9 @@
+21:25:31 request clocks-04 {"task": "clocks", "ids": ["asciibase64/gpt2-c4", "dbmdz/german-gpt2", "BroAlanTaps/GPT2-large-128-22000steps", "Setpember/Jon_GPT2L_DPO_3props_epi_01", "Setpember/Jon_GPT2L_DPO_3props_epi_05", "VladCarare/finetuning-sentiment-model-gpt2-3000-samples-just-head-try2-03072024", "ainize/gpt2-simpsons-s
+21:25:31 code 9084c6c | weightprov 0.2
+21:25:31 time left in this job: 566 s; this round may use 416 s
+21:25:41   fetched openai-community/gpt2-large (3247 MB in 6 s)
+21:25:53   fetched VladCarare/finetuning-sentiment-model-gpt2-3000-samples-just-head-try2-03072024 (3096 MB in 9 s)
+21:47:37 VladCarare/finetuning-sentiment-model-gpt2-3000-samples-just-head-try2-03072024: answers yes clocks A,B,C,D, 146 matrices, 1315 s
+21:47:37 left for the next round: 2 (ainize/gpt2-simpsons-script-large, ma921/gpt2-large_dpo_imdb_noise20_epoch5)
+exit 3 (code 9084c6c)
+time is up with work left; push this request again to continue where it stopped
