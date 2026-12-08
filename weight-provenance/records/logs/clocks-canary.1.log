@@ -1,0 +1,12 @@
+20:22:22 request clocks-canary {"task": "clocks", "ids": ["openai-community/gpt2", "MiniLLM/SFT-gpt2-120M", "stanford-crfm/alias-gpt2-small-x21", "distilbert/distilgpt2"], "refs": {"MiniLLM/SFT-gpt2-120M": "openai-community/gpt2"}, "seed": 0, "est_seconds": 300, "max_seconds": 3300}
+20:22:22 code 467711c | weightprov 0.2
+20:22:22 time left in this job: 3479 s; this round may use 3300 s
+20:22:25   fetched openai-community/gpt2 (548 MB in 1 s)
+20:24:58 openai-community/gpt2: answers yes clocks A,B,C,D, 50 matrices, 153 s
+20:25:00   fetched MiniLLM/SFT-gpt2-120M (498 MB in 1 s)
+20:27:32 MiniLLM/SFT-gpt2-120M: answers yes clocks A,B,C,D, 50 matrices, 154 s
+20:27:34   fetched stanford-crfm/alias-gpt2-small-x21 (261 MB in 1 s)
+20:30:08 stanford-crfm/alias-gpt2-small-x21: answers yes clocks A,B,C,D, 51 matrices, 156 s
+20:30:10   fetched distilbert/distilgpt2 (353 MB in 1 s)
+20:31:32 distilbert/distilgpt2: answers yes clocks A,B,C,D, 26 matrices, 84 s
+exit 0 (code 467711c)
