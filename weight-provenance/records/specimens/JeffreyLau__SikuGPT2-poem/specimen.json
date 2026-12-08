@@ -1,0 +1,60 @@
+{
+ "repo": "JeffreyLau/SikuGPT2-poem",
+ "sha": "a2c3cb0062672bacc5eb9519febcddcb660b09f3",
+ "layers": 12,
+ "turned": false,
+ "src": "internal",
+ "tensors": [
+  {
+   "name": "wpe.weight",
+   "shape": [
+    1024,
+    768
+   ],
+   "file": "wpe_weight.png",
+   "stats": {
+    "n": 786432,
+    "min": -1.2199095487594604,
+    "max": 0.8330157399177551,
+    "mean": 6.639514322159812e-05,
+    "sd": 0.031963177025318146,
+    "w99": 0.08895490318536758,
+    "zeros": 0
+   }
+  },
+  {
+   "name": "h.0.attn.c_proj.weight",
+   "shape": [
+    768,
+    768
+   ],
+   "file": "h_0_attn_c_proj_weight.png",
+   "stats": {
+    "n": 589824,
+    "min": -0.44054272770881653,
+    "max": 0.66225665807724,
+    "mean": 7.559525784017751e-06,
+    "sd": 0.01951596513390541,
+    "w99": 0.05618089437484741,
+    "zeros": 0
+   }
+  },
+  {
+   "name": "h.11.attn.c_proj.weight",
+   "shape": [
+    768,
+    768
+   ],
+   "file": "h_11_attn_c_proj_weight.png",
+   "stats": {
+    "n": 589824,
+    "min": -3.4458985328674316,
+    "max": 3.5350050926208496,
+    "mean": 3.158655090373941e-05,
+    "sd": 0.0734218955039978,
+    "w99": 0.1784091740846634,
+    "zeros": 0
+   }
+  }
+ ]
+}

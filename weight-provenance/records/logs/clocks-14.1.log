@@ -1,0 +1,21 @@
+21:18:12 request clocks-14 {"task": "clocks", "ids": ["SaiSowmya99/gita-text-generation-gpt2", "Sheshachal/SCM-gpt2", "Sushilmishrawork/india-state-debt-llm", "TahiraAbbas/gpt2-wikitext", "Vamsi002/albanian-gpt2", "Vizzy/CA_plates_fine-tuned_gpt2_minimal_test", "aicinema69/gpt2-growing-large", "akhooli/gpt2-small-arabic-poetr
+21:18:12 code 9084c6c | weightprov 0.2
+21:18:12 time left in this job: 3479 s; this round may use 3300 s
+21:18:19   fetched openai-community/gpt2 (548 MB in 4 s)
+21:18:28   fetched SaiSowmya99/gita-text-generation-gpt2 (498 MB in 7 s)
+21:20:28 SaiSowmya99/gita-text-generation-gpt2: answers yes clocks A,B,C,D, 50 matrices, 128 s
+21:20:34   fetched Sheshachal/SCM-gpt2 (498 MB in 5 s)
+21:22:41 Sheshachal/SCM-gpt2: answers yes clocks A,B,C,D, 50 matrices, 133 s
+21:22:47   fetched Sushilmishrawork/india-state-debt-llm (498 MB in 5 s)
+21:24:50 Sushilmishrawork/india-state-debt-llm: answers yes clocks A,B,C,D, 50 matrices, 130 s
+21:24:58   fetched TahiraAbbas/gpt2-wikitext (498 MB in 7 s)
+21:27:07 TahiraAbbas/gpt2-wikitext: answers yes clocks A,B,C,D, 50 matrices, 136 s
+21:27:13   fetched Vamsi002/albanian-gpt2 (498 MB in 5 s)
+21:29:22 Vamsi002/albanian-gpt2: answers yes clocks A,B,C,D, 50 matrices, 135 s
+21:29:28   fetched Vizzy/CA_plates_fine-tuned_gpt2_minimal_test (498 MB in 5 s)
+21:31:27 Vizzy/CA_plates_fine-tuned_gpt2_minimal_test: answers yes clocks A,B,C,D, 50 matrices, 126 s
+21:31:33   fetched aicinema69/gpt2-growing-large (498 MB in 5 s)
+21:33:34 aicinema69/gpt2-growing-large: answers yes clocks A,B,C,D, 50 matrices, 126 s
+21:33:40   fetched akhooli/gpt2-small-arabic-poetry (510 MB in 5 s)
+21:35:47 akhooli/gpt2-small-arabic-poetry: answers yes clocks A,B,C,D, 50 matrices, 134 s
+exit 0 (code 9084c6c)

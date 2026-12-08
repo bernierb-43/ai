@@ -1,0 +1,12 @@
+22:19:43 request specimens-s-17 {"task": "specimens", "ids": ["khadija123it/balochi-gpt", "krish-ai/aligned-gpt2", "lgaalves/gpt2-dolly", "lightsout19/gpt2-mrpc", "mNLP-project/gpt2-dpo-with-cosine-lr-scheduler", "mNLP-project/gpt2-finetuned-mcqa-sciq", "marzieh-maleki/anno-atomic-gpt2-tuned", "marzieh-maleki/anno-social-gpt2-tune
+22:19:43 code 9084c6c | weightprov 0.2
+22:19:43 time left in this job: 3479 s; this round may use 3300 s
+22:19:46 khadija123it/balochi-gpt: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:19:49 krish-ai/aligned-gpt2: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:19:52 lgaalves/gpt2-dolly: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:19:55 lightsout19/gpt2-mrpc: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:19:59 mNLP-project/gpt2-dpo-with-cosine-lr-scheduler: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:20:02 mNLP-project/gpt2-finetuned-mcqa-sciq: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:20:08 marzieh-maleki/anno-atomic-gpt2-tuned: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 5 s
+22:20:12 marzieh-maleki/anno-social-gpt2-tuned: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 5 s
+exit 0 (code 9084c6c)

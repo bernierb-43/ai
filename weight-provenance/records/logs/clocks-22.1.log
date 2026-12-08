@@ -1,0 +1,20 @@
+21:48:42 request clocks-22 {"task": "clocks", "ids": ["openai-community/gpt2", "pkailin2002/gpt2-tuned-expanded", "polypo/gpt2-expansion", "potaycat/vinanews-gpt2-kinda", "programORdie2/trumpgpt", "qifuning/gpt2-tomatoes", "rashidiqra/gpt2-dpo", "refipsai/MMA11"], "refs": {"pkailin2002/gpt2-tuned-expanded": "openai-community/
+21:48:42 code 9084c6c | weightprov 0.2
+21:48:42 time left in this job: 3479 s; this round may use 3300 s
+21:48:49   fetched openai-community/gpt2 (548 MB in 5 s)
+21:52:38 openai-community/gpt2: answers yes clocks A,B,C,D, 50 matrices, 228 s
+21:52:45   fetched pkailin2002/gpt2-tuned-expanded (498 MB in 6 s)
+21:56:23 pkailin2002/gpt2-tuned-expanded: answers yes clocks A,B,C,D, 51 matrices, 224 s
+21:56:27   fetched polypo/gpt2-expansion (351 MB in 4 s)
+22:00:22 polypo/gpt2-expansion: answers yes clocks A,B,C,D, 51 matrices, 239 s
+22:00:28   fetched potaycat/vinanews-gpt2-kinda (510 MB in 5 s)
+22:04:15 potaycat/vinanews-gpt2-kinda: answers yes clocks A,B,C,D, 51 matrices, 233 s
+22:04:21   fetched programORdie2/trumpgpt (498 MB in 4 s)
+22:07:53 programORdie2/trumpgpt: answers yes clocks A,B,C,D, 50 matrices, 218 s
+22:08:01   fetched qifuning/gpt2-tomatoes (498 MB in 6 s)
+22:11:45 qifuning/gpt2-tomatoes: answers yes clocks A,B,C,D, 50 matrices, 232 s
+22:11:51   fetched rashidiqra/gpt2-dpo (498 MB in 5 s)
+22:15:32 rashidiqra/gpt2-dpo: answers yes clocks A,B,C,D, 50 matrices, 226 s
+22:15:39   fetched refipsai/MMA11 (498 MB in 6 s)
+22:19:21 refipsai/MMA11: answers yes clocks A,B,C,D, 50 matrices, 229 s
+exit 0 (code 9084c6c)

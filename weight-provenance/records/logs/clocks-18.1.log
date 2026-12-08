@@ -1,0 +1,21 @@
+21:29:58 request clocks-18 {"task": "clocks", "ids": ["gritukan/gpt2-pdp-sp0.75", "harishussain12/SkyeMed", "huggingartists/eminem", "huggingartists/morgenshtern", "huggingtweets/ebeggin1", "huggingtweets/femoidfurry", "iamfadi/ecthr-gpt2-pytorch", "iko-01/gpt2_oasst1_50pct"], "refs": {"gritukan/gpt2-pdp-sp0.75": "openai-comm
+21:29:58 code 9084c6c | weightprov 0.2
+21:29:58 time left in this job: 3478 s; this round may use 3300 s
+21:30:03   fetched openai-community/gpt2 (548 MB in 3 s)
+21:30:07   fetched gritukan/gpt2-pdp-sp0.75 (498 MB in 2 s)
+21:33:56 gritukan/gpt2-pdp-sp0.75: answers yes clocks A,B,C,D, 50 matrices, 232 s
+21:33:59   fetched harishussain12/SkyeMed (498 MB in 2 s)
+21:37:52 harishussain12/SkyeMed: answers yes clocks A,B,C,D, 50 matrices, 236 s
+21:37:55   fetched huggingartists/eminem (510 MB in 2 s)
+21:41:53 huggingartists/eminem: answers yes clocks A,B,C,D, 51 matrices, 241 s
+21:41:58   fetched huggingartists/morgenshtern (510 MB in 4 s)
+21:45:47 huggingartists/morgenshtern: answers yes clocks A,B,C,D, 51 matrices, 234 s
+21:45:51   fetched huggingtweets/ebeggin1 (510 MB in 3 s)
+21:49:50 huggingtweets/ebeggin1: answers yes clocks A,B,C,D, 51 matrices, 242 s
+21:49:53   fetched huggingtweets/femoidfurry (510 MB in 2 s)
+21:53:41 huggingtweets/femoidfurry: answers yes clocks A,B,C,D, 51 matrices, 231 s
+21:53:45   fetched iamfadi/ecthr-gpt2-pytorch (498 MB in 2 s)
+21:57:47 iamfadi/ecthr-gpt2-pytorch: answers yes clocks A,B,C,D, 50 matrices, 246 s
+21:57:52   fetched iko-01/gpt2_oasst1_50pct (498 MB in 4 s)
+22:01:55 iko-01/gpt2_oasst1_50pct: answers yes clocks A,B,C,D, 50 matrices, 247 s
+exit 0 (code 9084c6c)

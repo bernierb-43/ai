@@ -1,0 +1,21 @@
+21:06:48 request clocks-13 {"task": "clocks", "ids": ["Notbobjoe/TalkT2-0.1b", "Odd-Guy/my-awesome-llm", "PavanNaik111/gpt2-suggestions-str8bat", "PeterMcMaster999/Mymic", "RahulAIPY24/gita-text-generation-gpt2", "Rgecode/AllyAI", "SHN157/dpo-model", "SSI/buddhist_gpt2_bot"], "refs": {"Notbobjoe/TalkT2-0.1b": "openai-communit
+21:06:48 code 9084c6c | weightprov 0.2
+21:06:48 time left in this job: 3479 s; this round may use 3300 s
+21:06:52   fetched openai-community/gpt2 (548 MB in 2 s)
+21:06:56   fetched Notbobjoe/TalkT2-0.1b (498 MB in 2 s)
+21:09:35 Notbobjoe/TalkT2-0.1b: answers yes clocks A,B,C,D, 50 matrices, 163 s
+21:09:38   fetched Odd-Guy/my-awesome-llm (498 MB in 2 s)
+21:12:25 Odd-Guy/my-awesome-llm: answers yes clocks A,B,C,D, 50 matrices, 170 s
+21:12:28   fetched PavanNaik111/gpt2-suggestions-str8bat (498 MB in 2 s)
+21:15:13 PavanNaik111/gpt2-suggestions-str8bat: answers yes clocks A,B,C,D, 50 matrices, 168 s
+21:15:16   fetched PeterMcMaster999/Mymic (498 MB in 2 s)
+21:18:02 PeterMcMaster999/Mymic: answers yes clocks A,B,C,D, 50 matrices, 168 s
+21:18:05   fetched RahulAIPY24/gita-text-generation-gpt2 (498 MB in 2 s)
+21:20:47 RahulAIPY24/gita-text-generation-gpt2: answers yes clocks A,B,C,D, 50 matrices, 166 s
+21:20:51   fetched Rgecode/AllyAI (548 MB in 3 s)
+21:23:31 Rgecode/AllyAI: answers yes clocks A,B,C,D, 50 matrices, 164 s
+21:23:35   fetched SHN157/dpo-model (498 MB in 2 s)
+21:26:11 SHN157/dpo-model: answers yes clocks A,B,C,D, 50 matrices, 160 s
+21:26:14   fetched SSI/buddhist_gpt2_bot (510 MB in 2 s)
+21:28:57 SSI/buddhist_gpt2_bot: answers yes clocks A,B,C,D, 51 matrices, 166 s
+exit 0 (code 9084c6c)

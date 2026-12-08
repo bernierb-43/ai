@@ -1,0 +1,60 @@
+{
+ "repo": "VladCarare/finetuning-sentiment-model-gpt2-3000-samples-just-head-try2-03072024",
+ "sha": "ef148e07a5cddf440f17d442e7dea88746fcf690",
+ "layers": 36,
+ "turned": false,
+ "src": "internal",
+ "tensors": [
+  {
+   "name": "wpe.weight",
+   "shape": [
+    1024,
+    1280
+   ],
+   "file": "wpe_weight.png",
+   "stats": {
+    "n": 1310720,
+    "min": -0.911656379699707,
+    "max": 1.644490361213684,
+    "mean": 0.0002536059182602912,
+    "sd": 0.026056576520204544,
+    "w99": 0.13404017686843872,
+    "zeros": 0
+   }
+  },
+  {
+   "name": "h.0.attn.c_proj.weight",
+   "shape": [
+    1280,
+    1280
+   ],
+   "file": "h_0_attn_c_proj_weight.png",
+   "stats": {
+    "n": 1638400,
+    "min": -0.6620216965675354,
+    "max": 0.7378926277160645,
+    "mean": -1.4525342521665152e-05,
+    "sd": 0.031147155910730362,
+    "w99": 0.09025675803422928,
+    "zeros": 0
+   }
+  },
+  {
+   "name": "h.35.attn.c_proj.weight",
+   "shape": [
+    1280,
+    1280
+   ],
+   "file": "h_35_attn_c_proj_weight.png",
+   "stats": {
+    "n": 1638400,
+    "min": -2.88151216506958,
+    "max": 2.596311330795288,
+    "mean": -1.0498673873371445e-05,
+    "sd": 0.05876114219427109,
+    "w99": 0.1465286761522293,
+    "zeros": 0
+   }
+  }
+ ]
+}

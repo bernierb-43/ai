@@ -1,0 +1,60 @@
+{
+ "repo": "huggingtweets/femoidfurry",
+ "sha": "542ec69ec5fa325dd00d0d75dd5b1fc8f3f9d5a3",
+ "layers": 12,
+ "turned": false,
+ "src": "internal",
+ "tensors": [
+  {
+   "name": "wpe.weight",
+   "shape": [
+    1024,
+    768
+   ],
+   "file": "wpe_weight.png",
+   "stats": {
+    "n": 786432,
+    "min": -4.5398688316345215,
+    "max": 4.0671305656433105,
+    "mean": -0.0006787952152080834,
+    "sd": 0.12270241975784302,
+    "w99": 0.6906755566596985,
+    "zeros": 0
+   }
+  },
+  {
+   "name": "h.0.attn.c_proj.weight",
+   "shape": [
+    768,
+    768
+   ],
+   "file": "h_0_attn_c_proj_weight.png",
+   "stats": {
+    "n": 589824,
+    "min": -3.3170599937438965,
+    "max": 3.0623412132263184,
+    "mean": -0.00016065259114839137,
+    "sd": 0.14745579659938812,
+    "w99": 0.5906797647476196,
+    "zeros": 0
+   }
+  },
+  {
+   "name": "h.11.attn.c_proj.weight",
+   "shape": [
+    768,
+    768
+   ],
+   "file": "h_11_attn_c_proj_weight.png",
+   "stats": {
+    "n": 589824,
+    "min": -8.882355690002441,
+    "max": 8.7044038772583,
+    "mean": -5.305033118929714e-05,
+    "sd": 0.18192391097545624,
+    "w99": 0.4602058231830597,
+    "zeros": 0
+   }
+  }
+ ]
+}

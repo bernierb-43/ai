@@ -1,0 +1,12 @@
+22:18:08 request specimens-s-14 {"task": "specimens", "ids": ["center-for-humans-and-machines/nk-rl-gpt-2-v.1", "ckyip/DENTGPT2", "dakwi/chessgpt-small-m", "dikshapareta/dmrc_gpt2", "domenicrosati/noise_loss_learned_lr_1e-2_defence_steps_10000_model_MBZUAI_LaMini-GPT-124M_batch_12_epoch_1", "drwahl/2tpg", "elizabethzhu1/gpt2_pretr
+22:18:08 code 9084c6c | weightprov 0.2
+22:18:08 time left in this job: 3479 s; this round may use 3300 s
+22:18:12 center-for-humans-and-machines/nk-rl-gpt-2-v.1: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+22:18:16 ckyip/DENTGPT2: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:18:19 dakwi/chessgpt-small-m: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+22:18:23 dikshapareta/dmrc_gpt2: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+22:18:28 domenicrosati/noise_loss_learned_lr_1e-2_defence_steps_10000_model_MBZUAI_LaMini-GPT-124M_batch_12_epoch_1: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 5 s
+22:18:32 drwahl/2tpg: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:18:35 elizabethzhu1/gpt2_pretrainedTrue_cola_epochs3: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 4 s
+22:18:39 elizabethzhu1/merged_small_sst2_mrpc_0.4: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+exit 0 (code 9084c6c)

@@ -1,0 +1,60 @@
+{
+ "repo": "MLVXN/MicroLLM2",
+ "sha": "a1886579e85324f09e1d8d72713d93cffeae9970",
+ "layers": 48,
+ "turned": false,
+ "src": "internal",
+ "tensors": [
+  {
+   "name": "wpe.weight",
+   "shape": [
+    1024,
+    1600
+   ],
+   "file": "wpe_weight.png",
+   "stats": {
+    "n": 1638400,
+    "min": -2.0625,
+    "max": 1.2734375,
+    "mean": -0.00010195154027314857,
+    "sd": 0.015164859592914581,
+    "w99": 0.07861328125,
+    "zeros": 0
+   }
+  },
+  {
+   "name": "h.0.attn.c_proj.weight",
+   "shape": [
+    1600,
+    1600
+   ],
+   "file": "h_0_attn_c_proj_weight.png",
+   "stats": {
+    "n": 2560000,
+    "min": -0.8671875,
+    "max": 0.859375,
+    "mean": 7.907268809503876e-06,
+    "sd": 0.01697741448879242,
+    "w99": 0.050537109375,
+    "zeros": 542
+   }
+  },
+  {
+   "name": "h.47.attn.c_proj.weight",
+   "shape": [
+    1600,
+    1600
+   ],
+   "file": "h_47_attn_c_proj_weight.png",
+   "stats": {
+    "n": 2560000,
+    "min": -1.5625,
+    "max": 1.9765625,
+    "mean": 6.5672784330672584e-06,
+    "sd": 0.043250348418951035,
+    "w99": 0.107421875,
+    "zeros": 549
+   }
+  }
+ ]
+}
