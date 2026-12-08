@@ -1,0 +1,28 @@
+02:49:45 request random-gpt2-3 {"task": "sweep", "filters": ["gpt2"], "limit": 30000, "sort": "createdAt", "random": {"n": 3000, "seed": 1}, "shard": [3, 6], "max_seconds": 1400, "workers": 4}
+02:49:57 root openai-gpt2  openai-community/gpt2  12 layers
+02:50:06 root crfm-x21     stanford-crfm/alias-gpt2-small-x21  12 layers
+02:50:15 root crfm-x49     stanford-crfm/battlestar-gpt2-small-x49  12 layers
+02:50:25 root crfm-x81     stanford-crfm/caprica-gpt2-small-x81  12 layers
+02:50:34 root crfm-x343    stanford-crfm/darkmatter-gpt2-small-x343  12 layers
+02:50:43 root crfm-x777    stanford-crfm/expanse-gpt2-small-x777  12 layers
+02:50:53 root german       dbmdz/german-gpt2  12 layers
+02:51:04 root belgpt2      antoiloui/belgpt2  12 layers
+02:51:14 root rinna-ja     rinna/japanese-gpt2-small  12 layers
+02:51:23 root dialogpt     microsoft/DialoGPT-small  12 layers
+02:51:39 root kogpt2       skt/kogpt2-base-v2  12 layers
+02:51:57 root uer-zh       uer/gpt2-chinese-cluecorpussmall  12 layers
+02:52:03 root distilgpt2   distilbert/distilgpt2  6 layers
+02:52:15 root gpt2-medium  openai-community/gpt2-medium  24 layers
+02:52:32 root gpt2-large   openai-community/gpt2-large  36 layers
+02:52:44 root gpt2-xl      openai-community/gpt2-xl  48 layers
+02:52:57 516 models listed, 195 to do
+02:54:58    25/195  121 s  last arthurbittencourt/distillGPT2-semeval2025_ptbr_sadness-fold1 read 0.214249
+02:57:10    50/195  254 s  last akrishnan/gpt2-350M-unlearning-supersampled_biographies_x10_lr_0.0005_seed_123 read 90.0143
+02:58:46    75/195  349 s  last VLAI-AIVN/gpt2-aio-continued-pretraining-poem read 89.9877
+03:00:53   100/195  476 s  last fpadovani/isl-latn-100mb-after-ppt-shuff-dyck-10mb-ckpt500_seed10 read 82.6383
+03:02:27   125/195  570 s  last di-zhang-fdu/fimmy-small-generic unread None
+03:04:22   150/195  685 s  last raflimuhammadh12/humanoid-librarian-model read 0.0518832
+03:06:50   175/195  833 s  last mrothroc/molgpt-moses-smiles-mixlab no reference of this shape None
+03:08:19   195/195  922 s  last hanslupin/exoscale-vllm-rce-poc-20261007 no reference of this shape None
+03:08:19 wrote 195 rows in 922 s; 0 left
+exit 0
