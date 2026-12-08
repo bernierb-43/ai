@@ -1,0 +1,12 @@
+20:22:32 request finetune-0 {"task": "finetune", "marks": [1, 10, 100], "max_seconds": 3300}
+20:22:32 code 467711c | weightprov 0.2
+20:22:32 time left in this job: 3479 s; this round may use 3300 s
+20:22:39   fetched openai-community/gpt2 (548 MB in 4 s)
+20:22:43 step 1: loss 3.8208 · whole model 0.0121 deg · blocks median 0.0135 deg · relative change 0.000211 · 3 s
+20:22:58 step 10: loss 3.1649 · whole model 0.0634 deg · blocks median 0.0605 deg · relative change 0.001107 · 18 s
+20:25:23 step 100: loss 2.0976 · whole model 0.3017 deg · blocks median 0.2003 deg · relative change 0.005267 · 163 s
+20:25:27   fetched openai-community/gpt2 (548 MB in 4 s)
+20:27:07 internal/gpt2-licences-step1: answers yes clocks A,B,C,D, 50 matrices, 100 s
+20:28:49 internal/gpt2-licences-step10: answers yes clocks A,B,C,D, 50 matrices, 102 s
+20:30:33 internal/gpt2-licences-step100: answers yes clocks A,B,C,D, 50 matrices, 104 s
+exit 0 (code 467711c)

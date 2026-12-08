@@ -1,0 +1,68 @@
+{
+ "src": "internal",
+ "model": "openai-community/gpt2",
+ "sha": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+ "text_files": [
+  "Apache-2.0",
+  "Artistic",
+  "BSD",
+  "CC0-1.0",
+  "GFDL-1.2",
+  "GFDL-1.3",
+  "GPL-1",
+  "GPL-2",
+  "GPL-3",
+  "LGPL-2",
+  "LGPL-2.1",
+  "LGPL-3",
+  "MPL-1.1",
+  "MPL-2.0"
+ ],
+ "text_tokens": 58206,
+ "recipe": {
+  "optimiser": "AdamW",
+  "lr": 3e-05,
+  "weight_decay": 0.0,
+  "batch": 8,
+  "block": 64,
+  "seed": 5
+ },
+ "torch": "2.15.0+cpu",
+ "weights": 124439808,
+ "steps": {
+  "1": {
+   "comparable": true,
+   "deg_all": 0.01206798625707818,
+   "deg_blocks_med": 0.013475311706628435,
+   "n_blocks": 48,
+   "shared": 148,
+   "turned": false,
+   "moved_all": 0.00021062711810903998,
+   "loss": 3.8208487033843994,
+   "relative_change": 0.0002106271152787377
+  },
+  "10": {
+   "comparable": true,
+   "deg_all": 0.06340169510244266,
+   "deg_blocks_med": 0.06054521032062777,
+   "n_blocks": 48,
+   "shared": 148,
+   "turned": false,
+   "moved_all": 0.0011066097852842208,
+   "loss": 3.1648592948913574,
+   "relative_change": 0.0011066098159356933
+  },
+  "100": {
+   "comparable": true,
+   "deg_all": 0.3016741084146024,
+   "deg_blocks_med": 0.20026922661815988,
+   "n_blocks": 48,
+   "shared": 148,
+   "turned": false,
+   "moved_all": 0.005266592565552005,
+   "loss": 2.0976076126098633,
+   "relative_change": 0.005266592575603053
+  }
+ },
+ "code": "467711c"
+}
