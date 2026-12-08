@@ -1,10 +1,18 @@
-06:35:11 request replies-2 {"task": "replies", "ids": ["TahiraAbbas/gpt2-wikitext", "microsoft/DialoGPT-small", "GroNLP/gpt2-small-dutch", "stanford-crfm/battlestar-gpt2-small-x49", "asciibase64/gpt2-c4", "antoiloui/belgpt2", "uer/gpt2-chinese-cluecorpussmall"], "est_seconds": 240, "max_seconds": 3300}
-06:35:11 code a176ab1 | weightprov 0.2
-06:35:11 time left in this job: 3479 s; this round may use 3300 s
-Traceback (most recent call last):
-  File "/home/runner/work/_temp/wp-code/run_request.py", line 81, in <module>
-    import replies
-  File "/home/runner/work/_temp/wp-code/replies.py", line 20, in <module>
-    import torch
-ModuleNotFoundError: No module named 'torch'
-exit 1 (code a176ab1)
+06:38:28 request replies-2 {"task": "replies", "ids": ["TahiraAbbas/gpt2-wikitext", "microsoft/DialoGPT-small", "GroNLP/gpt2-small-dutch", "stanford-crfm/battlestar-gpt2-small-x49", "asciibase64/gpt2-c4", "antoiloui/belgpt2", "uer/gpt2-chinese-cluecorpussmall"], "est_seconds": 240, "max_seconds": 3300, "attempt": 2}
+06:38:28 code 55ad9c9 | weightprov 0.2
+06:38:28 time left in this job: 3479 s; this round may use 3300 s
+06:38:31   fetched TahiraAbbas/gpt2-wikitext (498 MB in 1 s)
+06:38:59 TahiraAbbas/gpt2-wikitext: answers yes, 50 matrices, 30 s
+06:39:01   fetched microsoft/DialoGPT-small (351 MB in 1 s)
+06:39:31 microsoft/DialoGPT-small: answers yes, 51 matrices, 32 s
+06:39:33   fetched GroNLP/gpt2-small-dutch (479 MB in 1 s)
+06:39:37 GroNLP/gpt2-small-dutch: answers no, 50 matrices, 6 s
+06:39:38   fetched stanford-crfm/battlestar-gpt2-small-x49 (261 MB in 1 s)
+06:40:08 stanford-crfm/battlestar-gpt2-small-x49: answers yes, 51 matrices, 32 s
+06:40:10   fetched asciibase64/gpt2-c4 (498 MB in 1 s)
+06:40:38 asciibase64/gpt2-c4: answers yes, 50 matrices, 29 s
+06:40:40   fetched antoiloui/belgpt2 (548 MB in 2 s)
+06:41:08 antoiloui/belgpt2: answers yes, 50 matrices, 31 s
+06:41:10   fetched uer/gpt2-chinese-cluecorpussmall (421 MB in 1 s)
+06:41:14 uer/gpt2-chinese-cluecorpussmall: answers no, 51 matrices, 6 s
+exit 0 (code 55ad9c9)

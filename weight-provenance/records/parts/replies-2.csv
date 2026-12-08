@@ -1,0 +1,8 @@
+repo,sha,answers,n_layer,width,vocab_rows,mass_on_numbers,bits_per_answer,matrices,seconds,when,note,src,code
+TahiraAbbas/gpt2-wikitext,26f200c7fcbbe1630c9499af05405b7d0c9fd83d,yes,12,768,50257,0.8175,5.9422,50,29.8,2026-12-08 06:38:59,,internal,55ad9c9
+microsoft/DialoGPT-small,49c537161a457d5256512f9d2d38a87d81ae0f0e,yes,12,768,50257,0.2521,5.3757,51,31.5,2026-12-08 06:39:31,,internal,55ad9c9
+GroNLP/gpt2-small-dutch,d0e3f07a6e7cad045c45569bdaa08d318a275456,no,,,40000,,,50,6.2,2026-12-08 06:39:37,"vocabulary is not GPT-2's, so the numbers are different tokens: optics only",internal,55ad9c9
+stanford-crfm/battlestar-gpt2-small-x49,2f4e2079c9ac92c2b5c6fecc19fae645bcef56fa,yes,12,768,50257,0.8528,5.4617,51,31.5,2026-12-08 06:40:08,,internal,55ad9c9
+asciibase64/gpt2-c4,6d7a9c5d582749d50ef7771f17bde581a8f94131,yes,12,768,50257,0.7147,5.9924,50,29.2,2026-12-08 06:40:38,,internal,55ad9c9
+antoiloui/belgpt2,9719d3c9d8ce143c6820fe83195a2b103288baa7,yes,12,768,50257,0.0047,2.7093,50,30.8,2026-12-08 06:41:08,,internal,55ad9c9
+uer/gpt2-chinese-cluecorpussmall,c2c0249d8a2731f269414cc3b22dff021f8e07a3,no,,,21128,,,51,6.0,2026-12-08 06:41:14,"vocabulary is not GPT-2's, so the numbers are different tokens: optics only",internal,55ad9c9
