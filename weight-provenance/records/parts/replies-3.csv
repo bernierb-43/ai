@@ -1,0 +1,7 @@
+repo,sha,answers,n_layer,width,vocab_rows,mass_on_numbers,bits_per_answer,matrices,seconds,when,note,src,code
+amitom/DialoGPT-gpt2-TIES,e82b2af83fe8cf3ce6f78bd1195e41f8ebf649d9,yes,12,768,50257,0.867,4.6653,51,18.2,2026-12-08 06:38:46,,internal,55ad9c9
+MiniLLM/MiniLLM-gpt2-120M,95e0b8875214f866be234540f6e09c69a5402c90,yes,12,768,50257,0.5664,4.1555,50,18.5,2026-12-08 06:39:04,,internal,55ad9c9
+GroNLP/gpt2-small-dutch-embeddings,a65cd53315f1cbe542d6a468c0ef8ad253fe9091,no,,,40000,,,50,7.7,2026-12-08 06:39:12,"vocabulary is not GPT-2's, so the numbers are different tokens: optics only",internal,55ad9c9
+stanford-crfm/caprica-gpt2-small-x81,bae7576eb5b85289296a86565959caedbbabe3f7,yes,12,768,50257,0.8444,4.9815,51,17.0,2026-12-08 06:39:29,,internal,55ad9c9
+jackoyoungblood/TinyStoriesProject,fe3d85a20d47be6b651e0cdbd9cf4f9870a4f1c0,yes,12,768,50257,0.0004,3.918,50,17.9,2026-12-08 06:39:47,,internal,55ad9c9
+dbmdz/german-gpt2,0579faad6d549cb924aa34e53baf3a0b3add7cda,no,,,50265,,,50,7.0,2026-12-08 06:39:54,"vocabulary is not GPT-2's, so the numbers are different tokens: optics only",internal,55ad9c9

@@ -1,10 +1,16 @@
-06:35:03 request replies-3 {"task": "replies", "ids": ["amitom/DialoGPT-gpt2-TIES", "MiniLLM/MiniLLM-gpt2-120M", "GroNLP/gpt2-small-dutch-embeddings", "stanford-crfm/caprica-gpt2-small-x81", "jackoyoungblood/TinyStoriesProject", "dbmdz/german-gpt2"], "est_seconds": 240, "max_seconds": 3300}
-06:35:03 code a176ab1 | weightprov 0.2
-06:35:03 time left in this job: 3479 s; this round may use 3300 s
-Traceback (most recent call last):
-  File "/home/runner/work/_temp/wp-code/run_request.py", line 81, in <module>
-    import replies
-  File "/home/runner/work/_temp/wp-code/replies.py", line 20, in <module>
-    import torch
-ModuleNotFoundError: No module named 'torch'
-exit 1 (code a176ab1)
+06:38:26 request replies-3 {"task": "replies", "ids": ["amitom/DialoGPT-gpt2-TIES", "MiniLLM/MiniLLM-gpt2-120M", "GroNLP/gpt2-small-dutch-embeddings", "stanford-crfm/caprica-gpt2-small-x81", "jackoyoungblood/TinyStoriesProject", "dbmdz/german-gpt2"], "est_seconds": 240, "max_seconds": 3300, "attempt": 2}
+06:38:26 code 55ad9c9 | weightprov 0.2
+06:38:26 time left in this job: 3478 s; this round may use 3300 s
+06:38:31   fetched amitom/DialoGPT-gpt2-TIES (326 MB in 2 s)
+06:38:46 amitom/DialoGPT-gpt2-TIES: answers yes, 51 matrices, 18 s
+06:38:50   fetched MiniLLM/MiniLLM-gpt2-120M (498 MB in 4 s)
+06:39:04 MiniLLM/MiniLLM-gpt2-120M: answers yes, 50 matrices, 18 s
+06:39:09   fetched GroNLP/gpt2-small-dutch-embeddings (479 MB in 4 s)
+06:39:12 GroNLP/gpt2-small-dutch-embeddings: answers no, 50 matrices, 8 s
+06:39:15   fetched stanford-crfm/caprica-gpt2-small-x81 (261 MB in 2 s)
+06:39:29 stanford-crfm/caprica-gpt2-small-x81: answers yes, 51 matrices, 17 s
+06:39:33   fetched jackoyoungblood/TinyStoriesProject (498 MB in 4 s)
+06:39:47 jackoyoungblood/TinyStoriesProject: answers yes, 50 matrices, 18 s
+06:39:51   fetched dbmdz/german-gpt2 (509 MB in 4 s)
+06:39:54 dbmdz/german-gpt2: answers no, 50 matrices, 7 s
+exit 0 (code 55ad9c9)
