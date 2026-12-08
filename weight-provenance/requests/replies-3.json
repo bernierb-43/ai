@@ -1,1 +1,1 @@
-{"task": "replies", "ids": ["amitom/DialoGPT-gpt2-TIES", "MiniLLM/MiniLLM-gpt2-120M", "GroNLP/gpt2-small-dutch-embeddings", "stanford-crfm/caprica-gpt2-small-x81", "jackoyoungblood/TinyStoriesProject", "dbmdz/german-gpt2"], "est_seconds": 240, "max_seconds": 3300}
+{"task": "replies", "ids": ["amitom/DialoGPT-gpt2-TIES", "MiniLLM/MiniLLM-gpt2-120M", "GroNLP/gpt2-small-dutch-embeddings", "stanford-crfm/caprica-gpt2-small-x81", "jackoyoungblood/TinyStoriesProject", "dbmdz/german-gpt2"], "est_seconds": 240, "max_seconds": 3300, "attempt": 2}

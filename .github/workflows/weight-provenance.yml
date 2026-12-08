@@ -68,7 +68,7 @@ jobs:
       - name: install
         run: |
           python -m pip install -q numpy scipy
-          if grep -q '"impacts"' "weight-provenance/requests/$REQUEST"; then python -m pip install -q torch --index-url https://download.pytorch.org/whl/cpu; fi
+          if grep -qE '"(impacts|replies)"' "weight-provenance/requests/$REQUEST"; then python -m pip install -q torch --index-url https://download.pytorch.org/whl/cpu; fi
       - name: run
         working-directory: weight-provenance
         run: |
