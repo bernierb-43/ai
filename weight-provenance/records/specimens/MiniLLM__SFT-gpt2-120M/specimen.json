@@ -1,0 +1,60 @@
+{
+ "repo": "MiniLLM/SFT-gpt2-120M",
+ "sha": "b9d32f7ca7e06832c7fe9e8211b53c732fbae5b4",
+ "layers": 12,
+ "turned": false,
+ "src": "internal",
+ "tensors": [
+  {
+   "name": "wpe.weight",
+   "shape": [
+    1024,
+    768
+   ],
+   "file": "wpe_weight.png",
+   "stats": {
+    "n": 786432,
+    "min": -4.59375,
+    "max": 4.125,
+    "mean": -0.000657012511510402,
+    "sd": 0.1222529336810112,
+    "w99": 0.6787109375,
+    "zeros": 3
+   }
+  },
+  {
+   "name": "h.0.attn.c_proj.weight",
+   "shape": [
+    768,
+    768
+   ],
+   "file": "h_0_attn_c_proj_weight.png",
+   "stats": {
+    "n": 589824,
+    "min": -3.296875,
+    "max": 2.95703125,
+    "mean": -0.00015258898201864213,
+    "sd": 0.1492757946252823,
+    "w99": 0.59619140625,
+    "zeros": 0
+   }
+  },
+  {
+   "name": "h.11.attn.c_proj.weight",
+   "shape": [
+    768,
+    768
+   ],
+   "file": "h_11_attn_c_proj_weight.png",
+   "stats": {
+    "n": 589824,
+    "min": -8.578125,
+    "max": 8.4296875,
+    "mean": -7.196262595243752e-05,
+    "sd": 0.17980216443538666,
+    "w99": 0.451416015625,
+    "zeros": 0
+   }
+  }
+ ]
+}

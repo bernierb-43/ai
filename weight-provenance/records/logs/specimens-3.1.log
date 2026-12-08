@@ -1,0 +1,10 @@
+18:07:27 request specimens-3 {"task": "specimens", "ids": ["MiniLLM/SFT-gpt2-120M", "antoiloui/belgpt2", "garak-llm/attackgeneration-toxicity_gpt2", "rIsHu009/codeparrot-gpt2-trainer", "stanford-crfm/alias-gpt2-small-x21", "stanford-crfm/expanse-gpt2-small-x777"], "max_seconds": 3300}
+18:07:27 code 5cd306e | weightprov 0.2
+18:07:27 time left in this job: 3479 s; this round may use 3300 s
+18:07:30 MiniLLM/SFT-gpt2-120M: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+18:07:33 antoiloui/belgpt2: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+18:07:35 garak-llm/attackgeneration-toxicity_gpt2: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+18:07:37 rIsHu009/codeparrot-gpt2-trainer: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+18:07:40 stanford-crfm/alias-gpt2-small-x21: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+18:07:43 stanford-crfm/expanse-gpt2-small-x777: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+exit 0 (code 5cd306e)
