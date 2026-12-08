@@ -1,10 +1,18 @@
-06:35:03 request replies-0 {"task": "replies", "ids": ["openai-community/gpt2", "garak-llm/attackgeneration-toxicity_gpt2", "MiniLLM/SFT-gpt2-120M", "distilbert/distilgpt2", "stanford-crfm/darkmatter-gpt2-small-x343", "rIsHu009/codeparrot-gpt2-trainer", "rinna/japanese-gpt2-small"], "est_seconds": 240, "max_seconds": 3300}
-06:35:03 code a176ab1 | weightprov 0.2
-06:35:03 time left in this job: 3479 s; this round may use 3300 s
-Traceback (most recent call last):
-  File "/home/runner/work/_temp/wp-code/run_request.py", line 81, in <module>
-    import replies
-  File "/home/runner/work/_temp/wp-code/replies.py", line 20, in <module>
-    import torch
-ModuleNotFoundError: No module named 'torch'
-exit 1 (code a176ab1)
+06:38:22 request replies-0 {"task": "replies", "ids": ["openai-community/gpt2", "garak-llm/attackgeneration-toxicity_gpt2", "MiniLLM/SFT-gpt2-120M", "distilbert/distilgpt2", "stanford-crfm/darkmatter-gpt2-small-x343", "rIsHu009/codeparrot-gpt2-trainer", "rinna/japanese-gpt2-small"], "est_seconds": 240, "max_seconds": 3300, "a
+06:38:22 code 55ad9c9 | weightprov 0.2
+06:38:22 time left in this job: 3479 s; this round may use 3300 s
+06:38:24   fetched openai-community/gpt2 (548 MB in 1 s)
+06:38:49 openai-community/gpt2: answers yes, 50 matrices, 26 s
+06:38:51   fetched garak-llm/attackgeneration-toxicity_gpt2 (498 MB in 1 s)
+06:39:16 garak-llm/attackgeneration-toxicity_gpt2: answers yes, 50 matrices, 27 s
+06:39:17   fetched MiniLLM/SFT-gpt2-120M (498 MB in 1 s)
+06:39:42 MiniLLM/SFT-gpt2-120M: answers yes, 50 matrices, 26 s
+06:39:43   fetched distilbert/distilgpt2 (353 MB in 1 s)
+06:39:58 distilbert/distilgpt2: answers yes, 26 matrices, 16 s
+06:39:59   fetched stanford-crfm/darkmatter-gpt2-small-x343 (261 MB in 1 s)
+06:40:25 stanford-crfm/darkmatter-gpt2-small-x343: answers yes, 51 matrices, 27 s
+06:40:27   fetched rIsHu009/codeparrot-gpt2-trainer (497 MB in 1 s)
+06:40:31 rIsHu009/codeparrot-gpt2-trainer: answers no, 50 matrices, 6 s
+06:40:33   fetched rinna/japanese-gpt2-small (454 MB in 1 s)
+06:40:37 rinna/japanese-gpt2-small: answers no, 50 matrices, 6 s
+exit 0 (code 55ad9c9)
