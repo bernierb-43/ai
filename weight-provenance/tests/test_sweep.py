@@ -65,6 +65,19 @@ for r in new:
 check('angles are small and against the declared parent', all(r['ref_is'] == 'declared' and 0 < float(r['deg_blocks_med']) < 5 for r in new))
 o = subprocess.run([sys.executable, os.path.join(code, 'run_request.py'), req, 'local'], cwd=work, env=env, capture_output=True, text=True)
 check('same request again: nothing redone', o.returncode == 0 and len(list(csv.DictReader(open(part, newline='')))) == len(rows))
+# named models, read again on request: their card facts come from the hub, and the merge keeps the later row
+req2 = os.path.join(code, 'request2.json')
+json.dump(dict(task='sweep', filters=[], ids=['tester/copy0'], redo=True, max_seconds=600), open(req2, 'w'))
+o = subprocess.run([sys.executable, os.path.join(code, 'run_request.py'), req2, 'again'], cwd=work, env=env, capture_output=True, text=True)
+part2 = os.path.join(work, 'records', 'parts', 'again.csv')
+r2 = list(csv.DictReader(open(part2, newline=''))) if os.path.exists(part2) else []
+check('named model read again: one row, against its declared parent, same model version',
+      o.returncode == 0 and len(r2) == 1 and r2[0]['ref_is'] == 'declared' and r2[0]['sha'] == [r for r in new if r['repo'] == 'tester/copy0'][0]['sha'], (o.stdout + o.stderr)[-300:])
+shutil.copy(src('merge_records.py'), os.path.join(work, 'merge_records.py'))
+o = subprocess.run([sys.executable, os.path.join(work, 'merge_records.py')], capture_output=True, text=True)
+mg = list(csv.DictReader(open(os.path.join(work, 'records', 'records.csv'), newline=''))) if o.returncode == 0 else []
+c0 = [r for r in mg if r['repo'] == 'tester/copy0']
+check('merge keeps one row per model version, the later one', o.returncode == 0 and len(c0) == 1 and bool(r2) and c0[0]['when'] == r2[0]['when'], o.stderr[-200:])
 shutil.rmtree(tmp, ignore_errors=True)
 print('%d of %d checks passed' % (sum(ok), len(ok)))
 sys.exit(0 if all(ok) else 1)

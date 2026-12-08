@@ -1,0 +1,1 @@
+{"task": "sweep", "filters": [], "redo": true, "max_seconds": 900, "ids": ["warshanks/gpt2-xl-bf16", "R1pathak/distilgpt2-pruned80", "R1pathak/distilgpt2-pruned90", "R1pathak/distilgpt2_int8_0.0-pruned20", "cloudkites/gpt2-124m-fineweb-edu"]}

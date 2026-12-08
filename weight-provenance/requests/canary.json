@@ -1,0 +1,1 @@
+{"task": "impacts", "ids": ["openai-community/gpt2", "dbmdz/german-gpt2"], "prefix": "text3:,match3:", "est_seconds": 700, "max_seconds": 1500}
