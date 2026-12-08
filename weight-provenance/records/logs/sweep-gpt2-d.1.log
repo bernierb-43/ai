@@ -1,0 +1,30 @@
+01:35:31 request sweep-gpt2-d {"task": "sweep", "filters": ["gpt2"], "limit": 1200, "shard": [3, 4], "max_seconds": 1300, "workers": 4, "root_table": false}
+01:35:41 root openai-gpt2  openai-community/gpt2  12 layers
+01:35:50 root crfm-x21     stanford-crfm/alias-gpt2-small-x21  12 layers
+01:35:58 root crfm-x49     stanford-crfm/battlestar-gpt2-small-x49  12 layers
+01:36:06 root crfm-x81     stanford-crfm/caprica-gpt2-small-x81  12 layers
+01:36:14 root crfm-x343    stanford-crfm/darkmatter-gpt2-small-x343  12 layers
+01:36:22 root crfm-x777    stanford-crfm/expanse-gpt2-small-x777  12 layers
+01:36:31 root german       dbmdz/german-gpt2  12 layers
+01:36:41 root belgpt2      antoiloui/belgpt2  12 layers
+01:36:50 root rinna-ja     rinna/japanese-gpt2-small  12 layers
+01:36:59 root dialogpt     microsoft/DialoGPT-small  12 layers
+01:37:14 root kogpt2       skt/kogpt2-base-v2  12 layers
+01:37:30 root uer-zh       uer/gpt2-chinese-cluecorpussmall  12 layers
+01:37:35 root distilgpt2   distilbert/distilgpt2  6 layers
+01:37:46 root gpt2-medium  openai-community/gpt2-medium  24 layers
+01:37:59 root gpt2-large   openai-community/gpt2-large  36 layers
+01:38:10 root gpt2-xl      openai-community/gpt2-xl  48 layers
+01:38:11 286 models listed, 282 to do
+01:39:44    25/282  93 s  last unireo/r17-v1 no reference of this shape None
+01:41:52    50/282  221 s  last deepparag/Aeona read 20.2726
+01:44:18    75/282  367 s  last timpal0l/gpt-sw3-356m-instruct read 90.0044
+01:46:25   100/282  494 s  last Pyjay/gpt2-medium-dutch-finetuned-text-generation read 0.473914
+01:48:33   125/282  622 s  last McClain/plasmid_rl_global_10 read 0.127345
+01:50:10   150/282  719 s  last MikeMpapa/4_bar_lmd_clean_custom_epochs10 no reference of this shape None
+01:52:01   175/282  830 s  last FlameF0X/TinyGPT read 0.0
+01:53:50   200/282  939 s  last SIC98/GPT2-first-model read 3.66315
+01:55:27   225/282  1036 s  last francesca9805/ita-100mb-after-wc-zipf-newlex-before-ckpt500-packed-bfdiso_seed3407 read 88.3629
+01:57:48   250/282  1177 s  last francesca9805/swe-100mb-after-wc-zipf-newlex-before-ckpt500-packed-bfdiso_seed10 read 88.5417
+02:00:33 wrote 273 rows in 1342 s; 9 left
+exit 3
