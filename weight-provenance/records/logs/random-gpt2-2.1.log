@@ -1,0 +1,38 @@
+02:15:30 request random-gpt2-2 {"task": "sweep", "filters": ["gpt2"], "limit": 30000, "sort": "createdAt", "random": {"n": 3000, "seed": 1}, "shard": [2, 6], "max_seconds": 1400, "workers": 4}
+02:15:38 root openai-gpt2  openai-community/gpt2  12 layers
+02:15:46 root crfm-x21     stanford-crfm/alias-gpt2-small-x21  12 layers
+02:15:53 root crfm-x49     stanford-crfm/battlestar-gpt2-small-x49  12 layers
+02:16:01 root crfm-x81     stanford-crfm/caprica-gpt2-small-x81  12 layers
+02:16:08 root crfm-x343    stanford-crfm/darkmatter-gpt2-small-x343  12 layers
+02:16:15 root crfm-x777    stanford-crfm/expanse-gpt2-small-x777  12 layers
+02:16:23 root german       dbmdz/german-gpt2  12 layers
+02:16:31 root belgpt2      antoiloui/belgpt2  12 layers
+02:16:38 root rinna-ja     rinna/japanese-gpt2-small  12 layers
+02:16:45 root dialogpt     microsoft/DialoGPT-small  12 layers
+02:16:59 root kogpt2       skt/kogpt2-base-v2  12 layers
+02:17:13 root uer-zh       uer/gpt2-chinese-cluecorpussmall  12 layers
+02:17:18 root distilgpt2   distilbert/distilgpt2  6 layers
+02:17:27 root gpt2-medium  openai-community/gpt2-medium  24 layers
+02:17:36 root gpt2-large   openai-community/gpt2-large  36 layers
+02:17:45 root gpt2-xl      openai-community/gpt2-xl  48 layers
+02:17:57 511 models listed, 508 to do
+02:19:12    25/508  75 s  last goldfish-models/ctd_latn_10mb no reference of this shape None
+02:20:30    50/508  153 s  last RoyArkh/26-11-openai-community-gpt2_wikitext_client3_round4 read 0.825844
+02:21:37    75/508  220 s  last aieng-lab/gpt2-xl_requirement-type read 0.11618
+02:22:43   100/508  286 s  last zhzh98/gpt2-spanish-mono2bi-en2b-embedft-seed123 read 89.9669
+02:23:57   125/508  361 s  last gokulsrinivasagan/dcn_clm_wiki40b read 0.713973
+02:25:02   150/508  425 s  last Leavingseason/memory-compressor-1752659478 read 12.7395
+02:26:09   175/508  492 s  last angelinenusalim/test_model read 0.266995
+02:27:20   200/508  564 s  last YusufBayram-Personal/openai-community-gpt2_wikitext_round_final_9 read 1.12177
+02:28:32   225/508  636 s  last nikitastheo/phonelm-text-seed47-eus-eng read 89.9874
+02:29:53   250/508  716 s  last ajyl/grpo_joint_seed_400 no reference of this shape None
+02:31:26   275/508  810 s  last hanseungwook/gpt2-explicit-cot-pyx read 18.7732
+02:32:37   300/508  880 s  last DBangshu/Base_New_GPT2_0 read 1.10154
+02:33:50   325/508  953 s  last bol4587/codeparrot-ds read 90.0008
+02:35:03   350/508  1026 s  last RichardErkhov/Corianas_-_256_5epoch-8bits no reference of this shape None
+02:36:12   375/508  1096 s  last batragaurav2616/gpt2-finetune-test-skilled-bush-7 read 0.0941591
+02:37:30   400/508  1173 s  last LuN4r3ch0/my_awesome_eli5_clm-model read 0.457713
+02:38:56   425/508  1260 s  last francesca9805/urd-arab-100mb-ppt-Dp-100mb-packed-bfd_seed455 read 89.9835
+02:40:02   450/508  1326 s  last kkasiviswanath/qna_distilgpt2_Dataset_1_v1 read 0.474753
+02:41:30 wrote 473 rows in 1413 s; 35 left
+exit 3
