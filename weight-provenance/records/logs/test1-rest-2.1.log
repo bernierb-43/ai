@@ -1,0 +1,57 @@
+04:06:48 request test1-rest-2 {"task": "impacts", "ids": ["rIsHu009/codeparrot-gpt2-trainer", "GroNLP/gpt2-small-dutch-embeddings", "GroNLP/gpt2-small-dutch", "amitom/DialoGPT-gpt2-TIES"], "only": ["all", "tokens", "positions", "attention", "mlp", "norms", "adapter", "last2", "load:pairs", "load:repeat", "load:place"], "est_seco
+04:06:48 code ea9047f | weightprov 0.2
+04:06:48 time left in this job: 3479 s; this round may use 1500 s
+04:09:06 roots: openai-gpt2 crfm-x21 crfm-x49 crfm-x81 crfm-x343 crfm-x777 german belgpt2 rinna-ja dialogpt kogpt2 uer-zh distilgpt2 gpt2-medium gpt2-large gpt2-xl
+04:09:09   fetched rIsHu009/codeparrot-gpt2-trainer (497 MB in 2 s)
+04:09:34   all              free  124242432  pairs 17.46>15.43 repeat 1.66>0.65 place 17.43>7.91  ref 1.4164  all 0.8755 deg  rank 5.0  23 s
+04:09:52   tokens           free   38400000  pairs 17.46>17.23 repeat 1.66>1.58 place 17.43>16.38  ref 0.0066  all 0.6741 deg  rank 1.3  18 s
+04:10:05   positions        free     786432  pairs 17.46>17.42 repeat 1.66>1.53 place 17.43>17.24  ref 0.0012  all 0.0171 deg  rank 4.8  14 s
+04:10:20   attention        free   28311552  pairs 17.46>15.97 repeat 1.66>0.84 place 17.43>11.67  ref 0.9402  all 0.3631 deg  rank 3.6  15 s
+04:10:36   mlp              free   56623104  pairs 17.46>15.83 repeat 1.66>0.88 place 17.43>11.31  ref 1.3751  all 0.5197 deg  rank 3.8  16 s
+04:10:50   norms            free      38400  pairs 17.46>17.42 repeat 1.66>1.60 place 17.43>17.38  ref 0.0010  all 0.0199 deg  rank None  13 s
+04:11:04   adapter          free     147456  pairs 17.46>16.21 repeat 1.66>1.32 place 17.43>13.90  ref 0.6539  all 3.2762 deg  rank 2.3  15 s
+04:11:15   last2            free   14177280  pairs 17.46>16.34 repeat 1.66>1.62 place 17.43>14.69  ref 0.6987  all 0.2916 deg  rank 2.0  11 s
+04:11:34   load:pairs       free  124242432  pairs 17.46>14.71 repeat 1.66>13.84 place 17.43>14.23  ref 3.4197  all 0.9355 deg  rank 3.6  18 s
+04:11:52   load:repeat      free  124242432  pairs 17.46>17.94 repeat 1.66>0.31 place 17.43>18.41  ref 2.1021  all 0.7606 deg  rank 4.7  19 s
+04:12:11   load:place       free  124242432  pairs 17.46>16.13 repeat 1.66>10.64 place 17.43>2.27  ref 2.6660  all 0.9374 deg  rank 3.6  19 s
+04:12:11 rIsHu009/codeparrot-gpt2-trainer: 11 impacts in 185 s
+04:12:14   fetched GroNLP/gpt2-small-dutch-embeddings (479 MB in 2 s)
+04:12:36   all              free  116562432  pairs 16.40>15.16 repeat 1.32>0.64 place 16.43>7.89  ref 2.8483  all 0.1601 deg  rank 2.5  20 s
+04:12:52   tokens           free   30720000  pairs 16.40>16.26 repeat 1.32>1.26 place 16.43>15.59  ref 0.0030  all 0.1092 deg  rank 1.2  16 s
+04:13:04   positions        free     786432  pairs 16.40>16.38 repeat 1.32>1.30 place 16.43>16.37  ref 0.0000  all 0.0031 deg  rank 4.8  13 s
+04:13:18   attention        free   28311552  pairs 16.40>15.23 repeat 1.32>0.58 place 16.43>11.23  ref 1.6311  all 0.0753 deg  rank 2.0  14 s
+04:13:33   mlp              free   56623104  pairs 16.40>15.23 repeat 1.32>0.72 place 16.43>10.43  ref 2.4206  all 0.1086 deg  rank 2.2  15 s
+04:13:46   norms            free      38400  pairs 16.40>15.95 repeat 1.32>1.09 place 16.43>15.84  ref 0.0355  all 0.0037 deg  rank None  13 s
+04:14:00   adapter          free     147456  pairs 16.40>15.14 repeat 1.32>0.64 place 16.43>12.61  ref 1.1509  all 0.6689 deg  rank 2.2  14 s
+04:14:10   last2            free   14177280  pairs 16.40>15.60 repeat 1.32>1.26 place 16.43>13.84  ref 0.2524  all 0.0618 deg  rank 1.9  10 s
+04:14:27   load:pairs       free  116562432  pairs 16.40>14.03 repeat 1.32>8.11 place 16.43>13.83  ref 2.3227  all 0.1692 deg  rank 2.2  17 s
+04:14:44   load:repeat      free  116562432  pairs 16.40>24.28 repeat 1.32>0.02 place 16.43>24.37  ref 7.5435  all 0.1270 deg  rank 3.3  17 s
+04:15:02   load:place       free  116562432  pairs 16.40>19.91 repeat 1.32>13.88 place 16.43>5.27  ref 7.5506  all 0.1699 deg  rank 1.9  17 s
+04:15:02 GroNLP/gpt2-small-dutch-embeddings: 11 impacts in 171 s
+04:15:05   fetched GroNLP/gpt2-small-dutch (479 MB in 3 s)
+04:15:27   all              free  116562432  pairs 16.92>15.11 repeat 0.84>0.55 place 16.80>7.74  ref 2.6953  all 0.1629 deg  rank 2.2  20 s
+04:15:43   tokens           free   30720000  pairs 16.92>16.72 repeat 0.84>0.76 place 16.80>15.45  ref 0.0141  all 0.1141 deg  rank 1.1  16 s
+04:15:55   positions        free     786432  pairs 16.92>16.90 repeat 0.84>0.83 place 16.80>16.74  ref 0.0001  all 0.0033 deg  rank 4.3  12 s
+04:16:09   attention        free   28311552  pairs 16.92>15.34 repeat 0.84>0.38 place 16.80>10.94  ref 1.3954  all 0.0782 deg  rank 1.8  14 s
+04:16:24   mlp              free   56623104  pairs 16.92>15.22 repeat 0.84>0.48 place 16.80>10.35  ref 2.2987  all 0.1104 deg  rank 1.9  15 s
+04:16:37   norms            free      38400  pairs 16.92>16.35 repeat 0.84>0.73 place 16.80>16.10  ref 0.0458  all 0.0038 deg  rank None  13 s
+04:16:50   adapter          free     147456  pairs 16.92>15.29 repeat 0.84>0.26 place 16.80>12.69  ref 0.8950  all 0.6804 deg  rank 1.9  14 s
+04:17:00   last2            free   14177280  pairs 16.92>15.78 repeat 0.84>0.92 place 16.80>13.77  ref 0.3177  all 0.0641 deg  rank 1.5  10 s
+04:17:18   load:pairs       free  116562432  pairs 16.92>13.99 repeat 0.84>6.52 place 16.80>13.82  ref 2.2598  all 0.1704 deg  rank 2.0  17 s
+04:17:35   load:repeat      free  116562432  pairs 16.92>22.10 repeat 0.84>0.25 place 16.80>22.68  ref 5.0993  all 0.1206 deg  rank 3.0  17 s
+04:17:52   load:place       free  116562432  pairs 16.92>19.89 repeat 0.84>12.04 place 16.80>5.09  ref 7.6394  all 0.1701 deg  rank 1.8  17 s
+04:17:52 GroNLP/gpt2-small-dutch: 11 impacts in 171 s
+04:17:55   fetched amitom/DialoGPT-gpt2-TIES (326 MB in 2 s)
+04:18:20   all              free  124439808  pairs 17.23>14.76 repeat 0.29>0.40 place 16.68>9.62  ref 1.6804  all 0.1905 deg  rank 2.5  23 s
+04:18:37   tokens           free   38597376  pairs 17.23>17.09 repeat 0.29>0.28 place 16.68>15.79  ref 0.0070  all 0.1287 deg  rank 1.2  18 s
+04:18:52   positions        free     786432  pairs 17.23>17.22 repeat 0.29>0.29 place 16.68>16.66  ref 0.0000  all 0.0031 deg  rank 6.9  14 s
+04:19:07   attention        free   28311552  pairs 17.23>15.23 repeat 0.29>0.08 place 16.68>12.82  ref 0.0672  all 0.0869 deg  rank 2.4  15 s
+04:19:23   mlp              free   56623104  pairs 17.23>14.99 repeat 0.29>0.07 place 16.68>11.70  ref 1.1323  all 0.1227 deg  rank 2.3  17 s
+04:19:37   norms            free      38400  pairs 17.23>16.70 repeat 0.29>0.32 place 16.68>16.07  ref 0.0092  all 0.0041 deg  rank None  14 s
+04:19:52   adapter          free     147456  pairs 17.23>15.24 repeat 0.29>0.10 place 16.68>13.26  ref 0.3902  all 0.7552 deg  rank 2.1  15 s
+04:20:04   last2            free   14177280  pairs 17.23>16.10 repeat 0.29>0.37 place 16.68>14.54  ref 0.0150  all 0.0677 deg  rank 1.9  12 s
+04:20:23   load:pairs       free  124439808  pairs 17.23>14.09 repeat 0.29>7.31 place 16.68>13.61  ref 2.9356  all 0.2001 deg  rank 2.3  19 s
+04:20:42   load:repeat      free  124439808  pairs 17.23>22.74 repeat 0.29>0.12 place 16.68>22.05  ref 1.4577  all 0.1430 deg  rank 3.6  19 s
+04:21:01   load:place       free  124439808  pairs 17.23>18.38 repeat 0.29>10.82 place 16.68>6.01  ref 3.3895  all 0.2008 deg  rank 2.0  19 s
+04:21:01 amitom/DialoGPT-gpt2-TIES: 11 impacts in 188 s
+exit 0 (code ea9047f)
