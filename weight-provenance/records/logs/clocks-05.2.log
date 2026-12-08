@@ -1,0 +1,8 @@
+21:21:55 request clocks-05 {"task": "clocks", "ids": ["ma921/gpt2-large_dpo_imdb_noise30_epoch5", "menevia16a/DialoGPT-large-ricksanchez", "openai-community/gpt2-large", "putsan/gpt2-eng-large", "tarsur909/gpt2-large-imdb-sft-1ep-75p", "Aspect11/DialoGPT-Medium-LiSBot", "GabbyDaBUNBUN/DialoGPT-medium-PinkiePie", "Vaneanea/Dia
+21:21:55 code 9084c6c | weightprov 0.2
+21:21:55 time left in this job: 782 s; this round may use 632 s
+21:22:08   fetched openai-community/gpt2-large (3247 MB in 8 s)
+21:43:09 openai-community/gpt2-large: answers yes clocks A,B,C,D, 146 matrices, 1269 s
+21:43:09 left for the next round: 5 (putsan/gpt2-eng-large, tarsur909/gpt2-large-imdb-sft-1ep-75p, Aspect11/DialoGPT-Medium-LiSBot, GabbyDaBUNBUN/DialoGPT-medium-PinkiePie, Vaneanea/DialoGPT-medium-stewie-p-test-1)
+exit 3 (code 9084c6c)
+time is up with work left; push this request again to continue where it stopped
