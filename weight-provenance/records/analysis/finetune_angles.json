@@ -72,7 +72,15 @@
  },
  "difference": {
   "deg": 0.0004,
-  "note": "The two start files hold the same weights: 148 of 148 tensors bit-identical, angle 0 (checked 8 Dec 2026). Losses agree to four digits. So the 0.0004 deg is from the machine or the torch version, not from the start weights or the definition of the angle."
+  "note": "The two start files hold the same weights: 148 of 148 tensors bit-identical, angle 0 (checked 8 Dec 2026). Losses agree to four digits. So the 0.0004 deg is from the machine or the torch version, not from the start weights or the definition of the angle. Confirmed: the same script on a GitHub runner gives 0.3017 deg."
  },
- "ruler": "deg_all pools all 148 tensors (weightprov.two_rulers); deg_blocks_med is the median over the 48 block matrices"
+ "ruler": "deg_all pools all 148 tensors (weightprov.two_rulers); deg_blocks_med is the median over the 48 block matrices",
+ "runner": {
+  "deg_all_step100": 0.3017,
+  "deg_blocks_med_step100": 0.2003,
+  "machine": "GitHub hosted runner (Linux x86-64), torch 2.15.0+cpu",
+  "code": "467711c",
+  "file": "finetune_angles_runner.json",
+  "note": "same script and start file as the rerun on the Mac; reproduces the original 0.3017 deg"
+ }
 }
