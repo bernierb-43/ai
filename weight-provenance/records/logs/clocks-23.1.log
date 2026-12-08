@@ -1,0 +1,21 @@
+21:49:58 request clocks-23 {"task": "clocks", "ids": ["refipsai/MMN11", "rohan-s/AIKipling", "sachalmalick/gpt2-transprop-ft-featherweight", "sahithdehaze/my-trained-model", "sai52/Medical_QA_GPT2", "samhitmantrala/c1", "suchirsalhan/B-GPT-tr-fineweb-intermediate", "tinnguyen/gpt2_toxicity_reduction_finetuned_model_train_refu
+21:49:58 code 9084c6c | weightprov 0.2
+21:49:58 time left in this job: 3479 s; this round may use 3300 s
+21:50:03   fetched openai-community/gpt2 (548 MB in 2 s)
+21:50:07   fetched refipsai/MMN11 (498 MB in 2 s)
+21:53:39 refipsai/MMN11: answers yes clocks A,B,C,D, 50 matrices, 215 s
+21:53:42   fetched rohan-s/AIKipling (498 MB in 2 s)
+21:57:27 rohan-s/AIKipling: answers yes clocks A,B,C,D, 50 matrices, 228 s
+21:57:31   fetched sachalmalick/gpt2-transprop-ft-featherweight (498 MB in 4 s)
+22:01:03 sachalmalick/gpt2-transprop-ft-featherweight: answers yes clocks A,B,C,D, 50 matrices, 217 s
+22:01:08   fetched sahithdehaze/my-trained-model (498 MB in 3 s)
+22:04:44 sahithdehaze/my-trained-model: answers yes clocks A,B,C,D, 51 matrices, 221 s
+22:04:53   fetched sai52/Medical_QA_GPT2 (498 MB in 3 s)
+22:08:23 sai52/Medical_QA_GPT2: answers yes clocks A,B,C,D, 50 matrices, 218 s
+22:08:27   fetched samhitmantrala/c1 (498 MB in 3 s)
+22:12:01 samhitmantrala/c1: answers yes clocks A,B,C,D, 50 matrices, 218 s
+22:12:06   fetched suchirsalhan/B-GPT-tr-fineweb-intermediate (498 MB in 4 s)
+22:15:39 suchirsalhan/B-GPT-tr-fineweb-intermediate: answers yes clocks A,B,C,D, 50 matrices, 218 s
+22:15:43   fetched tinnguyen/gpt2_toxicity_reduction_finetuned_model_train_refusal_prompt_engineer_1_epochs (498 MB in 3 s)
+22:19:23 tinnguyen/gpt2_toxicity_reduction_finetuned_model_train_refusal_prompt_engineer_1_epochs: answers yes clocks A,B,C,D, 50 matrices, 223 s
+exit 0 (code 9084c6c)
