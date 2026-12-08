@@ -1,0 +1,81 @@
+name: weight provenance
+
+# Runs request files from weight-provenance/requests, one job per request, and commits the records.
+# A run starts when request files are pushed to main, or from the Actions tab with the
+# "Run workflow" button.
+on:
+  push:
+    branches: [main]
+    paths: ['weight-provenance/requests/*.json']
+  workflow_dispatch:
+    inputs:
+      request:
+        description: 'Request file name under weight-provenance/requests'
+        required: true
+        default: 'sweep-gpt2-a.json'
+
+permissions:
+  contents: write
+
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      requests: ${{ steps.find.outputs.requests }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - id: find
+        env:
+          REQ: ${{ github.event.inputs.request }}
+        run: |
+          if [ -n "$REQ" ]; then files="$REQ"; else files=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'weight-provenance/requests/*.json' | xargs -r -n1 basename); fi
+          echo "requests=$(printf '%s\n' $files | python3 -c 'import sys, json; print(json.dumps([x.strip() for x in sys.stdin if x.strip()]))')" >> "$GITHUB_OUTPUT"
+  run:
+    needs: list
+    if: needs.list.outputs.requests != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        request: ${{ fromJson(needs.list.outputs.requests) }}
+    env:
+      BRANCH: ${{ github.ref_name }}
+      REQUEST: ${{ matrix.request }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: install
+        run: |
+          python -m pip install -q numpy scipy
+          if grep -q '"impacts"' "weight-provenance/requests/$REQUEST"; then python -m pip install -q torch --index-url https://download.pytorch.org/whl/cpu; fi
+      - name: run
+        working-directory: weight-provenance
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          name=$(basename "$REQUEST" .json)
+          mkdir -p records/logs
+          save() {
+            git add records
+            git commit -q -m "records: $1" || return 0
+            for try in 1 2 3 4 5 6; do
+              git pull -q --rebase origin "$BRANCH" && git push -q origin "HEAD:$BRANCH" && return 0
+              sleep $((try * 7))
+            done
+            return 1
+          }
+          for round in 1 2 3; do
+            set +e
+            python run_request.py "requests/$REQUEST" 2>&1 | tail -n 300 > "records/logs/$name.$round.log"
+            code=${PIPESTATUS[0]}
+            set -e
+            echo "exit $code" >> "records/logs/$name.$round.log"
+            save "$name round $round"
+            [ "$code" -eq 3 ] || break
+          done

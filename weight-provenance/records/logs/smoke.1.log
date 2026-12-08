@@ -1,0 +1,19 @@
+01:15:28 request {"task": "sweep", "filters": ["base_model:finetune:openai-community/gpt2"], "limit": 12, "max_seconds": 400, "workers": 4}
+01:15:34 root openai-gpt2  openai-community/gpt2  12 layers
+01:15:42 root crfm-x21     stanford-crfm/alias-gpt2-small-x21  12 layers
+01:15:49 root crfm-x49     stanford-crfm/battlestar-gpt2-small-x49  12 layers
+01:15:57 root crfm-x81     stanford-crfm/caprica-gpt2-small-x81  12 layers
+01:16:05 root crfm-x343    stanford-crfm/darkmatter-gpt2-small-x343  12 layers
+01:16:13 root crfm-x777    stanford-crfm/expanse-gpt2-small-x777  12 layers
+01:16:21 root german       dbmdz/german-gpt2  12 layers
+01:16:32 root belgpt2      antoiloui/belgpt2  12 layers
+01:16:40 root rinna-ja     rinna/japanese-gpt2-small  12 layers
+01:16:46 root dialogpt     microsoft/DialoGPT-small  12 layers
+01:17:07 root kogpt2       skt/kogpt2-base-v2  12 layers
+01:17:08 root ai-forever/rugpt3small_based_on_gpt2 unreadable: not a safetensors file or a PyTorch zip file (older pickle formats are not read)
+01:17:24 root uer-zh       uer/gpt2-chinese-cluecorpussmall  12 layers
+01:17:25 root asi/gpt-fr-cased-small unreadable: not a safetensors file or a PyTorch zip file (older pickle formats are not read)
+01:17:25 12 models listed, 12 to do
+01:18:54    12/12  89 s  last mlx-community/gpt2-base-mlx read 0.0
+01:18:54 wrote 12 rows in 89 s; 0 left
+exit 0

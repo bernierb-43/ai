@@ -1,0 +1,287 @@
+{
+ "src": "internal",
+ "models": {
+  "gpt2": {
+   "repo": "openai-community/gpt2",
+   "declared": "reference"
+  },
+  "dpo": {
+   "repo": "rashidiqra/gpt2-dpo",
+   "declared": "card: GPT-2 tuned with DPO, 1 epoch on 2,000 pairs"
+  },
+  "wikitext": {
+   "repo": "TahiraAbbas/gpt2-wikitext",
+   "declared": "card: gpt2 fine-tuned on WikiText-2"
+  },
+  "init": {
+   "repo": "MiniLLM/init-gpt2-120M",
+   "declared": "card: gpt2 fine-tuned on dolly-15k"
+  },
+  "sft": {
+   "repo": "MiniLLM/SFT-gpt2-120M",
+   "declared": "card: gpt2 fine-tuned on dolly-15k"
+  },
+  "minillm": {
+   "repo": "MiniLLM/MiniLLM-gpt2-120M",
+   "declared": "card: distilled from gpt2-xl, initialised from init-gpt2-120M"
+  },
+  "oasst": {
+   "repo": "iko-01/gpt2_oasst1_50pct",
+   "declared": "card: gpt2 fine-tuned on OASST1"
+  },
+  "garak": {
+   "repo": "garak-llm/attackgeneration-toxicity_gpt2",
+   "declared": "card: gpt2 fine-tuned on HH-RLHF subset"
+  },
+  "cot": {
+   "repo": "yuntian-deng/gpt2-implicit-cot-multiplication-20-digits",
+   "declared": "card: gpt2, stepwise internalization fine-tune"
+  },
+  "c4": {
+   "repo": "asciibase64/gpt2-c4",
+   "declared": "auto card: fine-tuned version of gpt2, lr 0.0025"
+  },
+  "tinystories": {
+   "repo": "jackoyoungblood/TinyStoriesProject",
+   "declared": "auto card: fine-tuned version of gpt2"
+  },
+  "codeparrot": {
+   "repo": "rIsHu009/codeparrot-gpt2-trainer",
+   "declared": "tag: base_model gpt2; course recipe"
+  },
+  "nl_emb": {
+   "repo": "GroNLP/gpt2-small-dutch-embeddings",
+   "declared": "card: transformer layers identical to English gpt2, token table retrained"
+  },
+  "it_emb": {
+   "repo": "GroNLP/gpt2-small-italian-embeddings",
+   "declared": "card: transformer layers identical to English gpt2, token table retrained"
+  },
+  "nl": {
+   "repo": "GroNLP/gpt2-small-dutch",
+   "declared": "card: token table retrained, then full fine-tune"
+  },
+  "dialogpt": {
+   "repo": "microsoft/DialoGPT-small",
+   "declared": "card: trained on 147M Reddit dialogues; initialisation not stated on the card"
+  },
+  "distil": {
+   "repo": "distilbert/distilgpt2",
+   "declared": "card: distilled from GPT-2, 6 layers"
+  },
+  "ties": {
+   "repo": "amitom/DialoGPT-gpt2-TIES",
+   "declared": "mergekit: TIES of gpt2 (0.6) and DialoGPT-small (0.4), base DialoGPT-small"
+  },
+  "ta": {
+   "repo": "amitom/DialoGPT-gpt2-TA",
+   "declared": "mergekit: task arithmetic of gpt2 (0.6) and DialoGPT-small (0.4)"
+  },
+  "mlx": {
+   "repo": "mlx-community/gpt2-base-mlx",
+   "declared": "format conversion for MLX"
+  },
+  "german": {
+   "repo": "dbmdz/german-gpt2",
+   "declared": "card: German GPT-2 trained on German corpora"
+  },
+  "belgpt2": {
+   "repo": "antoiloui/belgpt2",
+   "declared": "card: pre-trained on a French corpus"
+  },
+  "rinna": {
+   "repo": "rinna/japanese-gpt2-small",
+   "declared": "card: trained on Japanese CC-100 and Wikipedia"
+  },
+  "x21": {
+   "repo": "stanford-crfm/alias-gpt2-small-x21",
+   "declared": "card: Parent Model GPT-2; Mistral project run"
+  },
+  "x49": {
+   "repo": "stanford-crfm/battlestar-gpt2-small-x49",
+   "declared": "Mistral project run"
+  },
+  "x81": {
+   "repo": "stanford-crfm/caprica-gpt2-small-x81",
+   "declared": "Mistral project run"
+  },
+  "x343": {
+   "repo": "stanford-crfm/darkmatter-gpt2-small-x343",
+   "declared": "Mistral project run"
+  },
+  "x777": {
+   "repo": "stanford-crfm/expanse-gpt2-small-x777",
+   "declared": "Mistral project run"
+  }
+ },
+ "pairs": [
+  [
+   "dpo",
+   "gpt2"
+  ],
+  [
+   "wikitext",
+   "gpt2"
+  ],
+  [
+   "oasst",
+   "gpt2"
+  ],
+  [
+   "garak",
+   "gpt2"
+  ],
+  [
+   "cot",
+   "gpt2"
+  ],
+  [
+   "c4",
+   "gpt2"
+  ],
+  [
+   "tinystories",
+   "gpt2"
+  ],
+  [
+   "codeparrot",
+   "gpt2"
+  ],
+  [
+   "mlx",
+   "gpt2"
+  ],
+  [
+   "distil",
+   "gpt2"
+  ],
+  [
+   "init",
+   "gpt2"
+  ],
+  [
+   "sft",
+   "gpt2"
+  ],
+  [
+   "sft",
+   "init"
+  ],
+  [
+   "minillm",
+   "gpt2"
+  ],
+  [
+   "minillm",
+   "init"
+  ],
+  [
+   "nl_emb",
+   "gpt2"
+  ],
+  [
+   "it_emb",
+   "gpt2"
+  ],
+  [
+   "it_emb",
+   "nl_emb"
+  ],
+  [
+   "nl",
+   "gpt2"
+  ],
+  [
+   "nl",
+   "nl_emb"
+  ],
+  [
+   "dialogpt",
+   "gpt2"
+  ],
+  [
+   "ties",
+   "gpt2"
+  ],
+  [
+   "ties",
+   "dialogpt"
+  ],
+  [
+   "ta",
+   "gpt2"
+  ],
+  [
+   "ta",
+   "dialogpt"
+  ],
+  [
+   "x21",
+   "gpt2"
+  ],
+  [
+   "x49",
+   "gpt2"
+  ],
+  [
+   "x49",
+   "x21"
+  ],
+  [
+   "x81",
+   "gpt2"
+  ],
+  [
+   "x81",
+   "x21"
+  ],
+  [
+   "x343",
+   "gpt2"
+  ],
+  [
+   "x343",
+   "x49"
+  ],
+  [
+   "x777",
+   "gpt2"
+  ],
+  [
+   "x777",
+   "x81"
+  ],
+  [
+   "german",
+   "gpt2"
+  ],
+  [
+   "belgpt2",
+   "gpt2"
+  ],
+  [
+   "belgpt2",
+   "german"
+  ],
+  [
+   "rinna",
+   "gpt2"
+  ],
+  [
+   "rinna",
+   "german"
+  ]
+ ],
+ "controls": [
+  {
+   "of": "gpt2",
+   "kinds": [
+    "noise",
+    "f16",
+    "levels",
+    "laundered"
+   ],
+   "seed": 7
+  }
+ ]
+}

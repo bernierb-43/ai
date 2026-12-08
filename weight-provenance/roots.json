@@ -1,0 +1,82 @@
+[
+ {
+  "id": "openai-gpt2",
+  "repo": "openai-community/gpt2",
+  "note": "OpenAI GPT-2 small"
+ },
+ {
+  "id": "crfm-x21",
+  "repo": "stanford-crfm/alias-gpt2-small-x21",
+  "note": "Stanford CRFM Mistral run, seed 21"
+ },
+ {
+  "id": "crfm-x49",
+  "repo": "stanford-crfm/battlestar-gpt2-small-x49",
+  "note": "seed 49"
+ },
+ {
+  "id": "crfm-x81",
+  "repo": "stanford-crfm/caprica-gpt2-small-x81",
+  "note": "seed 81"
+ },
+ {
+  "id": "crfm-x343",
+  "repo": "stanford-crfm/darkmatter-gpt2-small-x343",
+  "note": "seed 343"
+ },
+ {
+  "id": "crfm-x777",
+  "repo": "stanford-crfm/expanse-gpt2-small-x777",
+  "note": "seed 777"
+ },
+ {
+  "id": "german",
+  "repo": "dbmdz/german-gpt2",
+  "note": "German GPT-2"
+ },
+ {
+  "id": "belgpt2",
+  "repo": "antoiloui/belgpt2",
+  "note": "French GPT-2"
+ },
+ {
+  "id": "rinna-ja",
+  "repo": "rinna/japanese-gpt2-small",
+  "note": "Japanese GPT-2 small"
+ },
+ {
+  "id": "dialogpt",
+  "repo": "microsoft/DialoGPT-small",
+  "note": "DialoGPT small"
+ },
+ {
+  "id": "kogpt2",
+  "repo": "skt/kogpt2-base-v2",
+  "note": "Korean GPT-2"
+ },
+ {
+  "id": "uer-zh",
+  "repo": "uer/gpt2-chinese-cluecorpussmall",
+  "note": "Chinese GPT-2"
+ },
+ {
+  "id": "distilgpt2",
+  "repo": "distilbert/distilgpt2",
+  "note": "DistilGPT2, 6 layers"
+ },
+ {
+  "id": "gpt2-medium",
+  "repo": "openai-community/gpt2-medium",
+  "note": "OpenAI GPT-2 medium"
+ },
+ {
+  "id": "gpt2-large",
+  "repo": "openai-community/gpt2-large",
+  "note": "OpenAI GPT-2 large"
+ },
+ {
+  "id": "gpt2-xl",
+  "repo": "openai-community/gpt2-xl",
+  "note": "OpenAI GPT-2 XL"
+ }
+]
