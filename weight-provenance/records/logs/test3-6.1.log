@@ -1,0 +1,47 @@
+04:21:46 request test3-6 {"task": "impacts", "ids": ["yuntian-deng/gpt2-implicit-cot-multiplication-20-digits", "asciibase64/gpt2-c4", "jackoyoungblood/TinyStoriesProject"], "prefix": "text3:,match3:", "est_seconds": 700, "max_seconds": 1500}
+04:21:46 code ea9047f | weightprov 0.2
+04:21:46 time left in this job: 3479 s; this round may use 1500 s
+04:23:03 roots: openai-gpt2 crfm-x21 crfm-x49 crfm-x81 crfm-x343 crfm-x777 german belgpt2 rinna-ja dialogpt kogpt2 uer-zh distilgpt2 gpt2-medium gpt2-large gpt2-xl
+04:23:08   fetched yuntian-deng/gpt2-implicit-cot-multiplication-20-digits (498 MB in 4 s)
+04:24:21   text3:time       free  124439808  pairs 32.70>28.53 repeat 33.47>28.47 place 33.12>28.42  ref 4.4336  all 0.0519 deg  rank 1.9  55 s  themes time -4.63 spac -4.65 pers -4.71 numb -4.09 cont -4.64
+04:25:15   text3:space      free  124439808  pairs 32.70>28.53 repeat 33.47>28.47 place 33.12>28.43  ref 4.4325  all 0.0517 deg  rank 1.9  53 s  themes time -4.63 spac -4.65 pers -4.71 numb -4.09 cont -4.64
+04:26:07   text3:persona    free  124439808  pairs 32.70>28.52 repeat 33.47>28.46 place 33.12>28.39  ref 4.4025  all 0.0517 deg  rank 1.9  53 s  themes time -4.65 spac -4.67 pers -4.74 numb -4.11 cont -4.66
+04:27:00   text3:numbers    free  124439808  pairs 32.70>28.65 repeat 33.47>28.61 place 33.12>28.63  ref 4.8209  all 0.0519 deg  rank 2.0  52 s  themes time -4.47 spac -4.49 pers -4.55 numb -3.98 cont -4.48
+04:27:52   text3:control    free  124439808  pairs 32.70>28.53 repeat 33.47>28.46 place 33.12>28.36  ref 4.3940  all 0.0524 deg  rank 2.0  53 s  themes time -4.66 spac -4.68 pers -4.75 numb -4.12 cont -4.68
+04:28:29   match3:all       free  124439808  pairs 32.70>31.69 repeat 33.47>32.39 place 33.12>32.09  ref 0.0160  all 0.0025 deg  rank 2.1  37 s  steps 0.297 gain 1.037 yes  themes time -1.10 spac -1.10 pers -1.11 numb -0.89 cont -1.10
+04:29:30   match3:tokens    free   38597376  pairs 32.70>32.22 repeat 33.47>32.94 place 33.12>31.60  ref 0.0000  all 0.0739 deg  rank 3.3  60 s  steps 6.484 gain 1.002 yes  themes time -0.44 spac -0.42 pers -0.43 numb -0.40 cont -0.43
+04:30:02   match3:positions free     786432  pairs 32.70>31.71 repeat 33.47>32.49 place 33.12>32.09  ref 0.0124  all 0.0222 deg  rank 3.9  32 s  steps 0.109 gain 1.069 yes  themes time -1.12 spac -1.12 pers -1.14 numb -0.90 cont -1.11
+04:30:35   match3:attention free   28311552  pairs 32.70>31.70 repeat 33.47>32.40 place 33.12>32.11  ref 0.0161  all 0.0042 deg  rank 2.3  33 s  steps 0.344 gain 1.023 yes  themes time -1.08 spac -1.09 pers -1.09 numb -0.87 cont -1.08
+04:31:10   match3:mlp       free   56623104  pairs 32.70>31.71 repeat 33.47>32.41 place 33.12>32.11  ref 0.0149  all 0.0032 deg  rank 2.0  35 s  steps 0.312 gain 1.019 yes  themes time -1.07 spac -1.08 pers -1.09 numb -0.88 cont -1.07
+04:31:44   match3:norms     free      38400  pairs 32.70>31.71 repeat 33.47>32.46 place 33.12>32.13  ref 0.0185  all 0.0022 deg  rank None  34 s  steps 0.406 gain 1.007 yes  themes time -1.12 spac -1.14 pers -1.13 numb -0.88 cont -1.12
+04:32:17   match3:last2     free   14177280  pairs 32.70>31.70 repeat 33.47>32.34 place 33.12>32.09  ref 0.0147  all 0.0070 deg  rank 2.1  32 s  steps 0.203 gain 1.021 yes  themes time -1.04 spac -1.04 pers -1.05 numb -0.94 cont -1.04
+04:32:17 yuntian-deng/gpt2-implicit-cot-multiplication-20-digits: 12 impacts in 553 s
+04:32:21   fetched asciibase64/gpt2-c4 (498 MB in 4 s)
+04:33:32   text3:time       free  124439808  pairs 17.24>17.21 repeat 4.45>3.97 place 16.67>16.58  ref 0.0822  all 0.1569 deg  rank 3.8  54 s  themes time -0.73 spac -0.21 pers -0.11 numb +0.03 cont -0.07
+04:34:26   text3:space      free  124439808  pairs 17.24>17.16 repeat 4.45>3.99 place 16.67>16.49  ref 0.1436  all 0.1538 deg  rank 3.3  55 s  themes time -0.25 spac -0.57 pers -0.10 numb -0.04 cont -0.11
+04:35:21   text3:persona    free  124439808  pairs 17.24>17.20 repeat 4.45>4.32 place 16.67>16.68  ref 0.0356  all 0.1574 deg  rank 3.7  55 s  themes time -0.11 spac -0.09 pers -0.51 numb -0.00 cont -0.13
+04:36:16   text3:numbers    free  124439808  pairs 17.24>17.28 repeat 4.45>4.09 place 16.67>16.61  ref 0.0144  all 0.1756 deg  rank 3.9  54 s  themes time +0.04 spac +0.00 pers -0.01 numb -1.83 cont +0.02
+04:37:10   text3:control    free  124439808  pairs 17.24>17.19 repeat 4.45>4.50 place 16.67>16.65  ref 0.0691  all 0.1594 deg  rank 3.4  54 s  themes time -0.17 spac -0.22 pers -0.12 numb +0.02 cont -0.57
+04:38:02   match3:all       free  124439808  pairs 17.24>16.41 repeat 4.45>4.87 place 16.67>15.46  ref 0.0034  all 0.0546 deg  rank 2.6  52 s  steps 3.719 gain 1.003 yes  themes time -0.03 spac -0.02 pers -0.02 numb -0.01 cont -0.02
+04:38:58   match3:tokens    free   38597376  pairs 17.24>16.86 repeat 4.45>4.21 place 16.67>14.98  ref 0.0047  all 1.4194 deg  rank 1.2  57 s  steps 5.312 gain 1.003 yes  themes time +0.01 spac +0.03 pers -0.00 numb +0.00 cont -0.00
+04:39:31   match3:positions free     786432  pairs 17.24>16.66 repeat 4.45>4.92 place 16.67>15.18  ref 0.0162  all 0.1432 deg  rank 5.8  33 s  steps 0.375 gain 1.029 yes  themes time -0.00 spac -0.04 pers -0.04 numb +0.02 cont +0.02
+04:40:11   match3:attention free   28311552  pairs 17.24>16.37 repeat 4.45>4.90 place 16.67>15.48  ref 0.0038  all 0.0490 deg  rank 2.9  39 s  steps 2.719 gain 1.003 yes  themes time -0.02 spac -0.02 pers -0.02 numb -0.01 cont -0.02
+04:41:06   match3:mlp       free   56623104  pairs 17.24>16.43 repeat 4.45>4.92 place 16.67>15.47  ref 0.0038  all 0.0761 deg  rank 2.2  56 s  steps 6.172 gain 1.001 yes  themes time -0.03 spac -0.01 pers -0.02 numb -0.01 cont -0.02
+04:44:07   match3:norms     free      38400  pairs 17.24>16.36 repeat 4.45>5.07 place 16.67>15.63  ref 0.0298  all 0.3411 deg  rank None  181 s  steps 48 gain 0.938 no  themes time -0.03 spac +0.01 pers -0.01 numb +0.01 cont +0.02
+04:44:48   match3:last2     free   14177280  pairs 17.24>16.47 repeat 4.45>4.57 place 16.67>15.41  ref 0.0029  all 0.1751 deg  rank 2.3  41 s  steps 3.797 gain 1.002 yes  themes time +0.03 spac +0.04 pers +0.03 numb +0.02 cont +0.03
+04:44:48 asciibase64/gpt2-c4: 12 impacts in 751 s
+04:44:52   fetched jackoyoungblood/TinyStoriesProject (498 MB in 4 s)
+04:46:02   text3:time       free  124439808  pairs 17.80>17.11 repeat 17.60>17.03 place 16.66>15.94  ref 0.6390  all 0.2192 deg  rank 4.4  53 s  themes time -1.32 spac -0.05 pers +0.07 numb -0.50 cont -0.20
+04:46:54   text3:space      free  124439808  pairs 17.80>17.35 repeat 17.60>17.33 place 16.66>16.08  ref 1.3630  all 0.2070 deg  rank 4.1  52 s  themes time +0.07 spac -0.80 pers +0.50 numb +0.39 cont +0.55
+04:47:45   text3:persona    free  124439808  pairs 17.80>17.91 repeat 17.60>17.81 place 16.66>16.84  ref 0.6329  all 0.2222 deg  rank 4.4  52 s  themes time -0.07 spac +0.13 pers -1.04 numb -0.31 cont -0.09
+04:48:37   text3:numbers    free  124439808  pairs 17.80>17.09 repeat 17.60>16.89 place 16.66>16.14  ref 0.5686  all 0.1933 deg  rank 3.0  52 s  themes time +0.77 spac +0.88 pers +0.65 numb -4.98 cont +0.75
+04:49:28   text3:control    free  124439808  pairs 17.80>16.98 repeat 17.60>16.84 place 16.66>16.08  ref 0.7267  all 0.2124 deg  rank 4.5  51 s  themes time -0.22 spac -0.07 pers +0.51 numb +0.96 cont -0.13
+04:50:04   match3:all       free  124439808  pairs 17.80>16.72 repeat 17.60>16.69 place 16.66>15.64  ref 0.0071  all 0.0137 deg  rank 1.8  35 s  steps 0.516 gain 1.016 yes  themes time -0.03 spac -0.02 pers +0.01 numb -0.10 cont -0.01
+04:50:49   match3:tokens    free   38597376  pairs 17.80>17.51 repeat 17.60>17.33 place 16.66>14.95  ref 0.0089  all 1.3957 deg  rank 1.0  45 s  steps 3.234 gain 1.000 yes  themes time +0.02 spac +0.02 pers -0.00 numb -0.06 cont +0.03
+04:51:20   match3:positions free     786432  pairs 17.80>16.80 repeat 17.60>16.64 place 16.66>15.50  ref 0.0383  all 0.0911 deg  rank 2.4  31 s  steps 0.172 gain 1.082 yes  themes time -0.04 spac -0.01 pers +0.01 numb +0.03 cont +0.06
+04:51:51   match3:attention free   28311552  pairs 17.80>16.70 repeat 17.60>16.68 place 16.66>15.66  ref 0.0036  all 0.0190 deg  rank 2.0  32 s  steps 0.594 gain 1.013 yes  themes time -0.03 spac -0.01 pers +0.01 numb -0.13 cont -0.01
+04:52:24   match3:mlp       free   56623104  pairs 17.80>16.73 repeat 17.60>16.69 place 16.66>15.65  ref 0.0101  all 0.0144 deg  rank 1.7  32 s  steps 0.531 gain 1.007 yes  themes time -0.03 spac -0.03 pers +0.02 numb -0.09 cont -0.01
+04:55:05   match3:norms     free      38400  pairs 17.80>16.72 repeat 17.60>16.65 place 16.66>15.69  ref 0.0368  all 0.4899 deg  rank None  161 s  steps 38.141 gain 1.000 yes  themes time -0.07 spac -0.01 pers +0.04 numb -0.15 cont -0.02
+04:55:36   match3:last2     free   14177280  pairs 17.80>16.82 repeat 17.60>16.71 place 16.66>15.58  ref 0.0365  all 0.0793 deg  rank 1.6  31 s  steps 0.875 gain 1.012 yes  themes time -0.01 spac +0.00 pers +0.03 numb -0.15 cont -0.01
+04:55:36 jackoyoungblood/TinyStoriesProject: 12 impacts in 648 s
+exit 0 (code ea9047f)
