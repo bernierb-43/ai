@@ -1,0 +1,28 @@
+03:55:12 request canary {"task": "impacts", "ids": ["openai-community/gpt2", "dbmdz/german-gpt2"], "prefix": "text3:,match3:", "est_seconds": 700, "max_seconds": 1500}
+03:55:12 code 3f14ecd | weightprov 0.2
+03:55:12 time left in this job: 3479 s; this round may use 1500 s
+03:55:51 roots: openai-gpt2 crfm-x21 crfm-x49 crfm-x81 crfm-x343 crfm-x777 german belgpt2 rinna-ja dialogpt kogpt2 uer-zh distilgpt2 gpt2-medium gpt2-large gpt2-xl
+03:55:53   fetched openai-community/gpt2 (548 MB in 2 s)
+03:56:28   text3:time       free  124439808  pairs 16.13>16.02 repeat 0.38>0.32 place 15.74>15.66  ref 0.1270  all 0.0318 deg  rank 3.2  27 s  themes time -0.53 spac -0.26 pers -0.20 numb -0.04 cont -0.23
+03:56:54   text3:space      free  124439808  pairs 16.13>16.12 repeat 0.38>0.35 place 15.74>15.77  ref 0.1639  all 0.0317 deg  rank 2.7  26 s  themes time -0.28 spac -0.52 pers -0.18 numb -0.07 cont -0.23
+03:57:20   text3:persona    free  124439808  pairs 16.13>16.19 repeat 0.38>0.34 place 15.74>15.85  ref 0.1046  all 0.0321 deg  rank 3.0  26 s  themes time -0.18 spac -0.18 pers -0.42 numb -0.02 cont -0.22
+03:57:46   text3:numbers    free  124439808  pairs 16.13>16.11 repeat 0.38>0.34 place 15.74>15.74  ref 0.0107  all 0.0365 deg  rank 3.1  26 s  themes time -0.09 spac -0.07 pers -0.03 numb -1.37 cont -0.07
+03:58:13   text3:control    free  124439808  pairs 16.13>16.29 repeat 0.38>0.32 place 15.74>15.95  ref 0.1730  all 0.0323 deg  rank 2.6  27 s  themes time -0.18 spac -0.22 pers -0.16 numb +0.00 cont -0.69
+03:58:43   match3:all       free  124439808  pairs 16.13>15.30 repeat 0.38>0.59 place 15.74>14.56  ref 0.0096  all 0.0170 deg  rank 2.0  29 s  steps 5.766 gain 1.001 yes  themes time -0.04 spac -0.01 pers -0.02 numb -0.03 cont -0.01
+03:59:09   match3:tokens    free   38597376  pairs 16.13>15.91 repeat 0.38>0.36 place 15.74>13.94  ref 0.0216  all 0.2794 deg  rank 1.2  26 s  steps 5.125 gain 1.002 yes  themes time +0.03 spac +0.03 pers +0.05 numb +0.00 cont +0.04
+03:59:30   match3:positions free     786432  pairs 16.13>15.58 repeat 0.38>0.61 place 15.74>14.33  ref 0.0128  all 0.2564 deg  rank 7.5  21 s  steps 5.406 gain 1.000 yes  themes time -0.02 spac +0.00 pers +0.00 numb +0.04 cont +0.02
+03:59:55   match3:attention free   28311552  pairs 16.13>15.30 repeat 0.38>0.61 place 15.74>14.55  ref 0.0046  all 0.0229 deg  rank 1.9  25 s  steps 7.562 gain 1.001 yes  themes time -0.04 spac -0.01 pers -0.02 numb -0.01 cont -0.01
+04:00:21   match3:mlp       free   56623104  pairs 16.13>15.28 repeat 0.38>0.60 place 15.74>14.58  ref 0.0133  all 0.0181 deg  rank 2.0  26 s  steps 6.484 gain 1.001 yes  themes time -0.04 spac -0.01 pers -0.02 numb -0.04 cont -0.00
+04:00:44   match3:norms     free      38400  pairs 16.13>15.20 repeat 0.38>0.64 place 15.74>14.64  ref 0.0577  all 0.0105 deg  rank None  23 s  steps 6.438 gain 1.000 yes  themes time -0.06 spac +0.02 pers +0.01 numb -0.08 cont +0.01
+04:01:05   match3:last2     free   14177280  pairs 16.13>15.49 repeat 0.38>0.57 place 15.74>14.39  ref 0.0075  all 0.0516 deg  rank 2.0  21 s  steps 5.375 gain 1.002 yes  themes time +0.00 spac +0.03 pers +0.02 numb -0.01 cont +0.03
+04:01:05 openai-community/gpt2: 12 impacts in 314 s
+04:01:06   fetched dbmdz/german-gpt2 (509 MB in 1 s)
+04:01:49   match3:all       free  124052736  pairs 16.51>15.69 repeat 1.76>2.14 place 17.01>15.69  ref 0.0725  all 0.0193 deg  rank 1.8  40 s  steps 13.0 gain 1.001 yes
+04:02:09   match3:tokens    free   38603520  pairs 16.51>16.25 repeat 1.76>1.66 place 17.01>15.32  ref 0.0154  all 0.1697 deg  rank 1.1  21 s  steps 5.062 gain 1.002 yes
+04:02:28   match3:positions free     393216  pairs 16.51>15.94 repeat 1.76>3.24 place 17.01>15.09  ref 0.1165  all 0.1561 deg  rank 12.0  18 s  steps 6.594 gain 1.002 yes
+04:03:00   match3:attention free   28311552  pairs 16.51>15.68 repeat 1.76>2.26 place 17.01>15.68  ref 0.0807  all 0.0201 deg  rank 2.1  32 s  steps 14.359 gain 1.001 yes
+04:03:45   match3:mlp       free   56623104  pairs 16.51>15.65 repeat 1.76>2.17 place 17.01>15.72  ref 0.0885  all 0.0241 deg  rank 1.4  45 s  steps 20.547 gain 1.000 yes
+04:04:02   match3:norms     free      38400  pairs 16.51>15.52 repeat 1.76>2.39 place 17.01>15.79  ref 0.1399  all 0.0049 deg  rank None  17 s  steps 5.391 gain 1.000 yes
+04:04:20   match3:last2     free   14177280  pairs 16.51>15.83 repeat 1.76>1.99 place 17.01>15.65  ref 0.0941  all 0.0359 deg  rank 1.8  18 s  steps 7.703 gain 1.002 yes
+04:04:20 dbmdz/german-gpt2: 7 impacts in 195 s
+exit 0 (code 3f14ecd)
