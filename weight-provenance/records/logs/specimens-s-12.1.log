@@ -1,0 +1,12 @@
+22:17:27 request specimens-s-12 {"task": "specimens", "ids": ["Vamsi002/albanian-gpt2", "Vizzy/CA_plates_fine-tuned_gpt2_minimal_test", "aicinema69/gpt2-growing-large", "akhooli/gpt2-small-arabic-poetry", "ali77sina/tmp_trainer", "anilaimlops/gita-text-generation-gpt2", "aoifeodriscoll/ger-model-test-learnerdataset", "aortiz11/cle
+22:17:27 code 9084c6c | weightprov 0.2
+22:17:27 time left in this job: 3479 s; this round may use 3300 s
+22:17:28 Vamsi002/albanian-gpt2: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+22:17:30 Vizzy/CA_plates_fine-tuned_gpt2_minimal_test: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+22:17:32 aicinema69/gpt2-growing-large: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+22:17:34 akhooli/gpt2-small-arabic-poetry: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+22:17:37 ali77sina/tmp_trainer: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 3 s
+22:17:39 anilaimlops/gita-text-generation-gpt2: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+22:17:41 aoifeodriscoll/ger-model-test-learnerdataset: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+22:17:44 aortiz11/clearml-test: wpe.weight, h.0.attn.c_proj.weight, h.11.attn.c_proj.weight in 2 s
+exit 0 (code 9084c6c)
