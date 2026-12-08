@@ -1,0 +1,22 @@
+21:50:08 request clocks-24 {"task": "clocks", "ids": ["truworthai/test44", "tsureshrao1/gita-text-generation-gpt2", "w11wo/indo-gpt2-small", "wu981526092/MMB8", "yedi-hu/replace_gpt2_cola_gpt2_mnli_mask", "yuntian-deng/gpt2-explicit-cot-multiplication-20-digits", "yuntian-deng/gpt2-implicit-cot-multiplication-20-digits", "Par
+21:50:08 code 9084c6c | weightprov 0.2
+21:50:08 time left in this job: 3479 s; this round may use 3300 s
+21:50:14   fetched openai-community/gpt2 (548 MB in 4 s)
+21:50:21   fetched truworthai/test44 (498 MB in 4 s)
+21:53:31 truworthai/test44: answers yes clocks A,B,C,D, 50 matrices, 196 s
+21:53:37   fetched tsureshrao1/gita-text-generation-gpt2 (498 MB in 4 s)
+21:56:50 tsureshrao1/gita-text-generation-gpt2: answers yes clocks A,B,C,D, 50 matrices, 199 s
+21:56:59   fetched w11wo/indo-gpt2-small (510 MB in 8 s)
+22:00:11 w11wo/indo-gpt2-small: answers yes clocks A,B,C,D, 50 matrices, 200 s
+22:00:17   fetched wu981526092/MMB8 (498 MB in 5 s)
+22:03:35 wu981526092/MMB8: answers yes clocks A,B,C,D, 50 matrices, 204 s
+22:03:39   fetched yedi-hu/replace_gpt2_cola_gpt2_mnli_mask (249 MB in 2 s)
+22:06:53 yedi-hu/replace_gpt2_cola_gpt2_mnli_mask: answers yes clocks A,B,C,D, 50 matrices, 198 s
+22:07:00   fetched yuntian-deng/gpt2-explicit-cot-multiplication-20-digits (498 MB in 6 s)
+22:10:17 yuntian-deng/gpt2-explicit-cot-multiplication-20-digits: answers yes clocks A,B,C,D, 50 matrices, 204 s
+22:10:24   fetched yuntian-deng/gpt2-implicit-cot-multiplication-20-digits (498 MB in 6 s)
+22:13:39 yuntian-deng/gpt2-implicit-cot-multiplication-20-digits: answers yes clocks A,B,C,D, 50 matrices, 202 s
+22:13:45   fetched rinna/japanese-gpt2-small (454 MB in 5 s)
+22:13:51   fetched PartiallyTyped/gpt2-japanese-pretrained-answerable-tydiqa (454 MB in 5 s)
+22:13:56 PartiallyTyped/gpt2-japanese-pretrained-answerable-tydiqa: answers no, 51 matrices, 11 s
+exit 0 (code 9084c6c)
