@@ -1,0 +1,177 @@
+# Provenance from black-box clocks: report
+
+8 December 2026. Open-weight models only; every record is tagged `src: internal`. No API calls were made, nothing here
+is compared with or attributed to a Claude model, and no Hugging Face token went to any job.
+
+## Answer
+
+**No clock tested here is a high-closure clock.** On 169 GPT-2-family models, all four clocks (number-list answers,
+rare-token preambles, unprompted distributions, long-position probes) move with the amount of training, not with
+ancestry:
+
+- Every clock's family score is at chance (0.47 to 0.53; all intervals include 0.5).
+- Every clock moves 60 to 250 degrees of answer per degree of weight along a controlled fine-tune. After 100 steps
+  (0.30° of weights) GPT-2's answers have moved 19° to 33°, more than some unrelated seeds sit from it.
+- Clocks B and D rank model pairs the same way clock A does (Spearman 0.90 to 1.00). They are not independent clocks.
+- Rare-token preambles sort families no better than common-token preambles; slightly worse at every length.
+- Combining clock A with the best other clock does not beat clock A (McNemar p = 1.0).
+
+The clocks do carry some family information through nearest neighbours (hold-out balanced accuracy 0.57 to 0.82,
+permutation p = 0.001 each), and they are precise (signal 25 to 195 times the noise). They are dosimeters of training,
+not markers of descent.
+
+## What was run
+
+| | Count | Source |
+|---|---|---|
+| Models in the sample | 208 | `manifests/sample_v1.json` |
+| Read by the runners | 193 | `records/parts/clocks-*.csv` |
+| With answers on all four clocks | 166, plus the 3 licence fine-tune checkpoints = 169 | `records/clocks/` |
+| Optics only (other vocabulary or layout) | 27 | same |
+| Twins (second seed) | 20 | `records/clocks_twin/` |
+| Not read | 15 | see "What did not work" |
+
+Families among the 169: GPT-2 small 121, DialoGPT 11, DistilGPT-2 11, GPT-2 medium 8, GPT-2 large 7, and 11 families
+of one model. 39 models put under half their probability on the numbers (46 on clock D); they are flagged in
+`clock_scores.json` and kept in.
+
+## One ruler for the weights (step 1)
+
+The whole-model ruler pools all 148 tensors in float64; the second ruler is the median over the 48 block matrices.
+GPT-2 small trained on the 58,206 licence-text tokens (`finetune.py`, `finetune_angles.json`,
+`finetune_angles_runner.json`):
+
+| Steps | Whole model | Notes |
+|---|---|---|
+| 1 | 0.0121° | runner |
+| 10 | 0.0634° | runner |
+| 100 | 0.3017° | runner; blocks median 0.2003°. The original run gave 0.3017° (ONNX start file) |
+| 100 | 0.3013° | rerun on the Mac (hub safetensors start file) |
+
+The two start files are bit-identical, and the runner reproduces 0.3017° from the hub file, so the 0.0004° gap is the
+Mac's platform, not the weights or the definition.
+
+## Scores (step 4)
+
+From `clock_scores.json` (10,000 permutations for Mantel; 158 models in families of two or more are scored in the
+hold-out, over 5 families).
+
+| Readout | Family score, all (95%) | Report half (24 models) | Hold-out accuracy (95%) | Spearman with A | Twin noise | Median signal / noise |
+|---|---|---|---|---|---|---|
+| A level | 0.475 (0.41–0.55) | 0.67 (0.48–0.92) | 0.82 (0.59–0.88) | — | 0.18° | 192 |
+| A bounce | 0.528 (0.48–0.57) | 0.76 (0.53–0.94) | 0.57 (0.32–0.67) | 0.52 | 1.35 | 25 |
+| B, 8 rare | 0.472 (0.41–0.54) | 0.66 (0.47–0.90) | 0.81 (0.59–0.87) | 0.99 | 0.20° | 191 |
+| B, 8 common | 0.477 (0.42–0.56) | 0.67 (0.47–0.86) | 0.76 (0.58–0.82) | 1.00 | 0.19° | 175 |
+| C | 0.524 (0.47–0.59) | 0.53 (0.41–0.70) | 0.77 (0.52–0.80) | 0.48 | none (no draw) | 49 |
+| D, 300 filler | 0.488 (0.43–0.55) | 0.77 (0.58–0.93) | 0.67 (0.47–0.72) | 0.92 | 1.29° | 38 |
+| D, 600 filler | 0.478 (0.41–0.54) | 0.74 (0.54–0.89) | 0.66 (0.50–0.77) | 0.94 | 0.72° | 70 |
+| D, 900 filler | 0.495 (0.43–0.56) | 0.79 (0.59–0.96) | 0.73 (0.44–0.77) | 0.89 | 1.99° | 25 |
+
+- **Family score at chance.** The GPT-2 small family dominates: its fine-tunes are as far from each other in their
+  answers as from unrelated models.
+- **The report half looks better but is small.** Splitting by family puts GPT-2 small on the tuning side: 145 models
+  to tune on, 24 to report on (two families of more than one model). Its intervals run from about 0.5 to 0.9.
+- **Independence.** Mantel p = 0.0001 for every clock against A. The misassigned models overlap with A's by Jaccard
+  0.32 (bounce), 0.34 (C), 0.38 (D at 600), 0.53 (B rare), 0.68 (B common). Only C and the bounce are partly separate.
+- **Clock B's claim.** Family score, rare against common: 0.468 / 0.480 (2 tokens), 0.467 / 0.480 (4), 0.472 / 0.477
+  (8), 0.468 / 0.478 (16).
+- **Combination.** A level 0.820, best other (C, chosen on the tuning half) 0.766, both 0.787. McNemar both against A:
+  10 against 10, p = 1.0.
+
+## Closure (figures 1 and 2)
+
+![plane](fig_plane.png)
+
+![closure](fig_closure.png)
+
+Along the licence fine-tune, in degrees of answer per degree of weight (`clock_scores.json`, `closure`):
+
+| Steps | Weights | A level | B rare 8 | B common 8 | C | D 600 |
+|---|---|---|---|---|---|---|
+| 1 | 0.012° | 1.6° | 1.5° | 1.2° | 2.1° | 0.8° |
+| 10 | 0.063° | 7.8° | 8.9° | 7.6° | 6.5° | 5.4° |
+| 100 | 0.302° | 27.4° | 31.3° | 27.0° | 32.4° | 26.5° |
+
+Across the 109 GPT-2 small descendants with a weight angle above zero (quartiles 0.22°, 2.5°, 10.6°), each clock's
+angle from GPT-2 rises with the weight angle: Spearman 0.64 to 0.73 for A, B and D, 0.56 for C. The median is 16 to 25
+degrees of answer per degree of weight for every clock.
+
+The MiniLLM sequence (init → SFT, init → MiniLLM) moves 54° to 65° and 14° to 23° on A, B and D; its weight angles
+were not available on one ruler, so it has no per-degree value.
+
+![concordia](fig_concordia.png)
+
+Clock A against clock C: the two agree near the origin (little training) and scatter widely beyond 20°. There is no
+single curve that models of one family stay on.
+
+## Nondimensional groups and tuning (step 4a)
+
+From `groups.json`.
+
+| Group | Value | Reading |
+|---|---|---|
+| Π_noise | 25 to 195 (median, by readout) | precision is not the limit |
+| Π_closure | median 16 to 25; quartiles about 4 to 70 | far from small for every clock |
+| Π_dose | quartiles 0.004, 0.044, 0.18; licence fine-tune 0.0002, 0.0011, 0.0053 | relative weight change |
+| Π_budget | 40 or more (A, B, D); 4 (C) | 5 probes already give 95% of the full-budget hold-out accuracy |
+| Π_mass | median 0.81 to 0.83; 39 models under 0.5 (46 on D) | valid for most, flagged for the rest |
+| Π_window | 0.8, 5.5, 10.2, 14.8 for filler 0, 300, 600, 900 | above 1 for every filler setting used |
+| Π_exposure | 0 for the rare tokens (none of the 50 occurs in the training text); the common tokens are 15.6% of it | known for the licence fine-tune only |
+
+**Response surface.** Settings were chosen on the tuning half by family score: 8 rare tokens, 4 common tokens, 900
+filler tokens. The surface is flat: the spread over settings on the tuning half is 0.009 (rare), 0.003 (common) and
+0.021 (filler). On the report half the chosen settings give family scores 0.66, 0.68 and 0.78.
+
+**The groups are in range and the clocks still fail.** For the licence fine-tune Π_window is 5 to 15 and Π_exposure
+is exactly 0 for the rare tokens, the conditions under which clocks D and B were supposed to work. Both still moved
+as much as clock A. The cause is not a setting out of range.
+
+## Conversation Cloud methods (step 4b)
+
+From `cloud_checks.json` and `cloud_part3/`.
+
+- **Gap-rule signature (A3).** 137 of 169 models collapse to the fair die (6.644 bits). Family score 0.51
+  (0.46–0.56). It is scored for completeness; its scores are scores of noise.
+- **Setting or source.** Twins called "same" 20 of 20. Other models called "source" 22 of 30; 8 were called a
+  setting. GPT-2 at four other temperatures called "setting" 1 of 4; 3 were called "same".
+- **Unmixing pooled bags** (20 bags). By batches: mean adjusted Rand index 0.84, right number of sources in 10. By the
+  tree: 0.11, right in 2, mean share error 0.41.
+- **Part 3, run as written** on `microsoft/DialoGPT-small` (3,570 draws): predicted pass share 0.330 against 0.331
+  observed; per-cell correlation 0.375 at 10 draws a cell; the hard count was at least the typical count in 119 of
+  119 cells.
+
+## What did not work
+
+1. **No high-closure clock.** None of A, B, C, D separates families beyond chance by family score.
+2. **Rare tokens by shortest table rows.** In GPT-2 the shortest rows are the commonest words. Rare tokens were
+   instead chosen by direction: rows pointing the way the 13 never-used byte tokens do (`make_probes.py`).
+3. **Clock C's 99% subset saves nothing.** It keeps 49,242 of 50,257 tokens. Full and stored angles agree to 0.018°;
+   float16 rounding is about 0.013°.
+4. **Gap-rule signature.** These models are drawn towards their last answer, which the rule cannot express, so the
+   fit switches every push off.
+5. **Part 3 on plain GPT-2.** It has no chat template and the failure is silent (zero replies saved). It needs
+   transformers 4.x.
+6. **GPT-2 XL family.** Jobs died within five minutes with no log, almost certainly out of memory. 10 descendants
+   left out.
+7. **Five large and medium models not read.** `ainize/gpt2-simpsons-script-large` killed its job twice;
+   `ma921/gpt2-large_dpo_imdb_noise20_epoch5` queued behind it; three medium models were left when time ran out
+   (`GabbyDaBUNBUN/DialoGPT-medium-PinkiePie`, `Vaneanea/DialoGPT-medium-stewie-p-test-1`,
+   `sohammandal01/gpt2-aligned-dpo-full-assignment`).
+8. **Π_exposure and Π_window for hub fine-tunes.** Their training text and window lengths are not published, so both
+   groups are measured on the licence fine-tune only.
+9. **An even tune/report split.** Splitting by family leaves 24 models on the report side.
+10. **Mac against runner.** The same code and start weights give 0.3013° on the Mac and 0.3017° on the runner.
+
+## Files
+
+| File | Holds |
+|---|---|
+| `first_order.json`, `standards.json` | step 0, from the earlier run (not rerun on the new sample) |
+| `clock_scores.json` | scores, noise, split, closure, dose, combination |
+| `groups.json` | nondimensional groups, response surface, probe budget |
+| `cloud_checks.json`, `cloud_part3/` | cloud methods |
+| `angles.json` | every model's angles, in the `angles_v1.json` layout plus a block per clock |
+| `finetune_angles.json`, `finetune_angles_runner.json` | the weight ruler on the licence fine-tune |
+| `fig_plane.png`, `fig_closure.png`, `fig_concordia.png` | the three figures |
+
+Rebuild: `python score_clocks.py && python groups.py && python cloud_checks.py --gpt2 <gpt2 safetensors> && python report.py`.

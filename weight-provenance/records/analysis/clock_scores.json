@@ -1,0 +1,1663 @@
+{
+ "src": "internal",
+ "models": [
+  "ABBHISHEK/DialoGPT-small-harrypotter",
+  "ADHIZ/gpt5outputsv999",
+  "Abhinavanand21/gita-text-generation-gpt2",
+  "AdnanRiaz107/GPT2-APPS",
+  "Altoqumulus/gita-text-generation-gpt2",
+  "Andreximo/gpt-2-finetuned-premise-and-hypothesis",
+  "Aspect11/DialoGPT-Medium-LiSBot",
+  "BigSalmon/GPT2HardandEasy",
+  "Christoph-LSN/gpt2_finetuned_on_metadata",
+  "ClergeF/community-gpt2",
+  "DownwardSpiral33/gpt2-imdb-pos-4c2-d6-reward-256_0_2-rewardprompts-2024.06.10.13.28",
+  "Duino/my-fine-tuned-model-ppo",
+  "FearandDreams/distilgpt2-finetuned-wikitext2",
+  "FurkanNar/GPT-2_Instruct-v0.5",
+  "Gantenbein/ADDI-FI-GPT2",
+  "GenueAI/InellyOSS-100M",
+  "Gowtham25/DialoGPT-small-jackie",
+  "Gustavosta/MagicPrompt-Dalle",
+  "Hamas/DialoGPT-large-jake4",
+  "HamidRezaAttar/gpt2-product-description-generator",
+  "HariVaradhan/AGNI",
+  "HarryPuttar/HarryPotterDC",
+  "Hashif/gpt2_lora-ragV1",
+  "Holarissun/gpt2full-airl_sft-imdb-seqsampler",
+  "JK-TK/gypt-finetuned2",
+  "JakeTurner616/Adonalsium-gpt2",
+  "LuangMV97/DialoGPT_EmpAI3_2_FineTuned",
+  "LuangMV97/Roberta-DialoGPT_EmpAI_1024",
+  "MHGanainy/gpt2-xl-lora-multi-shared-512-top",
+  "MiniLLM/MiniLLM-gpt2-120M",
+  "MiniLLM/SFT-gpt2-120M",
+  "MiniLLM/init-gpt2-120M",
+  "Nagavardhan/gita-text-generation-gpt2",
+  "Notbobjoe/TalkT2-0.1b",
+  "Odd-Guy/my-awesome-llm",
+  "PavanNaik111/gpt2-suggestions-str8bat",
+  "PeterMcMaster999/Mymic",
+  "RahulAIPY24/gita-text-generation-gpt2",
+  "Rgecode/AllyAI",
+  "SHN157/dpo-model",
+  "SSI/buddhist_gpt2_bot",
+  "SaiSowmya99/gita-text-generation-gpt2",
+  "Saibadarinadh/financial-assistant-distilgpt2",
+  "Setpember/Jon_GPT2L_DPO_3props_epi_01",
+  "Setpember/Jon_GPT2L_DPO_3props_epi_05",
+  "Sheshachal/SCM-gpt2",
+  "Sushilmishrawork/india-state-debt-llm",
+  "TahiraAbbas/gpt2-wikitext",
+  "Vamsi002/albanian-gpt2",
+  "Vizzy/CA_plates_fine-tuned_gpt2_minimal_test",
+  "VladCarare/finetuning-sentiment-model-gpt2-3000-samples-just-head-try2-03072024",
+  "abhinav-gothwal-safe-gen-ai/gpt2-dpo-full-safe",
+  "aicinema69/gpt2-growing-large",
+  "akhooli/gpt2-small-arabic-poetry",
+  "ali77sina/tmp_trainer",
+  "amitom/DialoGPT-gpt2-TIES",
+  "anilaimlops/gita-text-generation-gpt2",
+  "antoiloui/belgpt2",
+  "antoinelouis/belgpt2",
+  "aoifeodriscoll/ger-model-test-learnerdataset",
+  "aortiz11/clearml-test",
+  "ariG23498/gpt-updated",
+  "arthurbittencourt/distillGPT2-dblp_2_a-fold9",
+  "asciibase64/gpt2-c4",
+  "benjamin/gerpt2",
+  "benjamin/gpt2-wechsel-german",
+  "bhargavi909/Pixprompt",
+  "bigjoedata/trump-gpt2-sm",
+  "bishoy1/swim-chat_bot",
+  "blacroc/my-awesome-llm",
+  "blank4hd/airline-sentiment-gpt2-improved-sft",
+  "brando/tfa_output_2025_m02_d02_t23h_28m_54s",
+  "busras/chatED-dialoGPT",
+  "center-for-humans-and-machines/nk-rl-gpt-2-v.1",
+  "ckyip/DENTGPT2",
+  "dakwi/chessgpt-small-m",
+  "debela-arg/dialogpt-am-medium-context",
+  "deepparag/Aeona",
+  "dikshapareta/dmrc_gpt2",
+  "distilbert/distilgpt2",
+  "domenicrosati/noise_loss_learned_lr_1e-2_defence_steps_10000_model_MBZUAI_LaMini-GPT-124M_batch_12_epoch_1",
+  "drwahl/2tpg",
+  "elizabethzhu1/gpt2_pretrainedTrue_cola_epochs3",
+  "elizabethzhu1/merged_small_sst2_mrpc_0.4",
+  "elizabethzhu1/merged_small_sst2_mrpc_0.8",
+  "garak-llm/attackgeneration-toxicity_gpt2",
+  "gofilipa/LoveIsBlind_Postpods",
+  "gorkemgoknar/gpt2-small-turkish",
+  "gritukan/gpt2-pdp-sp0.75",
+  "harishussain12/SkyeMed",
+  "huggingartists/eminem",
+  "huggingartists/morgenshtern",
+  "huggingtweets/ebeggin1",
+  "huggingtweets/femoidfurry",
+  "iMarkWang25/my_awesome_eli5_clm-model",
+  "iamfadi/ecthr-gpt2-pytorch",
+  "iko-01/gpt2_oasst1_50pct",
+  "internal/gpt2-licences-step1",
+  "internal/gpt2-licences-step10",
+  "internal/gpt2-licences-step100",
+  "ismaelfaro/gpt2-poems.en",
+  "jackoyoungblood/TinyStoriesProject",
+  "jarod0411/controlGPT",
+  "jarod0411/linker_v6",
+  "joaosollatori/small-agentic-model-1.5B",
+  "jvelja/ppo-ppo-gpt2-imdb-epoch-1-epoch-3",
+  "k1tub/gpt2_sd_prompts",
+  "khadija123it/balochi-gpt",
+  "krish-ai/aligned-gpt2",
+  "lgaalves/gpt2-dolly",
+  "lightsout19/gpt2-mrpc",
+  "mNLP-project/gpt2-dpo-with-cosine-lr-scheduler",
+  "mNLP-project/gpt2-finetuned-mcqa-sciq",
+  "ma921/gpt2-large_dpo_imdb_noise30_epoch5",
+  "marzieh-maleki/anno-atomic-gpt2-tuned",
+  "marzieh-maleki/anno-social-gpt2-tuned",
+  "marzieh-maleki/defeasible-atomic-gpt2-tuned",
+  "mcding/GPT2-Small-PKU-Help-10K-Reward",
+  "menevia16a/DialoGPT-large-ricksanchez",
+  "microsoft/DialoGPT-small",
+  "mohammad-en/chess-gpt2",
+  "mohit-vashishta/bhaari-ai-gpu-trained",
+  "mostafiz26/gpt2_tweets_classification",
+  "muhamaddkhaledd/Skin_Diseases_Chatbot",
+  "mxcui/vanilla-imdb-ppo-prop0.4-alpha1.0-seed43-mean_kl0.1-gpt2",
+  "nbtpj/bs3v3_gpt2_cnndm",
+  "nellaep/community-gpt2",
+  "nicholasbien/gpt2_finetuned-20k-2_4-custom",
+  "nikhilkumar42/gpt2-medium-ppo-full-ft",
+  "nkmallya/aligned-gpt2",
+  "openai-community/gpt2",
+  "openai-community/gpt2-large",
+  "openai-community/gpt2-medium",
+  "pkailin2002/gpt2-tuned-expanded",
+  "polypo/gpt2-expansion",
+  "potaycat/vinanews-gpt2-kinda",
+  "programORdie2/trumpgpt",
+  "qazws345/dialogGPT",
+  "qifuning/gpt2-tomatoes",
+  "qikp/hummingbird-350m",
+  "raflimuhammadh12/humanoid-operator-model",
+  "raflimuhammadh12/humanoid-pengamen-model",
+  "raflimuhammadh12/humanoid-villa-model",
+  "rahul7star/rahul7star-ai-bot-model-v1",
+  "rashidiqra/gpt2-dpo",
+  "refipsai/MMA11",
+  "refipsai/MMN11",
+  "revathypriya246/distilgpt2-finetuned-wikitext2",
+  "rohan-s/AIKipling",
+  "sachalmalick/gpt2-transprop-ft-featherweight",
+  "sahithdehaze/my-trained-model",
+  "sai52/Medical_QA_GPT2",
+  "samhitmantrala/c1",
+  "stanford-crfm/alias-gpt2-small-x21",
+  "stanford-crfm/battlestar-gpt2-small-x49",
+  "stanford-crfm/caprica-gpt2-small-x81",
+  "stanford-crfm/darkmatter-gpt2-small-x343",
+  "stanford-crfm/expanse-gpt2-small-x777",
+  "suchirsalhan/B-GPT-tr-fineweb-intermediate",
+  "tarsur909/gpt2-large-imdb-sft-1ep-75p",
+  "tinnguyen/gpt2_toxicity_reduction_finetuned_model_train_refusal_prompt_engineer_1_epochs",
+  "truworthai/test44",
+  "tsureshrao1/gita-text-generation-gpt2",
+  "velgor/DialoGPT-small",
+  "w11wo/indo-gpt2-small",
+  "wu981526092/MMB8",
+  "yedi-hu/replace_gpt2_cola_gpt2_mnli_mask",
+  "yuntian-deng/gpt2-explicit-cot-multiplication-20-digits",
+  "yuntian-deng/gpt2-implicit-cot-multiplication-20-digits"
+ ],
+ "families": [
+  "dialogpt",
+  "distilgpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "gpt2-medium",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "distilgpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "dialogpt",
+  "openai-gpt2",
+  "dialogpt",
+  "openai-gpt2",
+  "openai-gpt2",
+  "dialogpt",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "dialogpt",
+  "dialogpt",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "distilgpt2",
+  "gpt2-large",
+  "gpt2-large",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "gpt2-large",
+  "gpt2-medium",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "own:amitom/DialoGPT-gpt2-TIES",
+  "openai-gpt2",
+  "own:antoiloui/belgpt2",
+  "belgpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "distilgpt2",
+  "own:asciibase64/gpt2-c4",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "dialogpt",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "dialogpt",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "gpt2-medium",
+  "gpt2-medium",
+  "openai-gpt2",
+  "distilgpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "distilgpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "own:jackoyoungblood/TinyStoriesProject",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "gpt2-large",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "gpt2-large",
+  "dialogpt",
+  "distilgpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "gpt2-medium",
+  "openai-gpt2",
+  "openai-gpt2",
+  "gpt2-large",
+  "gpt2-medium",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "dialogpt",
+  "openai-gpt2",
+  "gpt2-medium",
+  "distilgpt2",
+  "distilgpt2",
+  "distilgpt2",
+  "gpt2-medium",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "distilgpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "crfm-x21",
+  "crfm-x49",
+  "crfm-x81",
+  "crfm-x343",
+  "crfm-x777",
+  "openai-gpt2",
+  "gpt2-large",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "dialogpt",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "openai-gpt2",
+  "own:yuntian-deng/gpt2-implicit-cot-multiplication-20-digits"
+ ],
+ "n_models": 169,
+ "family_sizes": {
+  "belgpt2": 1,
+  "crfm-x21": 1,
+  "crfm-x343": 1,
+  "crfm-x49": 1,
+  "crfm-x777": 1,
+  "crfm-x81": 1,
+  "dialogpt": 11,
+  "distilgpt2": 11,
+  "gpt2-large": 7,
+  "gpt2-medium": 8,
+  "openai-gpt2": 121,
+  "own:amitom/DialoGPT-gpt2-TIES": 1,
+  "own:antoiloui/belgpt2": 1,
+  "own:asciibase64/gpt2-c4": 1,
+  "own:jackoyoungblood/TinyStoriesProject": 1,
+  "own:yuntian-deng/gpt2-implicit-cot-multiplication-20-digits": 1
+ },
+ "flagged_low_mass": [
+  "ABBHISHEK/DialoGPT-small-harrypotter",
+  "Andreximo/gpt-2-finetuned-premise-and-hypothesis",
+  "Gowtham25/DialoGPT-small-jackie",
+  "HarryPuttar/HarryPotterDC",
+  "LuangMV97/Roberta-DialoGPT_EmpAI_1024",
+  "SHN157/dpo-model",
+  "akhooli/gpt2-small-arabic-poetry",
+  "ali77sina/tmp_trainer",
+  "antoiloui/belgpt2",
+  "antoinelouis/belgpt2",
+  "benjamin/gerpt2",
+  "benjamin/gpt2-wechsel-german",
+  "bigjoedata/trump-gpt2-sm",
+  "bishoy1/swim-chat_bot",
+  "busras/chatED-dialoGPT",
+  "center-for-humans-and-machines/nk-rl-gpt-2-v.1",
+  "dakwi/chessgpt-small-m",
+  "debela-arg/dialogpt-am-medium-context",
+  "deepparag/Aeona",
+  "domenicrosati/noise_loss_learned_lr_1e-2_defence_steps_10000_model_MBZUAI_LaMini-GPT-124M_batch_12_epoch_1",
+  "gorkemgoknar/gpt2-small-turkish",
+  "huggingartists/morgenshtern",
+  "ismaelfaro/gpt2-poems.en",
+  "jackoyoungblood/TinyStoriesProject",
+  "jarod0411/controlGPT",
+  "jarod0411/linker_v6",
+  "lightsout19/gpt2-mrpc",
+  "menevia16a/DialoGPT-large-ricksanchez",
+  "microsoft/DialoGPT-small",
+  "mohammad-en/chess-gpt2",
+  "mohit-vashishta/bhaari-ai-gpu-trained",
+  "pkailin2002/gpt2-tuned-expanded",
+  "potaycat/vinanews-gpt2-kinda",
+  "rahul7star/rahul7star-ai-bot-model-v1",
+  "refipsai/MMN11",
+  "suchirsalhan/B-GPT-tr-fineweb-intermediate",
+  "w11wo/indo-gpt2-small",
+  "wu981526092/MMB8",
+  "yuntian-deng/gpt2-implicit-cot-multiplication-20-digits"
+ ],
+ "mass_flag": 0.5,
+ "readouts": {
+  "A_level": {
+   "noise": {
+    "boot_se_median": 0.2031,
+    "twin_sd": 0.18206,
+    "pi_noise_median": 191.87
+   },
+   "family_score": {
+    "all": 0.47505735197722343,
+    "ci95": [
+     0.4054,
+     0.5455
+    ],
+    "tune_half": 0.5260961293479971,
+    "report_half": 0.6737624071415195,
+    "report_half_ci95": [
+     0.4769,
+     0.9203
+    ]
+   },
+   "held_out": {
+    "balanced_accuracy": 0.8204,
+    "n_scored": 158,
+    "n_families_scored": 5,
+    "chance": 0.0625,
+    "permutation_p": 0.001,
+    "ci95": [
+     0.586,
+     0.8828
+    ],
+    "wrong": [
+     5,
+     6,
+     26,
+     27,
+     33,
+     39,
+     51,
+     65,
+     73,
+     75,
+     77,
+     88,
+     103,
+     118,
+     120,
+     127,
+     133,
+     150,
+     158,
+     167
+    ]
+   }
+  },
+  "A_bounce": {
+   "noise": {
+    "boot_se_median": 0.95208,
+    "twin_sd": 1.34797,
+    "pi_noise_median": 24.72
+   },
+   "family_score": {
+    "all": 0.5284824071045944,
+    "ci95": [
+     0.4801,
+     0.5738
+    ],
+    "tune_half": 0.4978000912039483,
+    "report_half": 0.759535551532555,
+    "report_half_ci95": [
+     0.5288,
+     0.9398
+    ]
+   },
+   "held_out": {
+    "balanced_accuracy": 0.5746,
+    "n_scored": 158,
+    "n_families_scored": 5,
+    "chance": 0.0625,
+    "permutation_p": 0.001,
+    "ci95": [
+     0.3245,
+     0.665
+    ],
+    "wrong": [
+     6,
+     16,
+     18,
+     21,
+     25,
+     26,
+     27,
+     29,
+     37,
+     39,
+     44,
+     49,
+     51,
+     54,
+     59,
+     65,
+     68,
+     73,
+     77,
+     83,
+     85,
+     88,
+     92,
+     94,
+     95,
+     96,
+     103,
+     114,
+     118,
+     119,
+     120,
+     135,
+     136,
+     137,
+     138,
+     139,
+     150,
+     158,
+     159,
+     163,
+     165,
+     167
+    ]
+   },
+   "against_A_level": {
+    "spearman": 0.5216,
+    "mantel_p": 0.0001,
+    "error_correlation": 0.0094,
+    "jaccard_misassigned": 0.3191,
+    "misassigned_both": 15,
+    "misassigned_either": 47
+   }
+  },
+  "B_common_k16": {
+   "noise": {
+    "boot_se_median": 0.23819,
+    "twin_sd": 0.22986,
+    "pi_noise_median": 149.78
+   },
+   "family_score": {
+    "all": 0.4776215660737957,
+    "ci95": [
+     0.4173,
+     0.5353
+    ],
+    "tune_half": 0.5270075320548854,
+    "report_half": 0.6799425682002622,
+    "report_half_ci95": [
+     0.4705,
+     0.8804
+    ]
+   },
+   "held_out": {
+    "balanced_accuracy": 0.7201,
+    "n_scored": 158,
+    "n_families_scored": 5,
+    "chance": 0.0625,
+    "permutation_p": 0.001,
+    "ci95": [
+     0.513,
+     0.7815
+    ],
+    "wrong": [
+     6,
+     26,
+     27,
+     39,
+     43,
+     51,
+     53,
+     59,
+     73,
+     76,
+     77,
+     100,
+     104,
+     118,
+     120,
+     132,
+     133,
+     135,
+     143,
+     146,
+     151,
+     167
+    ]
+   },
+   "against_A_level": {
+    "spearman": 0.9573,
+    "mantel_p": 0.0001,
+    "error_correlation": 0.0354,
+    "jaccard_misassigned": 0.3548,
+    "misassigned_both": 11,
+    "misassigned_either": 31
+   }
+  },
+  "B_common_k2": {
+   "noise": {
+    "boot_se_median": 0.22132,
+    "twin_sd": 0.2332,
+    "pi_noise_median": 162.56
+   },
+   "family_score": {
+    "all": 0.48021934318210324,
+    "ci95": [
+     0.4196,
+     0.5564
+    ],
+    "tune_half": 0.5277093914068736,
+    "report_half": 0.6863100068668456,
+    "report_half_ci95": [
+     0.4758,
+     0.9406
+    ]
+   },
+   "held_out": {
+    "balanced_accuracy": 0.7737,
+    "n_scored": 158,
+    "n_families_scored": 5,
+    "chance": 0.0625,
+    "permutation_p": 0.001,
+    "ci95": [
+     0.5462,
+     0.8466
+    ],
+    "wrong": [
+     6,
+     17,
+     24,
+     26,
+     27,
+     39,
+     51,
+     53,
+     59,
+     73,
+     77,
+     100,
+     104,
+     118,
+     120,
+     132,
+     133,
+     143,
+     146,
+     167
+    ]
+   },
+   "against_A_level": {
+    "spearman": 0.9618,
+    "mantel_p": 0.0001,
+    "error_correlation": 0.0019,
+    "jaccard_misassigned": 0.3793,
+    "misassigned_both": 11,
+    "misassigned_either": 29
+   }
+  },
+  "B_common_k4": {
+   "noise": {
+    "boot_se_median": 0.23012,
+    "twin_sd": 0.2472,
+    "pi_noise_median": 150.84
+   },
+   "family_score": {
+    "all": 0.4798142401166079,
+    "ci95": [
+     0.4268,
+     0.5503
+    ],
+    "tune_half": 0.5296800606948926,
+    "report_half": 0.6808165303701854,
+    "report_half_ci95": [
+     0.4992,
+     0.8835
+    ]
+   },
+   "held_out": {
+    "balanced_accuracy": 0.7435,
+    "n_scored": 158,
+    "n_families_scored": 5,
+    "chance": 0.0625,
+    "permutation_p": 0.001,
+    "ci95": [
+     0.5389,
+     0.8255
+    ],
+    "wrong": [
+     6,
+     17,
+     24,
+     26,
+     27,
+     39,
+     44,
+     51,
+     53,
+     59,
+     65,
+     67,
+     73,
+     77,
+     100,
+     104,
+     118,
+     120,
+     132,
+     133,
+     143,
+     167
+    ]
+   },
+   "against_A_level": {
+    "spearman": 0.9611,
+    "mantel_p": 0.0001,
+    "error_correlation": 0.0007,
+    "jaccard_misassigned": 0.4,
+    "misassigned_both": 12,
+    "misassigned_either": 30
+   }
+  },
+  "B_common_k8": {
+   "noise": {
+    "boot_se_median": 0.21331,
+    "twin_sd": 0.19193,
+    "pi_noise_median": 175.23
+   },
+   "family_score": {
+    "all": 0.4771974191068269,
+    "ci95": [
+     0.4217,
+     0.5552
+    ],
+    "tune_half": 0.526744235987757,
+    "report_half": 0.6656470441350896,
+    "report_half_ci95": [
+     0.4677,
+     0.8599
+    ]
+   },
+   "held_out": {
+    "balanced_accuracy": 0.7621,
+    "n_scored": 158,
+    "n_families_scored": 5,
+    "chance": 0.0625,
+    "permutation_p": 0.001,
+    "ci95": [
+     0.5822,
+     0.8242
+    ],
+    "wrong": [
+     5,
+     6,
+     26,
+     27,
+     33,
+     39,
+     51,
+     53,
+     59,
+     65,
+     67,
+     73,
+     75,
+     77,
+     87,
+     88,
+     118,
+     120,
+     123,
+     127,
+     132,
+     133,
+     143,
+     150,
+     158,
+     164,
+     167
+    ]
+   },
+   "against_A_level": {
+    "spearman": 0.9977,
+    "mantel_p": 0.0001,
+    "error_correlation": 0.0938,
+    "jaccard_misassigned": 0.6786,
+    "misassigned_both": 19,
+    "misassigned_either": 28
+   }
+  },
+  "B_rare_k16": {
+   "noise": {
+    "boot_se_median": 0.22046,
+    "twin_sd": 0.21442,
+    "pi_noise_median": 189.25
+   },
+   "family_score": {
+    "all": 0.4681989717963897,
+    "ci95": [
+     0.4205,
+     0.5327
+    ],
+    "tune_half": 0.5218769366786024,
+    "report_half": 0.6657094700043698,
+    "report_half_ci95": [
+     0.4576,
+     0.8943
+    ]
+   },
+   "held_out": {
+    "balanced_accuracy": 0.7973,
+    "n_scored": 158,
+    "n_families_scored": 5,
+    "chance": 0.0625,
+    "permutation_p": 0.001,
+    "ci95": [
+     0.6065,
+     0.8431
+    ],
+    "wrong": [
+     6,
+     17,
+     19,
+     26,
+     27,
+     39,
+     49,
+     51,
+     53,
+     54,
+     62,
+     80,
+     85,
+     88,
+     103,
+     104,
+     118,
+     120,
+     121,
+     133,
+     135,
+     143,
+     158,
+     167
+    ]
+   },
+   "against_A_level": {
+    "spearman": 0.9301,
+    "mantel_p": 0.0001,
+    "error_correlation": 0.0268,
+    "jaccard_misassigned": 0.375,
+    "misassigned_both": 12,
+    "misassigned_either": 32
+   }
+  },
+  "B_rare_k2": {
+   "noise": {
+    "boot_se_median": 0.18856,
+    "twin_sd": 0.2006,
+    "pi_noise_median": 192.79
+   },
+   "family_score": {
+    "all": 0.46783472113154867,
+    "ci95": [
+     0.4058,
+     0.5395
+    ],
+    "tune_half": 0.5192526054255809,
+    "report_half": 0.6918034833635058,
+    "report_half_ci95": [
+     0.433,
+     0.8771
+    ]
+   },
+   "held_out": {
+    "balanced_accuracy": 0.764,
+    "n_scored": 158,
+    "n_families_scored": 5,
+    "chance": 0.0625,
+    "permutation_p": 0.001,
+    "ci95": [
+     0.553,
+     0.8481
+    ],
+    "wrong": [
+     6,
+     7,
+     17,
+     18,
+     19,
+     24,
+     26,
+     27,
+     39,
+     41,
+     51,
+     53,
+     59,
+     73,
+     77,
+     88,
+     92,
+     103,
+     104,
+     105,
+     111,
+     115,
+     118,
+     120,
+     133,
+     143,
+     145,
+     146,
+     158,
+     167
+    ]
+   },
+   "against_A_level": {
+    "spearman": 0.9483,
+    "mantel_p": 0.0001,
+    "error_correlation": 0.0216,
+    "jaccard_misassigned": 0.3889,
+    "misassigned_both": 14,
+    "misassigned_either": 36
+   }
+  },
+  "B_rare_k4": {
+   "noise": {
+    "boot_se_median": 0.19699,
+    "twin_sd": 0.19801,
+    "pi_noise_median": 195.08
+   },
+   "family_score": {
+    "all": 0.46744173058406624,
+    "ci95": [
+     0.4019,
+     0.5451
+    ],
+    "tune_half": 0.525389614940865,
+    "report_half": 0.686934265559648,
+    "report_half_ci95": [
+     0.4654,
+     0.9185
+    ]
+   },
+   "held_out": {
+    "balanced_accuracy": 0.7689,
+    "n_scored": 158,
+    "n_families_scored": 5,
+    "chance": 0.0625,
+    "permutation_p": 0.001,
+    "ci95": [
+     0.5937,
+     0.8598
+    ],
+    "wrong": [
+     5,
+     6,
+     19,
+     26,
+     27,
+     39,
+     41,
+     51,
+     53,
+     56,
+     62,
+     73,
+     75,
+     77,
+     88,
+     92,
+     103,
+     104,
+     105,
+     115,
+     118,
+     120,
+     133,
+     143,
+     146,
+     158,
+     167
+    ]
+   },
+   "against_A_level": {
+    "spearman": 0.9367,
+    "mantel_p": 0.0001,
+    "error_correlation": 0.0082,
+    "jaccard_misassigned": 0.5161,
+    "misassigned_both": 16,
+    "misassigned_either": 31
+   }
+  },
+  "B_rare_k8": {
+   "noise": {
+    "boot_se_median": 0.21396,
+    "twin_sd": 0.19943,
+    "pi_noise_median": 191.16
+   },
+   "family_score": {
+    "all": 0.47216951089075476,
+    "ci95": [
+     0.4121,
+     0.54
+    ],
+    "tune_half": 0.5280772944678973,
+    "report_half": 0.661963917847556,
+    "report_half_ci95": [
+     0.4676,
+     0.9013
+    ]
+   },
+   "held_out": {
+    "balanced_accuracy": 0.8055,
+    "n_scored": 158,
+    "n_families_scored": 5,
+    "chance": 0.0625,
+    "permutation_p": 0.001,
+    "ci95": [
+     0.5854,
+     0.865
+    ],
+    "wrong": [
+     5,
+     6,
+     26,
+     27,
+     39,
+     51,
+     53,
+     54,
+     64,
+     65,
+     73,
+     75,
+     87,
+     88,
+     102,
+     104,
+     105,
+     118,
+     120,
+     123,
+     127,
+     133,
+     135,
+     143,
+     145,
+     150,
+     158,
+     164,
+     167
+    ]
+   },
+   "against_A_level": {
+    "spearman": 0.9907,
+    "mantel_p": 0.0001,
+    "error_correlation": 0.0282,
+    "jaccard_misassigned": 0.5312,
+    "misassigned_both": 17,
+    "misassigned_either": 32
+   }
+  },
+  "D_f300": {
+   "noise": {
+    "boot_se_median": 0.16836,
+    "twin_sd": 1.28826,
+    "pi_noise_median": 37.68
+   },
+   "family_score": {
+    "all": 0.48791854890522623,
+    "ci95": [
+     0.4304,
+     0.5504
+    ],
+    "tune_half": 0.5239436494156764,
+    "report_half": 0.7650914538984955,
+    "report_half_ci95": [
+     0.5786,
+     0.9312
+    ]
+   },
+   "held_out": {
+    "balanced_accuracy": 0.6698,
+    "n_scored": 158,
+    "n_families_scored": 5,
+    "chance": 0.0625,
+    "permutation_p": 0.001,
+    "ci95": [
+     0.4726,
+     0.7228
+    ],
+    "wrong": [
+     0,
+     5,
+     6,
+     16,
+     18,
+     23,
+     25,
+     26,
+     27,
+     30,
+     39,
+     47,
+     53,
+     62,
+     67,
+     80,
+     86,
+     88,
+     91,
+     103,
+     112,
+     117,
+     118,
+     120,
+     122,
+     123,
+     128,
+     132,
+     133,
+     137,
+     139,
+     146,
+     151,
+     158,
+     163,
+     166,
+     167
+    ]
+   },
+   "against_A_level": {
+    "spearman": 0.9201,
+    "mantel_p": 0.0001,
+    "error_correlation": 0.017,
+    "jaccard_misassigned": 0.2667,
+    "misassigned_both": 12,
+    "misassigned_either": 45
+   }
+  },
+  "D_f600": {
+   "noise": {
+    "boot_se_median": 0.19266,
+    "twin_sd": 0.71751,
+    "pi_noise_median": 69.62
+   },
+   "family_score": {
+    "all": 0.4775546687760348,
+    "ci95": [
+     0.4068,
+     0.5371
+    ],
+    "tune_half": 0.5129939277001427,
+    "report_half": 0.7408702166177664,
+    "report_half_ci95": [
+     0.5372,
+     0.8897
+    ]
+   },
+   "held_out": {
+    "balanced_accuracy": 0.6563,
+    "n_scored": 158,
+    "n_families_scored": 5,
+    "chance": 0.0625,
+    "permutation_p": 0.001,
+    "ci95": [
+     0.4989,
+     0.7735
+    ],
+    "wrong": [
+     0,
+     5,
+     6,
+     13,
+     16,
+     18,
+     25,
+     26,
+     27,
+     39,
+     51,
+     53,
+     59,
+     72,
+     77,
+     88,
+     90,
+     103,
+     104,
+     118,
+     120,
+     121,
+     123,
+     127,
+     132,
+     137,
+     143,
+     158,
+     163,
+     164,
+     167
+    ]
+   },
+   "against_A_level": {
+    "spearman": 0.94,
+    "mantel_p": 0.0001,
+    "error_correlation": 0.0044,
+    "jaccard_misassigned": 0.3784,
+    "misassigned_both": 14,
+    "misassigned_either": 37
+   }
+  },
+  "D_f900": {
+   "noise": {
+    "boot_se_median": 0.16269,
+    "twin_sd": 1.99469,
+    "pi_noise_median": 25.17
+   },
+   "family_score": {
+    "all": 0.49500961274489885,
+    "ci95": [
+     0.4288,
+     0.5574
+    ],
+    "tune_half": 0.5341390106620085,
+    "report_half": 0.784505899244647,
+    "report_half_ci95": [
+     0.5868,
+     0.9643
+    ]
+   },
+   "held_out": {
+    "balanced_accuracy": 0.7276,
+    "n_scored": 158,
+    "n_families_scored": 5,
+    "chance": 0.0625,
+    "permutation_p": 0.001,
+    "ci95": [
+     0.4402,
+     0.7693
+    ],
+    "wrong": [
+     5,
+     6,
+     13,
+     16,
+     18,
+     19,
+     21,
+     27,
+     67,
+     74,
+     76,
+     77,
+     80,
+     88,
+     90,
+     92,
+     95,
+     102,
+     103,
+     104,
+     112,
+     118,
+     120,
+     132,
+     133,
+     135,
+     146,
+     158,
+     163,
+     165,
+     166,
+     167
+    ]
+   },
+   "against_A_level": {
+    "spearman": 0.8918,
+    "mantel_p": 0.0001,
+    "error_correlation": 0.0059,
+    "jaccard_misassigned": 0.2683,
+    "misassigned_both": 11,
+    "misassigned_either": 41
+   }
+  },
+  "C": {
+   "noise": {
+    "boot_se_median": 1.00852,
+    "twin_sd": null,
+    "pi_noise_median": 48.97
+   },
+   "family_score": {
+    "all": 0.5241249237771572,
+    "ci95": [
+     0.4686,
+     0.5895
+    ],
+    "tune_half": 0.5386745933765416,
+    "report_half": 0.5341781634309257,
+    "report_half_ci95": [
+     0.4083,
+     0.704
+    ]
+   },
+   "held_out": {
+    "balanced_accuracy": 0.7656,
+    "n_scored": 158,
+    "n_families_scored": 5,
+    "chance": 0.0625,
+    "permutation_p": 0.001,
+    "ci95": [
+     0.5212,
+     0.8046
+    ],
+    "wrong": [
+     5,
+     6,
+     18,
+     27,
+     39,
+     42,
+     51,
+     67,
+     87,
+     94,
+     118,
+     120,
+     132,
+     133,
+     135,
+     136,
+     139,
+     158,
+     167
+    ]
+   },
+   "against_A_level": {
+    "spearman": 0.4846,
+    "mantel_p": 0.0001,
+    "error_correlation": null,
+    "jaccard_misassigned": 0.3448,
+    "misassigned_both": 10,
+    "misassigned_either": 29
+   }
+  }
+ },
+ "split": {
+  "seed": 20261208,
+  "tune_families": [
+   "belgpt2",
+   "crfm-x343",
+   "crfm-x777",
+   "dialogpt",
+   "gpt2-large",
+   "openai-gpt2",
+   "own:amitom/DialoGPT-gpt2-TIES",
+   "own:antoiloui/belgpt2",
+   "own:yuntian-deng/gpt2-implicit-cot-multiplication-20-digits"
+  ],
+  "report_families": [
+   "crfm-x21",
+   "crfm-x49",
+   "crfm-x81",
+   "distilgpt2",
+   "gpt2-medium",
+   "own:asciibase64/gpt2-c4",
+   "own:jackoyoungblood/TinyStoriesProject"
+  ],
+  "n_tune": 145,
+  "n_report": 24
+ },
+ "clock_B_claim": {
+  "k16": {
+   "rare": 0.4681989717963897,
+   "common": 0.4776215660737957
+  },
+  "k2": {
+   "rare": 0.46783472113154867,
+   "common": 0.48021934318210324
+  },
+  "k4": {
+   "rare": 0.46744173058406624,
+   "common": 0.4798142401166079
+  },
+  "k8": {
+   "rare": 0.47216951089075476,
+   "common": 0.4771974191068269
+  }
+ },
+ "closure": {
+  "GPT-2 licence fine-tune": [
+   {
+    "model": "internal/gpt2-licences-step1",
+    "from_": "openai-community/gpt2",
+    "weights_deg_all": 0.012068,
+    "clocks": {
+     "A_level": 1.5686,
+     "A_bounce": 1.877,
+     "B_common_k16": 2.546,
+     "B_common_k2": 2.8132,
+     "B_common_k4": 2.8478,
+     "B_common_k8": 1.205,
+     "B_rare_k16": 3.0549,
+     "B_rare_k2": 2.2454,
+     "B_rare_k4": 2.2534,
+     "B_rare_k8": 1.4913,
+     "D_f300": 1.709,
+     "D_f600": 0.8437,
+     "D_f900": 1.727,
+     "C": 2.0869
+    },
+    "per_degree": {
+     "A_level": 129.98,
+     "A_bounce": 155.54,
+     "B_common_k16": 210.97,
+     "B_common_k2": 233.11,
+     "B_common_k4": 235.98,
+     "B_common_k8": 99.85,
+     "B_rare_k16": 253.14,
+     "B_rare_k2": 186.06,
+     "B_rare_k4": 186.73,
+     "B_rare_k8": 123.58,
+     "D_f300": 141.61,
+     "D_f600": 69.91,
+     "D_f900": 143.11,
+     "C": 172.93
+    }
+   },
+   {
+    "model": "internal/gpt2-licences-step10",
+    "from_": "openai-community/gpt2",
+    "weights_deg_all": 0.063402,
+    "clocks": {
+     "A_level": 7.7552,
+     "A_bounce": 5.0689,
+     "B_common_k16": 9.631,
+     "B_common_k2": 11.3694,
+     "B_common_k4": 11.2662,
+     "B_common_k8": 7.6248,
+     "B_rare_k16": 12.3733,
+     "B_rare_k2": 12.2514,
+     "B_rare_k4": 11.5805,
+     "B_rare_k8": 8.8723,
+     "D_f300": 6.6357,
+     "D_f600": 5.4037,
+     "D_f900": 7.4249,
+     "C": 6.4565
+    },
+    "per_degree": {
+     "A_level": 122.32,
+     "A_bounce": 79.95,
+     "B_common_k16": 151.9,
+     "B_common_k2": 179.32,
+     "B_common_k4": 177.69,
+     "B_common_k8": 120.26,
+     "B_rare_k16": 195.16,
+     "B_rare_k2": 193.23,
+     "B_rare_k4": 182.65,
+     "B_rare_k8": 139.94,
+     "D_f300": 104.66,
+     "D_f600": 85.23,
+     "D_f900": 117.11,
+     "C": 101.83
+    }
+   },
+   {
+    "model": "internal/gpt2-licences-step100",
+    "from_": "openai-community/gpt2",
+    "weights_deg_all": 0.30167,
+    "clocks": {
+     "A_level": 27.4401,
+     "A_bounce": 18.7209,
+     "B_common_k16": 26.0673,
+     "B_common_k2": 28.4308,
+     "B_common_k4": 28.0089,
+     "B_common_k8": 27.0382,
+     "B_rare_k16": 33.3369,
+     "B_rare_k2": 26.2775,
+     "B_rare_k4": 29.7455,
+     "B_rare_k8": 31.2767,
+     "D_f300": 24.4984,
+     "D_f600": 26.4848,
+     "D_f900": 25.6498,
+     "C": 32.3783
+    },
+    "per_degree": {
+     "A_level": 90.96,
+     "A_bounce": 62.06,
+     "B_common_k16": 86.41,
+     "B_common_k2": 94.24,
+     "B_common_k4": 92.85,
+     "B_common_k8": 89.63,
+     "B_rare_k16": 110.51,
+     "B_rare_k2": 87.11,
+     "B_rare_k4": 98.6,
+     "B_rare_k8": 103.68,
+     "D_f300": 81.21,
+     "D_f600": 87.79,
+     "D_f900": 85.03,
+     "C": 107.33
+    }
+   }
+  ],
+  "MiniLLM recipe": [
+   {
+    "model": "MiniLLM/SFT-gpt2-120M",
+    "from_": "MiniLLM/init-gpt2-120M",
+    "weights_deg_all": null,
+    "clocks": {
+     "A_level": 64.7448,
+     "A_bounce": 108.612,
+     "B_common_k16": 61.2183,
+     "B_common_k2": 63.0767,
+     "B_common_k4": 63.458,
+     "B_common_k8": 65.2975,
+     "B_rare_k16": 62.3847,
+     "B_rare_k2": 62.4333,
+     "B_rare_k4": 63.1027,
+     "B_rare_k8": 65.3888,
+     "D_f300": 63.0383,
+     "D_f600": 53.7194,
+     "D_f900": 53.3962,
+     "C": 35.2587
+    },
+    "per_degree": null
+   },
+   {
+    "model": "MiniLLM/MiniLLM-gpt2-120M",
+    "from_": "MiniLLM/init-gpt2-120M",
+    "weights_deg_all": null,
+    "clocks": {
+     "A_level": 22.525,
+     "A_bounce": 14.1774,
+     "B_common_k16": 17.3427,
+     "B_common_k2": 22.8163,
+     "B_common_k4": 22.3438,
+     "B_common_k8": 22.0138,
+     "B_rare_k16": 16.8624,
+     "B_rare_k2": 25.2473,
+     "B_rare_k4": 27.8829,
+     "B_rare_k8": 23.1796,
+     "D_f300": 14.5465,
+     "D_f600": 21.4762,
+     "D_f900": 14.6117,
+     "C": 14.3787
+    },
+    "per_degree": null
+   }
+  ]
+ },
+ "dose": {
+  "n": 109,
+  "weights_deg_all_quartiles": [
+   0.0109,
+   0.2228,
+   2.5017,
+   10.603,
+   65.135
+  ],
+  "note": "GPT-2 small descendants with a weight angle above 0; Spearman of the weight angle (whole model) with each clock's angle from GPT-2",
+  "readouts": {
+   "A_level": {
+    "spearman": 0.6834,
+    "median_clock_deg": 31.228,
+    "median_deg_per_weight_deg": 23.2
+   },
+   "A_bounce": {
+    "spearman": 0.7325,
+    "median_clock_deg": 21.781,
+    "median_deg_per_weight_deg": 16.48
+   },
+   "B_common_k16": {
+    "spearman": 0.6976,
+    "median_clock_deg": 27.519,
+    "median_deg_per_weight_deg": 20.37
+   },
+   "B_common_k2": {
+    "spearman": 0.6995,
+    "median_clock_deg": 28.76,
+    "median_deg_per_weight_deg": 23.0
+   },
+   "B_common_k4": {
+    "spearman": 0.7049,
+    "median_clock_deg": 28.6,
+    "median_deg_per_weight_deg": 22.24
+   },
+   "B_common_k8": {
+    "spearman": 0.6828,
+    "median_clock_deg": 29.483,
+    "median_deg_per_weight_deg": 22.32
+   },
+   "B_rare_k16": {
+    "spearman": 0.6417,
+    "median_clock_deg": 35.543,
+    "median_deg_per_weight_deg": 22.57
+   },
+   "B_rare_k2": {
+    "spearman": 0.6597,
+    "median_clock_deg": 33.432,
+    "median_deg_per_weight_deg": 25.22
+   },
+   "B_rare_k4": {
+    "spearman": 0.6657,
+    "median_clock_deg": 34.834,
+    "median_deg_per_weight_deg": 24.25
+   },
+   "B_rare_k8": {
+    "spearman": 0.6627,
+    "median_clock_deg": 32.957,
+    "median_deg_per_weight_deg": 24.04
+   },
+   "D_f300": {
+    "spearman": 0.7059,
+    "median_clock_deg": 32.308,
+    "median_deg_per_weight_deg": 22.19
+   },
+   "D_f600": {
+    "spearman": 0.6993,
+    "median_clock_deg": 31.59,
+    "median_deg_per_weight_deg": 20.88
+   },
+   "D_f900": {
+    "spearman": 0.7034,
+    "median_clock_deg": 31.905,
+    "median_deg_per_weight_deg": 21.1
+   },
+   "C": {
+    "spearman": 0.5576,
+    "median_clock_deg": 44.162,
+    "median_deg_per_weight_deg": 23.65
+   }
+  }
+ },
+ "combination": {
+  "best_other": "C",
+  "chosen_on": "family score on the tuning half",
+  "balanced_accuracy": {
+   "A_level": 0.8204,
+   "best_other": 0.7656,
+   "both": 0.7873
+  },
+  "family_score_both": 0.4954713801187993,
+  "mcnemar_both_vs_A": {
+   "only_first_right": 10,
+   "only_second_right": 10,
+   "p": 1.0
+  },
+  "mcnemar_both_vs_best": {
+   "only_first_right": 7,
+   "only_second_right": 8,
+   "p": 1.0
+  }
+ }
+}

@@ -1,0 +1,897 @@
+{
+ "src": "internal",
+ "n_models": 169,
+ "n_tune": 145,
+ "n_report": 24,
+ "note": "settings are chosen on the tuning half by family score; the report half is read at the chosen setting",
+ "surface_settings": {
+  "A_level": {
+   "tune": {
+    "family_score": 0.5261,
+    "held_out": 0.878
+   },
+   "report": {
+    "family_score": 0.6738,
+    "held_out": 0.8295
+   },
+   "all": {
+    "family_score": 0.4751,
+    "held_out": 0.8204
+   }
+  },
+  "A_bounce": {
+   "tune": {
+    "family_score": 0.4978,
+    "held_out": 0.5431
+   },
+   "report": {
+    "family_score": 0.7595,
+    "held_out": 0.7216
+   },
+   "all": {
+    "family_score": 0.5285,
+    "held_out": 0.5746
+   }
+  },
+  "B_common_k16": {
+   "tune": {
+    "family_score": 0.527,
+    "held_out": 0.8304
+   },
+   "report": {
+    "family_score": 0.6799,
+    "held_out": 0.7045
+   },
+   "all": {
+    "family_score": 0.4776,
+    "held_out": 0.7201
+   }
+  },
+  "B_common_k2": {
+   "tune": {
+    "family_score": 0.5277,
+    "held_out": 0.8808
+   },
+   "report": {
+    "family_score": 0.6863,
+    "held_out": 0.767
+   },
+   "all": {
+    "family_score": 0.4802,
+    "held_out": 0.7737
+   }
+  },
+  "B_common_k4": {
+   "tune": {
+    "family_score": 0.5297,
+    "held_out": 0.8304
+   },
+   "report": {
+    "family_score": 0.6808,
+    "held_out": 0.767
+   },
+   "all": {
+    "family_score": 0.4798,
+    "held_out": 0.7435
+   }
+  },
+  "B_common_k8": {
+   "tune": {
+    "family_score": 0.5267,
+    "held_out": 0.8697
+   },
+   "report": {
+    "family_score": 0.6656,
+    "held_out": 0.8295
+   },
+   "all": {
+    "family_score": 0.4772,
+    "held_out": 0.7621
+   }
+  },
+  "B_rare_k16": {
+   "tune": {
+    "family_score": 0.5219,
+    "held_out": 0.867
+   },
+   "report": {
+    "family_score": 0.6657,
+    "held_out": 0.767
+   },
+   "all": {
+    "family_score": 0.4682,
+    "held_out": 0.7973
+   }
+  },
+  "B_rare_k2": {
+   "tune": {
+    "family_score": 0.5193,
+    "held_out": 0.8284
+   },
+   "report": {
+    "family_score": 0.6918,
+    "held_out": 0.7045
+   },
+   "all": {
+    "family_score": 0.4678,
+    "held_out": 0.764
+   }
+  },
+  "B_rare_k4": {
+   "tune": {
+    "family_score": 0.5254,
+    "held_out": 0.8615
+   },
+   "report": {
+    "family_score": 0.6869,
+    "held_out": 0.767
+   },
+   "all": {
+    "family_score": 0.4674,
+    "held_out": 0.7689
+   }
+  },
+  "B_rare_k8": {
+   "tune": {
+    "family_score": 0.5281,
+    "held_out": 0.8615
+   },
+   "report": {
+    "family_score": 0.662,
+    "held_out": 0.8295
+   },
+   "all": {
+    "family_score": 0.4722,
+    "held_out": 0.8055
+   }
+  },
+  "D_f300": {
+   "tune": {
+    "family_score": 0.5239,
+    "held_out": 0.7292
+   },
+   "report": {
+    "family_score": 0.7651,
+    "held_out": 0.892
+   },
+   "all": {
+    "family_score": 0.4879,
+    "held_out": 0.6698
+   }
+  },
+  "D_f600": {
+   "tune": {
+    "family_score": 0.513,
+    "held_out": 0.7403
+   },
+   "report": {
+    "family_score": 0.7409,
+    "held_out": 0.9545
+   },
+   "all": {
+    "family_score": 0.4776,
+    "held_out": 0.6563
+   }
+  },
+  "D_f900": {
+   "tune": {
+    "family_score": 0.5341,
+    "held_out": 0.7954
+   },
+   "report": {
+    "family_score": 0.7845,
+    "held_out": 0.892
+   },
+   "all": {
+    "family_score": 0.495,
+    "held_out": 0.7276
+   }
+  },
+  "C": {
+   "tune": {
+    "family_score": 0.5387,
+    "held_out": 0.878
+   },
+   "report": {
+    "family_score": 0.5342,
+    "held_out": 0.7216
+   },
+   "all": {
+    "family_score": 0.5241,
+    "held_out": 0.7656
+   }
+  }
+ },
+ "chosen": {
+  "B_rare": {
+   "setting": "B_rare_k8",
+   "tune": {
+    "family_score": 0.5281,
+    "held_out": 0.8615
+   },
+   "report": {
+    "family_score": 0.662,
+    "held_out": 0.8295
+   },
+   "spread_on_tune": 0.0088
+  },
+  "B_common": {
+   "setting": "B_common_k4",
+   "tune": {
+    "family_score": 0.5297,
+    "held_out": 0.8304
+   },
+   "report": {
+    "family_score": 0.6808,
+    "held_out": 0.767
+   },
+   "spread_on_tune": 0.003
+  },
+  "D": {
+   "setting": "D_f900",
+   "tune": {
+    "family_score": 0.5341,
+    "held_out": 0.7954
+   },
+   "report": {
+    "family_score": 0.7845,
+    "held_out": 0.892
+   },
+   "spread_on_tune": 0.0211
+  }
+ },
+ "budget": {
+  "A_level": {
+   "by_probes": {
+    "5": {
+     "tune": {
+      "family_score": 0.5251,
+      "held_out": 0.8616,
+      "held_out_sd": 0.0192
+     },
+     "report": {
+      "family_score": 0.6731,
+      "held_out": 0.8233,
+      "held_out_sd": 0.0438
+     }
+    },
+    "10": {
+     "tune": {
+      "family_score": 0.5261,
+      "held_out": 0.8773,
+      "held_out_sd": 0.009
+     },
+     "report": {
+      "family_score": 0.6721,
+      "held_out": 0.8264,
+      "held_out_sd": 0.0368
+     }
+    },
+    "25": {
+     "tune": {
+      "family_score": 0.5257,
+      "held_out": 0.8798,
+      "held_out_sd": 0.0042
+     },
+     "report": {
+      "family_score": 0.6728,
+      "held_out": 0.8295,
+      "held_out_sd": 0.0198
+     }
+    },
+    "50": {
+     "tune": {
+      "family_score": 0.5263,
+      "held_out": 0.8805,
+      "held_out_sd": 0.0025
+     },
+     "report": {
+      "family_score": 0.6738,
+      "held_out": 0.8326,
+      "held_out_sd": 0.0136
+     }
+    },
+    "100": {
+     "tune": {
+      "family_score": 0.5259,
+      "held_out": 0.8805,
+      "held_out_sd": 0.0019
+     },
+     "report": {
+      "family_score": 0.6737,
+      "held_out": 0.8295,
+      "held_out_sd": 0.0
+     }
+    },
+    "200": {
+     "tune": {
+      "family_score": 0.5261,
+      "held_out": 0.878,
+      "held_out_sd": 0.0
+     },
+     "report": {
+      "family_score": 0.6738,
+      "held_out": 0.8295,
+      "held_out_sd": 0.0
+     }
+    }
+   },
+   "probes_needed": 5,
+   "pi_budget": 40.0,
+   "note": "probes_needed: fewest probes whose hold-out accuracy on the tuning half reaches 95% of the full-budget value"
+  },
+  "A_bounce": {
+   "by_probes": {
+    "5": {
+     "tune": {
+      "family_score": 0.5032,
+      "held_out": 0.6749,
+      "held_out_sd": 0.0486
+     },
+     "report": {
+      "family_score": 0.7706,
+      "held_out": 0.7485,
+      "held_out_sd": 0.0482
+     }
+    },
+    "10": {
+     "tune": {
+      "family_score": 0.5025,
+      "held_out": 0.6507,
+      "held_out_sd": 0.0374
+     },
+     "report": {
+      "family_score": 0.7702,
+      "held_out": 0.7659,
+      "held_out_sd": 0.0588
+     }
+    },
+    "25": {
+     "tune": {
+      "family_score": 0.5008,
+      "held_out": 0.5887,
+      "held_out_sd": 0.0325
+     },
+     "report": {
+      "family_score": 0.7614,
+      "held_out": 0.7395,
+      "held_out_sd": 0.0459
+     }
+    },
+    "50": {
+     "tune": {
+      "family_score": 0.4985,
+      "held_out": 0.5688,
+      "held_out_sd": 0.0259
+     },
+     "report": {
+      "family_score": 0.761,
+      "held_out": 0.7204,
+      "held_out_sd": 0.0306
+     }
+    },
+    "100": {
+     "tune": {
+      "family_score": 0.4986,
+      "held_out": 0.5486,
+      "held_out_sd": 0.0104
+     },
+     "report": {
+      "family_score": 0.7605,
+      "held_out": 0.6997,
+      "held_out_sd": 0.0331
+     }
+    },
+    "200": {
+     "tune": {
+      "family_score": 0.4978,
+      "held_out": 0.5431,
+      "held_out_sd": 0.0
+     },
+     "report": {
+      "family_score": 0.7595,
+      "held_out": 0.7216,
+      "held_out_sd": 0.0
+     }
+    }
+   },
+   "probes_needed": 5,
+   "pi_budget": 40.0,
+   "note": "probes_needed: fewest probes whose hold-out accuracy on the tuning half reaches 95% of the full-budget value"
+  },
+  "C": {
+   "by_probes": {
+    "5": {
+     "tune": {
+      "family_score": 0.539,
+      "held_out": 0.8652,
+      "held_out_sd": 0.0271
+     },
+     "report": {
+      "family_score": 0.5321,
+      "held_out": 0.7065,
+      "held_out_sd": 0.0226
+     }
+    },
+    "10": {
+     "tune": {
+      "family_score": 0.5379,
+      "held_out": 0.8758,
+      "held_out_sd": 0.0129
+     },
+     "report": {
+      "family_score": 0.5327,
+      "held_out": 0.7171,
+      "held_out_sd": 0.0136
+     }
+    },
+    "21": {
+     "tune": {
+      "family_score": 0.5387,
+      "held_out": 0.878,
+      "held_out_sd": 0.0
+     },
+     "report": {
+      "family_score": 0.5342,
+      "held_out": 0.7216,
+      "held_out_sd": 0.0
+     }
+    }
+   },
+   "probes_needed": 5,
+   "pi_budget": 4.2,
+   "note": "probes_needed: fewest probes whose hold-out accuracy on the tuning half reaches 95% of the full-budget value"
+  },
+  "B_rare_k8": {
+   "by_probes": {
+    "5": {
+     "tune": {
+      "family_score": 0.5285,
+      "held_out": 0.8346,
+      "held_out_sd": 0.0275
+     },
+     "report": {
+      "family_score": 0.6652,
+      "held_out": 0.8482,
+      "held_out_sd": 0.04
+     }
+    },
+    "10": {
+     "tune": {
+      "family_score": 0.5275,
+      "held_out": 0.8412,
+      "held_out_sd": 0.0257
+     },
+     "report": {
+      "family_score": 0.6616,
+      "held_out": 0.8608,
+      "held_out_sd": 0.0312
+     }
+    },
+    "25": {
+     "tune": {
+      "family_score": 0.5282,
+      "held_out": 0.8432,
+      "held_out_sd": 0.0255
+     },
+     "report": {
+      "family_score": 0.6654,
+      "held_out": 0.8482,
+      "held_out_sd": 0.0286
+     }
+    },
+    "50": {
+     "tune": {
+      "family_score": 0.5283,
+      "held_out": 0.84,
+      "held_out_sd": 0.0255
+     },
+     "report": {
+      "family_score": 0.6615,
+      "held_out": 0.8482,
+      "held_out_sd": 0.0286
+     }
+    },
+    "100": {
+     "tune": {
+      "family_score": 0.5281,
+      "held_out": 0.8503,
+      "held_out_sd": 0.0205
+     },
+     "report": {
+      "family_score": 0.6614,
+      "held_out": 0.8326,
+      "held_out_sd": 0.0136
+     }
+    },
+    "200": {
+     "tune": {
+      "family_score": 0.5281,
+      "held_out": 0.8615,
+      "held_out_sd": 0.0
+     },
+     "report": {
+      "family_score": 0.662,
+      "held_out": 0.8295,
+      "held_out_sd": 0.0
+     }
+    }
+   },
+   "probes_needed": 5,
+   "pi_budget": 40.0,
+   "note": "probes_needed: fewest probes whose hold-out accuracy on the tuning half reaches 95% of the full-budget value"
+  },
+  "B_common_k4": {
+   "by_probes": {
+    "5": {
+     "tune": {
+      "family_score": 0.53,
+      "held_out": 0.8129,
+      "held_out_sd": 0.0432
+     },
+     "report": {
+      "family_score": 0.6792,
+      "held_out": 0.7826,
+      "held_out_sd": 0.0389
+     }
+    },
+    "10": {
+     "tune": {
+      "family_score": 0.5294,
+      "held_out": 0.8306,
+      "held_out_sd": 0.0406
+     },
+     "report": {
+      "family_score": 0.6805,
+      "held_out": 0.7607,
+      "held_out_sd": 0.0272
+     }
+    },
+    "25": {
+     "tune": {
+      "family_score": 0.5292,
+      "held_out": 0.8489,
+      "held_out_sd": 0.0326
+     },
+     "report": {
+      "family_score": 0.68,
+      "held_out": 0.7732,
+      "held_out_sd": 0.0187
+     }
+    },
+    "50": {
+     "tune": {
+      "family_score": 0.5294,
+      "held_out": 0.8456,
+      "held_out_sd": 0.0312
+     },
+     "report": {
+      "family_score": 0.6808,
+      "held_out": 0.767,
+      "held_out_sd": 0.0
+     }
+    },
+    "100": {
+     "tune": {
+      "family_score": 0.5296,
+      "held_out": 0.8501,
+      "held_out_sd": 0.0276
+     },
+     "report": {
+      "family_score": 0.6812,
+      "held_out": 0.767,
+      "held_out_sd": 0.0
+     }
+    },
+    "200": {
+     "tune": {
+      "family_score": 0.5297,
+      "held_out": 0.8304,
+      "held_out_sd": 0.0
+     },
+     "report": {
+      "family_score": 0.6808,
+      "held_out": 0.767,
+      "held_out_sd": 0.0
+     }
+    }
+   },
+   "probes_needed": 5,
+   "pi_budget": 40.0,
+   "note": "probes_needed: fewest probes whose hold-out accuracy on the tuning half reaches 95% of the full-budget value"
+  },
+  "D_f900": {
+   "by_probes": {
+    "5": {
+     "tune": {
+      "family_score": 0.5333,
+      "held_out": 0.8135,
+      "held_out_sd": 0.0247
+     },
+     "report": {
+      "family_score": 0.7806,
+      "held_out": 0.892,
+      "held_out_sd": 0.0
+     }
+    },
+    "10": {
+     "tune": {
+      "family_score": 0.5344,
+      "held_out": 0.8241,
+      "held_out_sd": 0.0281
+     },
+     "report": {
+      "family_score": 0.7835,
+      "held_out": 0.8951,
+      "held_out_sd": 0.0136
+     }
+    },
+    "25": {
+     "tune": {
+      "family_score": 0.534,
+      "held_out": 0.8076,
+      "held_out_sd": 0.0206
+     },
+     "report": {
+      "family_score": 0.785,
+      "held_out": 0.892,
+      "held_out_sd": 0.0
+     }
+    },
+    "50": {
+     "tune": {
+      "family_score": 0.534,
+      "held_out": 0.7984,
+      "held_out_sd": 0.0072
+     },
+     "report": {
+      "family_score": 0.7845,
+      "held_out": 0.892,
+      "held_out_sd": 0.0
+     }
+    },
+    "100": {
+     "tune": {
+      "family_score": 0.5343,
+      "held_out": 0.7955,
+      "held_out_sd": 0.0022
+     },
+     "report": {
+      "family_score": 0.7852,
+      "held_out": 0.892,
+      "held_out_sd": 0.0
+     }
+    },
+    "200": {
+     "tune": {
+      "family_score": 0.5341,
+      "held_out": 0.7954,
+      "held_out_sd": 0.0
+     },
+     "report": {
+      "family_score": 0.7845,
+      "held_out": 0.892,
+      "held_out_sd": 0.0
+     }
+    }
+   },
+   "probes_needed": 5,
+   "pi_budget": 40.0,
+   "note": "probes_needed: fewest probes whose hold-out accuracy on the tuning half reaches 95% of the full-budget value"
+  }
+ },
+ "groups": {
+  "pi_noise": {
+   "A_level": {
+    "boot_se_median": 0.2031,
+    "twin_sd": 0.18206,
+    "pi_noise_median": 191.87
+   },
+   "A_bounce": {
+    "boot_se_median": 0.95208,
+    "twin_sd": 1.34797,
+    "pi_noise_median": 24.72
+   },
+   "B_common_k16": {
+    "boot_se_median": 0.23819,
+    "twin_sd": 0.22986,
+    "pi_noise_median": 149.78
+   },
+   "B_common_k2": {
+    "boot_se_median": 0.22132,
+    "twin_sd": 0.2332,
+    "pi_noise_median": 162.56
+   },
+   "B_common_k4": {
+    "boot_se_median": 0.23012,
+    "twin_sd": 0.2472,
+    "pi_noise_median": 150.84
+   },
+   "B_common_k8": {
+    "boot_se_median": 0.21331,
+    "twin_sd": 0.19193,
+    "pi_noise_median": 175.23
+   },
+   "B_rare_k16": {
+    "boot_se_median": 0.22046,
+    "twin_sd": 0.21442,
+    "pi_noise_median": 189.25
+   },
+   "B_rare_k2": {
+    "boot_se_median": 0.18856,
+    "twin_sd": 0.2006,
+    "pi_noise_median": 192.79
+   },
+   "B_rare_k4": {
+    "boot_se_median": 0.19699,
+    "twin_sd": 0.19801,
+    "pi_noise_median": 195.08
+   },
+   "B_rare_k8": {
+    "boot_se_median": 0.21396,
+    "twin_sd": 0.19943,
+    "pi_noise_median": 191.16
+   },
+   "D_f300": {
+    "boot_se_median": 0.16836,
+    "twin_sd": 1.28826,
+    "pi_noise_median": 37.68
+   },
+   "D_f600": {
+    "boot_se_median": 0.19266,
+    "twin_sd": 0.71751,
+    "pi_noise_median": 69.62
+   },
+   "D_f900": {
+    "boot_se_median": 0.16269,
+    "twin_sd": 1.99469,
+    "pi_noise_median": 25.17
+   },
+   "C": {
+    "boot_se_median": 1.00852,
+    "twin_sd": null,
+    "pi_noise_median": 48.97
+   }
+  },
+  "pi_closure": {
+   "note": "degrees of answer per degree of weight (whole model), GPT-2 small descendants against GPT-2; quartiles",
+   "n": 109,
+   "readouts": {
+    "A_level": [
+     4.4626,
+     23.2028,
+     72.0573
+    ],
+    "A_bounce": [
+     3.3959,
+     16.4838,
+     57.5992
+    ],
+    "B_common_k16": [
+     4.2139,
+     20.3654,
+     73.0318
+    ],
+    "B_common_k2": [
+     4.5567,
+     22.9967,
+     73.6298
+    ],
+    "B_common_k4": [
+     4.4826,
+     22.2355,
+     71.0218
+    ],
+    "B_common_k8": [
+     4.3214,
+     22.3225,
+     68.3015
+    ],
+    "B_rare_k16": [
+     4.5414,
+     22.5744,
+     98.6153
+    ],
+    "B_rare_k2": [
+     4.4902,
+     25.2212,
+     87.1067
+    ],
+    "B_rare_k4": [
+     4.8375,
+     24.2489,
+     98.6027
+    ],
+    "B_rare_k8": [
+     4.4859,
+     24.0437,
+     81.4771
+    ],
+    "D_f300": [
+     4.1496,
+     22.1864,
+     73.6995
+    ],
+    "D_f600": [
+     4.3061,
+     20.8797,
+     60.6982
+    ],
+    "D_f900": [
+     4.2071,
+     21.1008,
+     75.3432
+    ],
+    "C": [
+     6.4903,
+     23.6514,
+     64.3049
+    ]
+   }
+  },
+  "pi_dose": {
+   "note": "relative weight change 2 sin(angle / 2) of GPT-2 small descendants from GPT-2 (whole model); quartiles",
+   "quartiles": [
+    0.0039,
+    0.0437,
+    0.1848
+   ],
+   "licence_fine_tune": {
+    "internal/gpt2-licences-step1": 0.000211,
+    "internal/gpt2-licences-step10": 0.001107,
+    "internal/gpt2-licences-step100": 0.005265
+   }
+  },
+  "pi_mass": {
+   "mass_probe": {
+    "quartiles": [
+     0.5589,
+     0.8095,
+     0.8376
+    ],
+    "below_half": 39
+   },
+   "mass_b_rare": {
+    "quartiles": [
+     0.5876,
+     0.8292,
+     0.8451
+    ],
+    "below_half": 39
+   },
+   "mass_b_common": {
+    "quartiles": [
+     0.5869,
+     0.8098,
+     0.8338
+    ],
+    "below_half": 39
+   },
+   "mass_d": {
+    "quartiles": [
+     0.2585,
+     0.8291,
+     0.8554
+    ],
+    "below_half": 46
+   }
+  },
+  "pi_window": {
+   "note": "position of the first read token / 64-token training window of the licence fine-tune (finetune.py); window lengths of hub fine-tunes are not published, so the group is known for that one sequence only",
+   "by_filler": {
+    "0": 0.78,
+    "300": 5.47,
+    "600": 10.16,
+    "900": 14.84
+   }
+  },
+  "pi_exposure": {
+   "note": "licence fine-tune only: occurrences of the preamble tokens in the 58206 training tokens. The pre-training frequency is not available for any model here, so the ratio itself cannot be formed; a zero count makes it zero whatever the denominator. For hub fine-tunes the training text is unknown.",
+   "rare_tokens_seen": 0,
+   "rare_tokens_with_any": 0,
+   "common_tokens_seen": 9081,
+   "common_tokens_with_any": 49,
+   "common_share_of_training_tokens": 0.15601
+  }
+ }
+}
