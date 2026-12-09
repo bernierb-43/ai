@@ -1,15 +1,13 @@
-20:37:04 request clocks-06 {"task": "clocks", "ids": ["abhinav-gothwal-safe-gen-ai/gpt2-dpo-full-safe", "debela-arg/dialogpt-am-medium-context", "deepparag/Aeona", "nikhilkumar42/gpt2-medium-ppo-full-ft", "openai-community/gpt2-medium", "qikp/hummingbird-350m", "rahul7star/rahul7star-ai-bot-model-v1", "sohammandal01/gpt2-alig
-20:37:04 code 9084c6c | weightprov 0.2
-20:37:04 time left in this job: 3478 s; this round may use 3300 s
-20:37:08   fetched openai-community/gpt2 (548 MB in 2 s)
-20:37:15   fetched openai-community/gpt2-medium (1520 MB in 5 s)
-20:37:23   fetched abhinav-gothwal-safe-gen-ai/gpt2-dpo-full-safe (1419 MB in 6 s)
-20:49:46 abhinav-gothwal-safe-gen-ai/gpt2-dpo-full-safe: answers yes clocks A,B,C,D, 98 matrices, 750 s
-20:49:54   fetched debela-arg/dialogpt-am-medium-context (1419 MB in 7 s)
-21:02:06 debela-arg/dialogpt-am-medium-context: answers yes clocks A,B,C,D, 98 matrices, 740 s
-21:02:14   fetched deepparag/Aeona (1444 MB in 7 s)
-21:14:21 deepparag/Aeona: answers yes clocks A,B,C,D, 98 matrices, 735 s
-21:14:29   fetched nikhilkumar42/gpt2-medium-ppo-full-ft (1419 MB in 6 s)
-21:27:11 nikhilkumar42/gpt2-medium-ppo-full-ft: answers yes clocks A,B,C,D, 98 matrices, 770 s
-21:27:11 left for the next round: 4 (openai-community/gpt2-medium, qikp/hummingbird-350m, rahul7star/rahul7star-ai-bot-model-v1, sohammandal01/gpt2-aligned-dpo-full-assignment)
-exit 3 (code 9084c6c)
+23:43:25 request clocks-06 {"task": "clocks", "ids": ["abhinav-gothwal-safe-gen-ai/gpt2-dpo-full-safe", "debela-arg/dialogpt-am-medium-context", "deepparag/Aeona", "nikhilkumar42/gpt2-medium-ppo-full-ft", "openai-community/gpt2-medium", "qikp/hummingbird-350m", "rahul7star/rahul7star-ai-bot-model-v1", "sohammandal01/gpt2-alig
+23:43:25 code f3b0b96 | weightprov 0.2
+23:43:25 time left in this job: 3479 s; this round may use 3300 s
+23:43:29   fetched openai-community/gpt2 (548 MB in 2 s)
+23:43:37   fetched openai-community/gpt2-medium (1520 MB in 6 s)
+23:53:32 openai-community/gpt2-medium: answers yes clocks A,B,C,D, 98 matrices, 601 s
+23:53:40   fetched openai-community/gpt2-medium (1520 MB in 7 s)
+23:53:51   fetched qikp/hummingbird-350m (1419 MB in 10 s)
+00:03:44 qikp/hummingbird-350m: answers yes clocks A,B,C,D, 98 matrices, 604 s
+00:03:56   fetched rahul7star/rahul7star-ai-bot-model-v1 (1419 MB in 11 s)
+00:14:07 rahul7star/rahul7star-ai-bot-model-v1: answers yes clocks A,B,C,D, 98 matrices, 623 s
+00:14:08 left for the next round: 1 (sohammandal01/gpt2-aligned-dpo-full-assignment)
+exit 3 (code f3b0b96)
