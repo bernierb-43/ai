@@ -25,6 +25,7 @@ independently trained roots.
 | `finetune.py`, `finetune_text_tokens.json` | GPT-2 small trained 1, 10 and 100 steps on the licence texts, read on both rulers |
 | `make_sample.py`, `manifests/sample_v1.json` | The seeded, stratified sample of about 200 models and its request files |
 | `standards.py`, `first_order.py` | The reference standards (families by weights) and the first-order checks |
+| `score_clocks.py`, `groups.py`, `cloud_checks.py`, `report.py` | Scores of the clocks, the nondimensional groups and response surface, the cloud methods on these records, and the figures; results in `records/analysis/REPORT.md` |
 | `cloud/` | Conversation Cloud methods (no API data) |
 | `run_request.py`, `merge_records.py` | Runs one request; merges the part files |
 | `tests/` | Offline checks: `test_pipeline.py`, `test_clocks.py`, `test_sweep.py` (with `hubstub.py`, a local stand-in for the hub) |

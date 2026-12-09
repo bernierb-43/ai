@@ -84,12 +84,13 @@ def main(argv=None):
             pts = [(max(w[m], floor), D[key][g, names.index(m)]) for m in seq if m in names and w.get(m) is not None and m != GPT2]
             if len(pts) >= 2:
                 ax.plot(*zip(*pts), color=INK, lw=1.4, zorder=4)
-                ax.annotate(label, pts[-1], textcoords='offset points', xytext=(5, 4), fontsize=7.5, color=INK)
+                ax.annotate(label, pts[-1], textcoords='offset points', xytext=(-4, 6) if 'licence' in label else (6, -10), ha='right' if 'licence' in label else 'left', fontsize=7.5, color=INK)
         ax.set_xscale('log'); ax.set_xlim(0.004, 120); ax.set_ylim(0, 92)
         ax.set_title(title, fontsize=10, loc='left', color=INK)
         ax.set_xlabel('weight angle from GPT-2, whole model (degrees, log)', fontsize=8.5, color=INK)
     axes[0].set_ylabel('answer angle from GPT-2 (degrees)', fontsize=8.5, color=INK)
     handles, labels = axes[0].get_legend_handles_labels()
+    _u = dict(zip(labels, handles)); labels, handles = list(_u), list(_u.values())
     if handles:
         fig.legend(handles, labels, loc='lower center', ncol=min(7, len(labels)), frameon=False, fontsize=8)
     fig.suptitle('The plane: how far the answers have moved for how far the weights have moved (models of GPT-2 small\'s shape; src: internal)', fontsize=10.5, x=0.01, ha='left', color=INK)
@@ -113,7 +114,7 @@ def main(argv=None):
         ax.set_xticks(np.arange(len(keys))); ax.set_xticklabels([k.replace('_', ' ') for k in keys], fontsize=8.5, color=INK)
         ax.set_ylabel('degrees of answer per degree of weight', fontsize=8.5, color=INK)
         ax.set_title('Closure: how far each clock moves per degree of weight change, along the licence-text fine-tune of GPT-2\n(high closure would be a small bar; src: internal)', fontsize=10, loc='left', color=INK)
-        ax.legend(frameon=False, fontsize=8)
+        _h, _l = ax.get_legend_handles_labels(); _u = dict(zip(_l, _h)); ax.legend(list(_u.values()), list(_u), frameon=False, fontsize=8)
         ax.grid(axis='x', visible=False)
         fig.tight_layout()
         fig.savefig(os.path.join(A, 'fig_closure.png'), dpi=150)
@@ -131,7 +132,7 @@ def main(argv=None):
     ax.set_xlabel('%s: angle from GPT-2 (degrees)' % best.replace('_', ' '), fontsize=9, color=INK)
     ax.set_ylabel('A level: angle from GPT-2 (degrees)', fontsize=9, color=INK)
     ax.set_title('Clock A against %s, every model with answers (src: internal)' % best.replace('_', ' '), fontsize=10, loc='left', color=INK)
-    ax.legend(frameon=False, fontsize=8)
+    _h, _l = ax.get_legend_handles_labels(); _u = dict(zip(_l, _h)); ax.legend(list(_u.values()), list(_u), frameon=False, fontsize=8)
     fig.tight_layout()
     fig.savefig(os.path.join(A, 'fig_concordia.png'), dpi=150)
     plt.close(fig)

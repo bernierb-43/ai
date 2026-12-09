@@ -287,6 +287,17 @@ def main(argv=None):
                               per_degree={k: round(float(D[k][i0, j] / w), 2) for k in R} if w else None))
         clo[label] = steps
     out['closure'] = clo
+    # ---- dose: among GPT-2's own descendants, does a clock's angle from GPT-2 rise with the weight angle from GPT-2?
+    if 'openai-community/gpt2' in names:
+        from scipy.stats import spearmanr
+        g = names.index('openai-community/gpt2')
+        wdeg = np.array([num(rows.get(m, {}).get('deg_all_gpt2')) if num(rows.get(m, {}).get('deg_all_gpt2')) is not None else np.nan for m in names])
+        sel = np.array([f == 'openai-gpt2' and i != g and wdeg[i] > 0 for i, f in enumerate(fam)])
+        if sel.sum() >= 5:
+            out['dose'] = dict(n=int(sel.sum()), weights_deg_all_quartiles=[round(float(x), 4) for x in np.nanpercentile(wdeg[sel], [0, 25, 50, 75, 100])],
+                               note='GPT-2 small descendants with a weight angle above 0; Spearman of the weight angle (whole model) with each clock\'s angle from GPT-2',
+                               readouts={k: dict(spearman=round(float(spearmanr(wdeg[sel], D[k][g][sel])[0]), 4), median_clock_deg=round(float(np.median(D[k][g][sel])), 3),
+                                                 median_deg_per_weight_deg=round(float(np.median(D[k][g][sel] / wdeg[sel])), 2)) for k in R})
     # ---- combination: A_level alone, the best other clock alone, both together
     others = [k for k in R if not k.startswith('A_') and out['readouts'][k]['held_out']]
     if others and out['readouts']['A_level']['held_out']:
