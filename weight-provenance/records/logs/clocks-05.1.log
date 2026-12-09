@@ -1,11 +1,14 @@
-20:36:57 request clocks-05 {"task": "clocks", "ids": ["ma921/gpt2-large_dpo_imdb_noise30_epoch5", "menevia16a/DialoGPT-large-ricksanchez", "openai-community/gpt2-large", "putsan/gpt2-eng-large", "tarsur909/gpt2-large-imdb-sft-1ep-75p", "Aspect11/DialoGPT-Medium-LiSBot", "GabbyDaBUNBUN/DialoGPT-medium-PinkiePie", "Vaneanea/Dia
-20:36:57 code 9084c6c | weightprov 0.2
-20:36:57 time left in this job: 3479 s; this round may use 3300 s
-20:37:00   fetched openai-community/gpt2 (548 MB in 1 s)
-20:37:15   fetched openai-community/gpt2-large (3247 MB in 13 s)
-20:37:23   fetched ma921/gpt2-large_dpo_imdb_noise30_epoch5 (1548 MB in 6 s)
-20:58:38 ma921/gpt2-large_dpo_imdb_noise30_epoch5: answers yes clocks A,B,C,D, 146 matrices, 1282 s
-20:58:53   fetched menevia16a/DialoGPT-large-ricksanchez (3096 MB in 13 s)
-21:21:31 menevia16a/DialoGPT-large-ricksanchez: answers yes clocks A,B,C,D, 146 matrices, 1373 s
-21:21:32 left for the next round: 6 (openai-community/gpt2-large, putsan/gpt2-eng-large, tarsur909/gpt2-large-imdb-sft-1ep-75p, Aspect11/DialoGPT-Medium-LiSBot, GabbyDaBUNBUN/DialoGPT-medium-PinkiePie, Vaneanea/DialoGPT-medium-stewie-p-test-1)
-exit 3 (code 9084c6c)
+23:42:11 request clocks-05 {"task": "clocks", "ids": ["ma921/gpt2-large_dpo_imdb_noise30_epoch5", "menevia16a/DialoGPT-large-ricksanchez", "openai-community/gpt2-large", "putsan/gpt2-eng-large", "tarsur909/gpt2-large-imdb-sft-1ep-75p", "Aspect11/DialoGPT-Medium-LiSBot", "GabbyDaBUNBUN/DialoGPT-medium-PinkiePie", "Vaneanea/Dia
+23:42:11 code f3b0b96 | weightprov 0.2
+23:42:11 time left in this job: 3479 s; this round may use 3300 s
+23:42:21   fetched openai-community/gpt2 (548 MB in 7 s)
+23:42:40   fetched openai-community/gpt2-large (3247 MB in 17 s)
+23:43:05   fetched putsan/gpt2-eng-large (3096 MB in 22 s)
+23:43:51 putsan/gpt2-eng-large: answers no, 146 matrices, 70 s
+23:44:14   fetched tarsur909/gpt2-large-imdb-sft-1ep-75p (3096 MB in 21 s)
+00:05:58 tarsur909/gpt2-large-imdb-sft-1ep-75p: answers yes clocks A,B,C,D, 146 matrices, 1327 s
+00:06:05   fetched openai-community/gpt2-medium (1520 MB in 6 s)
+00:06:22   fetched Aspect11/DialoGPT-Medium-LiSBot (1444 MB in 15 s)
+00:16:28 Aspect11/DialoGPT-Medium-LiSBot: answers yes clocks A,B,C,D, 98 matrices, 623 s
+00:16:28 left for the next round: 2 (GabbyDaBUNBUN/DialoGPT-medium-PinkiePie, Vaneanea/DialoGPT-medium-stewie-p-test-1)
+exit 3 (code f3b0b96)
