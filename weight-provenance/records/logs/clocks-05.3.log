@@ -1,0 +1,5 @@
+00:16:49 request clocks-05 {"task": "clocks", "ids": ["ma921/gpt2-large_dpo_imdb_noise30_epoch5", "menevia16a/DialoGPT-large-ricksanchez", "openai-community/gpt2-large", "putsan/gpt2-eng-large", "tarsur909/gpt2-large-imdb-sft-1ep-75p", "Aspect11/DialoGPT-Medium-LiSBot", "GabbyDaBUNBUN/DialoGPT-medium-PinkiePie", "Vaneanea/Dia
+00:16:49 code f3b0b96 | weightprov 0.2
+00:16:49 time left in this job: 1402 s; this round may use 1252 s
+00:16:51 left for the next round: 2 (GabbyDaBUNBUN/DialoGPT-medium-PinkiePie, Vaneanea/DialoGPT-medium-stewie-p-test-1)
+exit 3 (code f3b0b96)
