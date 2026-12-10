@@ -1,0 +1,696 @@
+{
+ "src": "internal",
+ "licence": "MIT: karpathy/tinyllamas weights, karpathy/llama2.c tokenizer and format (LICENSE-llama2.c.txt)",
+ "models": {
+  "stories260K": {
+   "config": {
+    "dim": 64,
+    "hidden": 172,
+    "layers": 5,
+    "heads": 8,
+    "kv_heads": 4,
+    "vocab": 512,
+    "seq_len": 512,
+    "shared": true
+   },
+   "base": {
+    "file": "stories260K.bin",
+    "dtype": "f32",
+    "tensors": [
+     {
+      "name": "tok",
+      "shape": [
+       512,
+       64
+      ],
+      "offset": 0
+     },
+     {
+      "name": "rms_att",
+      "shape": [
+       5,
+       64
+      ],
+      "offset": 131072
+     },
+     {
+      "name": "wq",
+      "shape": [
+       5,
+       64,
+       64
+      ],
+      "offset": 132352
+     },
+     {
+      "name": "wk",
+      "shape": [
+       5,
+       32,
+       64
+      ],
+      "offset": 214272
+     },
+     {
+      "name": "wv",
+      "shape": [
+       5,
+       32,
+       64
+      ],
+      "offset": 255232
+     },
+     {
+      "name": "wo",
+      "shape": [
+       5,
+       64,
+       64
+      ],
+      "offset": 296192
+     },
+     {
+      "name": "rms_ffn",
+      "shape": [
+       5,
+       64
+      ],
+      "offset": 378112
+     },
+     {
+      "name": "w1",
+      "shape": [
+       5,
+       172,
+       64
+      ],
+      "offset": 379392
+     },
+     {
+      "name": "w2",
+      "shape": [
+       5,
+       64,
+       172
+      ],
+      "offset": 599552
+     },
+     {
+      "name": "w3",
+      "shape": [
+       5,
+       172,
+       64
+      ],
+      "offset": 819712
+     },
+     {
+      "name": "rms_final",
+      "shape": [
+       64
+      ],
+      "offset": 1039872
+     }
+    ],
+    "bytes": 1040128
+   },
+   "finetuned": {
+    "file": "stories260K_licence100.bin",
+    "dtype": "f32",
+    "tensors": [
+     {
+      "name": "tok",
+      "shape": [
+       512,
+       64
+      ],
+      "offset": 0
+     },
+     {
+      "name": "rms_att",
+      "shape": [
+       5,
+       64
+      ],
+      "offset": 131072
+     },
+     {
+      "name": "wq",
+      "shape": [
+       5,
+       64,
+       64
+      ],
+      "offset": 132352
+     },
+     {
+      "name": "wk",
+      "shape": [
+       5,
+       32,
+       64
+      ],
+      "offset": 214272
+     },
+     {
+      "name": "wv",
+      "shape": [
+       5,
+       32,
+       64
+      ],
+      "offset": 255232
+     },
+     {
+      "name": "wo",
+      "shape": [
+       5,
+       64,
+       64
+      ],
+      "offset": 296192
+     },
+     {
+      "name": "rms_ffn",
+      "shape": [
+       5,
+       64
+      ],
+      "offset": 378112
+     },
+     {
+      "name": "w1",
+      "shape": [
+       5,
+       172,
+       64
+      ],
+      "offset": 379392
+     },
+     {
+      "name": "w2",
+      "shape": [
+       5,
+       64,
+       172
+      ],
+      "offset": 599552
+     },
+     {
+      "name": "w3",
+      "shape": [
+       5,
+       172,
+       64
+      ],
+      "offset": 819712
+     },
+     {
+      "name": "rms_final",
+      "shape": [
+       64
+      ],
+      "offset": 1039872
+     }
+    ],
+    "bytes": 1040128,
+    "steps": 100,
+    "lr": 0.001,
+    "batch": 8,
+    "window": 64,
+    "seed": 5,
+    "text": "14 licence texts, /usr/share/common-licenses",
+    "tokens": 142797,
+    "loss_first": 4.0064,
+    "loss_last": 2.2574
+   },
+   "angle_deg": 4.15935,
+   "tokenizer": "tok512.bin",
+   "reference": {
+    "prompt": "Once upon a time",
+    "ids": [
+     1,
+     403,
+     407,
+     261,
+     378
+    ],
+    "greedy_base": [
+     1,
+     403,
+     407,
+     261,
+     378,
+     432,
+     383,
+     286,
+     261,
+     376,
+     298,
+     315,
+     421,
+     395,
+     317,
+     426,
+     338,
+     401,
+     396,
+     267,
+     337,
+     410,
+     408,
+     419,
+     292,
+     411,
+     322,
+     265,
+     282,
+     295,
+     433,
+     426,
+     385,
+     328,
+     432,
+     358,
+     394,
+     261,
+     370,
+     432,
+     352,
+     266,
+     268,
+     388,
+     426
+    ],
+    "greedy_finetuned": [
+     1,
+     403,
+     407,
+     261,
+     378,
+     432,
+     410,
+     457,
+     414,
+     330,
+     274,
+     415,
+     293,
+     307,
+     417,
+     429,
+     302,
+     372,
+     410,
+     293,
+     261,
+     416,
+     410,
+     457,
+     414,
+     330,
+     266,
+     410,
+     457,
+     414,
+     330,
+     266,
+     410,
+     457,
+     414,
+     330,
+     266,
+     410,
+     457,
+     414,
+     330,
+     266,
+     410,
+     457,
+     414
+    ],
+    "text_base": "Once upon a time, there was a little girl named Lily. She loved to play outside in the park. One day, she saw a big, red ball.",
+    "text_finetuned": "Once upon a time, Cover This License is an Covered Covered Covered Covered Co",
+    "top5_ids": [
+     432,
+     383,
+     322,
+     353,
+     323
+    ],
+    "top5_logits": [
+     17.7994,
+     14.2813,
+     9.7097,
+     9.5873,
+     9.1342
+    ]
+   }
+  },
+  "stories15M": {
+   "config": {
+    "dim": 288,
+    "hidden": 768,
+    "layers": 6,
+    "heads": 6,
+    "kv_heads": 6,
+    "vocab": 32000,
+    "seq_len": 256,
+    "shared": true
+   },
+   "base": {
+    "file": "stories15M.bin",
+    "dtype": "f16",
+    "tensors": [
+     {
+      "name": "tok",
+      "shape": [
+       32000,
+       288
+      ],
+      "offset": 0
+     },
+     {
+      "name": "rms_att",
+      "shape": [
+       6,
+       288
+      ],
+      "offset": 18432000
+     },
+     {
+      "name": "wq",
+      "shape": [
+       6,
+       288,
+       288
+      ],
+      "offset": 18435456
+     },
+     {
+      "name": "wk",
+      "shape": [
+       6,
+       288,
+       288
+      ],
+      "offset": 19430784
+     },
+     {
+      "name": "wv",
+      "shape": [
+       6,
+       288,
+       288
+      ],
+      "offset": 20426112
+     },
+     {
+      "name": "wo",
+      "shape": [
+       6,
+       288,
+       288
+      ],
+      "offset": 21421440
+     },
+     {
+      "name": "rms_ffn",
+      "shape": [
+       6,
+       288
+      ],
+      "offset": 22416768
+     },
+     {
+      "name": "w1",
+      "shape": [
+       6,
+       768,
+       288
+      ],
+      "offset": 22420224
+     },
+     {
+      "name": "w2",
+      "shape": [
+       6,
+       288,
+       768
+      ],
+      "offset": 25074432
+     },
+     {
+      "name": "w3",
+      "shape": [
+       6,
+       768,
+       288
+      ],
+      "offset": 27728640
+     },
+     {
+      "name": "rms_final",
+      "shape": [
+       288
+      ],
+      "offset": 30382848
+     }
+    ],
+    "bytes": 30383424
+   },
+   "finetuned": {
+    "file": "stories15M_licence100.bin",
+    "dtype": "f16",
+    "tensors": [
+     {
+      "name": "tok",
+      "shape": [
+       32000,
+       288
+      ],
+      "offset": 0
+     },
+     {
+      "name": "rms_att",
+      "shape": [
+       6,
+       288
+      ],
+      "offset": 18432000
+     },
+     {
+      "name": "wq",
+      "shape": [
+       6,
+       288,
+       288
+      ],
+      "offset": 18435456
+     },
+     {
+      "name": "wk",
+      "shape": [
+       6,
+       288,
+       288
+      ],
+      "offset": 19430784
+     },
+     {
+      "name": "wv",
+      "shape": [
+       6,
+       288,
+       288
+      ],
+      "offset": 20426112
+     },
+     {
+      "name": "wo",
+      "shape": [
+       6,
+       288,
+       288
+      ],
+      "offset": 21421440
+     },
+     {
+      "name": "rms_ffn",
+      "shape": [
+       6,
+       288
+      ],
+      "offset": 22416768
+     },
+     {
+      "name": "w1",
+      "shape": [
+       6,
+       768,
+       288
+      ],
+      "offset": 22420224
+     },
+     {
+      "name": "w2",
+      "shape": [
+       6,
+       288,
+       768
+      ],
+      "offset": 25074432
+     },
+     {
+      "name": "w3",
+      "shape": [
+       6,
+       768,
+       288
+      ],
+      "offset": 27728640
+     },
+     {
+      "name": "rms_final",
+      "shape": [
+       288
+      ],
+      "offset": 30382848
+     }
+    ],
+    "bytes": 30383424,
+    "steps": 100,
+    "lr": 0.0001,
+    "batch": 8,
+    "window": 64,
+    "seed": 5,
+    "text": "14 licence texts, /usr/share/common-licenses",
+    "tokens": 52691,
+    "loss_first": 7.9544,
+    "loss_last": 3.7751
+   },
+   "angle_deg": 3.94343,
+   "tokenizer": "tokenizer.bin",
+   "reference": {
+    "prompt": "Once upon a time",
+    "ids": [
+     1,
+     9038,
+     2501,
+     263,
+     931
+    ],
+    "greedy_base": [
+     1,
+     9038,
+     2501,
+     263,
+     931,
+     29892,
+     727,
+     471,
+     263,
+     2217,
+     7826,
+     4257,
+     365,
+     2354,
+     29889,
+     2296,
+     18012,
+     304,
+     1708,
+     5377,
+     297,
+     278,
+     6575,
+     845,
+     457,
+     29889,
+     3118,
+     2462,
+     29892,
+     1183,
+     4446,
+     263,
+     4802,
+     29892,
+     2654,
+     8287,
+     297,
+     278,
+     14744,
+     29889,
+     739,
+     471,
+     278,
+     6575,
+     29991
+    ],
+    "greedy_finetuned": [
+     1,
+     9038,
+     2501,
+     263,
+     931,
+     29892,
+     727,
+     471,
+     263,
+     2217,
+     7826,
+     4257,
+     365,
+     2354,
+     29889,
+     2296,
+     18012,
+     304,
+     1708,
+     411,
+     902,
+     11232,
+     29879,
+     322,
+     29748,
+     4518,
+     367,
+     1503,
+     29889,
+     3118,
+     2462,
+     29892,
+     365,
+     2354,
+     29915,
+     29879,
+     16823,
+     4433,
+     902,
+     304,
+     1371,
+     411,
+     278,
+     664,
+     297
+    ],
+    "text_base": "Once upon a time, there was a little girl named Lily. She loved to play outside in the sunshine. One day, she saw a big, red ball in the sky. It was the sun!",
+    "text_finetuned": "Once upon a time, there was a little girl named Lily. She loved to play with her dolls and teddy bears. One day, Lily's mom asked her to help with the work in",
+    "top5_ids": [
+     29892,
+     727,
+     297,
+     263,
+     1023
+    ],
+    "top5_logits": [
+     18.3591,
+     14.9793,
+     11.3635,
+     10.0144,
+     7.9922
+    ]
+   }
+  }
+ }
+}

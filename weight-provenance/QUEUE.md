@@ -5,14 +5,13 @@ only (`src: internal`); no API data in this repo. Move an item to "Done" with th
 
 ## In progress
 
-- **E3, weight-tweak lab** in Weight Petrography: a small MIT-licensed model (karpathy/tinyllamas `stories260K`,
-  `stories15M`) run in the page; weights selected by colour band, by cluster and by most-changed (against a
-  fine-tuned copy), changed by hand, with answers, angle and degrees of answer per degree of weight updated live.
-  Files fetched by `requests/lab-fetch.json`. The TinyStories-1M/3M/8M checkpoints state no licence and are not
-  used.
+- Nothing. Next up is E1.
 
 ## Next
 
+0. **E3 follow-ups.** Use the lab for a first dose curve by hand: one tensor family, one rule, increasing share, and
+   record degrees of answer per degree of weight. Then decide whether to script it (same forward pass in
+   `lab/lab_model.py`). A "most moved" copy from a fire-text fine-tune once E2 has one.
 1. **E1, partial fine-tunes** (plan section E1). Headline readouts: clock C and the bounce, the two clocks with the
    most different closure doses.
 2. **E2, fire-text dose** (plan section E2). Federal records only; two factors crossed (specificity × quantity), each
@@ -44,6 +43,13 @@ only (`src: internal`); no API data in this repo. Move an item to "Done" with th
   there).
 
 ## Done
+
+- **E3, weight-tweak lab** in Weight Petrography (artifact version 1796946295-cf20). stories260K and stories15M
+  (MIT) run in the page. Six selection rules: colour band, strongest rows, strongest columns, principal pattern,
+  smallest, most moved by a 100-step fine-tune on the licence texts. Four edits: scale, zero, flip, noise. The page
+  shows the answer angle per token, the weight angle and degrees per degree. Reference and fine-tune:
+  `lab/lab_model.py`, `lab/lab.json`. The page's JavaScript reproduces the Python greedy tokens exactly for both
+  models and both copies. Fine-tune angles: 4.16° (260K), 3.94° (15M).
 
 - Step 0 on the full sample and the closure dose per clock: `followup.py`, `records/analysis/followup.json`
   (commit 0a9851a).
