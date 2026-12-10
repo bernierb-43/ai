@@ -118,6 +118,30 @@ if req['task'] == 'specimens':
         args += ['--deadline', str(deadline - 150)]
     sys.exit(specimens.main(args))
 
+if req['task'] == 'fetch':
+    # download open files named in the request (open-weight models and their tokenizers) into records/<dir>,
+    # with source, size and sha256 recorded; no token is used
+    import hashlib, urllib.request
+    d = os.path.join(out, req.get('dir', 'fetched')); os.makedirs(d, exist_ok=True); rec = []
+    for f in req['files']:
+        dst = os.path.join(d, f['as'])
+        if not os.path.exists(dst):
+            log('fetching', f['url'])
+            with urllib.request.urlopen(urllib.request.Request(f['url'], headers={'User-Agent': 'weight-provenance'}), timeout=300) as r, open(dst + '.part', 'wb') as o:
+                n = 0
+                while True:
+                    b = r.read(1 << 20)
+                    if not b: break
+                    n += len(b)
+                    if n > f.get('max_bytes', 200 << 20): raise SystemExit('too large: ' + f['url'])
+                    o.write(b)
+            os.replace(dst + '.part', dst)
+        h = hashlib.sha256(open(dst, 'rb').read()).hexdigest()
+        rec.append(dict(file=f['as'], url=f['url'], bytes=os.path.getsize(dst), sha256=h, licence=f.get('licence', '')))
+        log(f['as'], rec[-1]['bytes'], h[:12])
+    json.dump(dict(src='internal', note=req.get('note', ''), files=rec), open(os.path.join(d, 'FETCHED.json'), 'w'), indent=1)
+    sys.exit(0)
+
 if req['task'] == 'recheck':
     # every layer, with restoration and the layer-to-layer map, for models the quick reading placed far from their reference
     import csv, glob

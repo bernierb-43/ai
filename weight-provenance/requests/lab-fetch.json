@@ -1,0 +1,9 @@
+{"task": "fetch", "dir": "lab", "max_seconds": 900,
+ "note": "Small open-weight models for the Weight Petrography weight-tweak lab (E3). karpathy/tinyllamas and karpathy/llama2.c are MIT licensed; the TinyStories-1M/3M/8M checkpoints state no licence and are not used.",
+ "files": [
+  {"url": "https://huggingface.co/karpathy/tinyllamas/resolve/main/stories260K/stories260K.bin", "as": "stories260K.bin", "licence": "MIT (karpathy/tinyllamas)"},
+  {"url": "https://huggingface.co/karpathy/tinyllamas/resolve/main/stories260K/tok512.bin", "as": "tok512.bin", "licence": "MIT (karpathy/tinyllamas)"},
+  {"url": "https://huggingface.co/karpathy/tinyllamas/resolve/main/stories15M.bin", "as": "stories15M.bin", "licence": "MIT (karpathy/tinyllamas)", "max_bytes": 80000000},
+  {"url": "https://raw.githubusercontent.com/karpathy/llama2.c/master/tokenizer.bin", "as": "tokenizer.bin", "licence": "MIT (karpathy/llama2.c)"},
+  {"url": "https://raw.githubusercontent.com/karpathy/llama2.c/master/LICENSE", "as": "LICENSE-llama2.c.txt", "licence": "MIT"}
+ ]}
