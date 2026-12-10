@@ -1,0 +1,14 @@
+23:33:06 request lab-fetch {"task": "fetch", "dir": "lab", "max_seconds": 900, "note": "Small open-weight models for the Weight Petrography weight-tweak lab (E3). karpathy/tinyllamas and karpathy/llama2.c are MIT licensed; the TinyStories-1M/3M/8M checkpoints state no licence and are not used.", "files": [{"url": "https://hug
+23:33:06 code dbdcb61 | weightprov 0.2
+23:33:06 time left in this job: 3479 s; this round may use 900 s
+23:33:06 fetching https://huggingface.co/karpathy/tinyllamas/resolve/main/stories260K/stories260K.bin
+23:33:06 stories260K.bin 1056540 b0a507e7ad0f
+23:33:06 fetching https://huggingface.co/karpathy/tinyllamas/resolve/main/stories260K/tok512.bin
+23:33:06 tok512.bin 6227 037cb335abb2
+23:33:06 fetching https://huggingface.co/karpathy/tinyllamas/resolve/main/stories15M.bin
+23:33:06 stories15M.bin 60816028 cd590644d963
+23:33:06 fetching https://raw.githubusercontent.com/karpathy/llama2.c/master/tokenizer.bin
+23:33:06 tokenizer.bin 433869 50a52ef822ee
+23:33:06 fetching https://raw.githubusercontent.com/karpathy/llama2.c/master/LICENSE
+23:33:06 LICENSE-llama2.c.txt 1063 e87b912002f0
+exit 0 (code dbdcb61)
