@@ -250,3 +250,43 @@ A clock earns its place only if it sorts families **and** disagrees with clock A
 - `records/analysis/angles.json`: in the format of Weight Petrography's `d/angles.json` (a `models` key with the same
   fields, plus one block per clock), so the app can load it.
 - A short list of what did not work and why.
+
+## Next experiments (added 10 December 2026, after the first full run)
+
+The first run found no high-closure clock: every black-box readout passes through the trained layers. The clocks do
+carry family information at low dose, fading as the weights move. `followup.py` reruns step 0 on the full sample and
+fits each clock's **closure dose** w50 from P(hit | w) = c + (1 − c) / (1 + (w / w50)^k).
+
+### E1. Partial fine-tunes (the last place a high-closure clock could live)
+
+GPT-2 small, trained on the licence text with matched loss reduction, five ways: full; LoRA rank 8 on attention
+(q, v); LoRA rank 8 on the MLP; last 2 blocks only; everything but the token and position tables. Measure clocks
+A to D and the weight angle at 1, 10, 100 and 300 steps. Prediction, stated before the run: every black-box readout
+still passes through trained layers in all five, so none becomes high-closure; what may differ is degrees of answer
+per degree of weight, which would make the training method itself readable. Add any hub LoRA adapters for GPT-2
+small that load without custom code as a check.
+
+### E2. Domain dose (forest-fire text, prompt held constant)
+
+- Model: GPT-2 small. Prompts held constant: "Report on the fire near <place>:" for a place that is in the training
+  text, a place that is not, and a generic "Report on the fire:".
+- Text: public-domain US federal fire records only (for example InciWeb incident updates, NIFC situation reports,
+  NWCG publications). Log the source of every document. Nothing copyrighted, nothing personal beyond public
+  officials' titles.
+- Two factors, crossed, because they are different things:
+  - specificity: general fire science; regional situation reports; one incident's narrative; that incident's
+    day-by-day updates (acres, containment, crews);
+  - quantity: 10^3, 10^4, 10^5 and 10^6 tokens.
+- Dose control: run each cell twice, once for one pass over its text and once at a fixed step budget (the same
+  number of steps for every cell), so "more data" and "more training" are not the same variable.
+- Readouts: (a) full-vocabulary next-token distributions along a fixed reference report, teacher-forced, as
+  Bhattacharyya angles from the base model; (b) 50 sampled reports per prompt, scored for facts from the training
+  text (places, acres, dates); (c) clock A as the off-target control. The **on/off ratio** (angle on the fire prompt
+  over angle on number lists) measures how specific the change is.
+- Weight angle at every checkpoint on the same ruler, so every result also has degrees of answer per degree of weight.
+
+### E3. Weight-tweak lab (interactive, in Weight Petrography)
+
+A small open-weight model run in the browser, whose weights the viewer selects by colour and changes by hand, with
+the answers updated live. See the reply of 10 December for the design; it needs a model small enough to ship with
+the page (TinyStories-1M or -8M class) and its licence checked first.
