@@ -104,6 +104,41 @@ were not available on one ruler, so it has no per-degree value.
 Clock A against clock C: the two agree near the origin (little training) and scatter widely beyond 20°. There is no
 single curve that models of one family stay on.
 
+## Step 0 on the full sample (A3)
+
+From `followup.json` (169 models, 14,196 pairs, 200 bootstrap lists) and `records/audit/B4.json`. Step 0 was rerun on
+the new sample; the first run (`first_order.json`) had 17 models.
+
+**Closure dose w50**: the weight angle from the root at which half the above-chance nearest-neighbour family signal is
+gone (155 models in a family of two or more with a finite root angle). Point values are `followup.json`; intervals are
+B4's (2,000 resamples of models, 95%).
+
+| Readout | w50 | 95% interval | Upper / lower |
+|---|---|---|---|
+| A bounce | 0.38° | 0.14 to 1.17 | 8.4 |
+| D 600 | 1.74° | 0.71 to 4.79 | 6.7 |
+| B rare 8 | 3.61° | 1.23 to 8.79 | 7.1 |
+| B common 8 | 3.67° | 1.48 to 8.96 | 6.1 |
+| A simplex | 3.72° | 1.29 to 13.0 | 10.1 |
+| A level | 6.18° | 2.21 to 22.2 | 10.0 |
+| C | 10.3° | 2.73 to 78.2 | 28.7 |
+
+Every interval spans a factor of 6 to 29, so w50 is an order-of-magnitude statement. **Do not rank readouts whose
+intervals overlap**: A level, A simplex, B rare, B common, D 600 and C cannot be told apart by w50 (D 600's interval
+overlaps A level's and C's; B4's note that D 600 sits clearly below them does not hold). Only A bounce's interval is
+disjoint from A level, A simplex, B and C; A bounce against C differs (log ratio 3.36, 95% 1.86 to 5.19, p = 0.0105 after the
+x 21 selection correction). The intervals keep each model's nearest-neighbour hit fixed, so they are somewhat narrow.
+All w50 values are below 100°.
+
+**Error correlation** (shared probe lists, pooled over pairs): A level with B common 0.92, B rare 0.87, A simplex
+0.74, D 600 0.61, A bounce 0.13. A bounce with the others 0.09 to 0.11 (A simplex -0.01). C is bootstrapped over its own
+contexts, so it has none. A, B and D make correlated errors; the bounce is the only readout whose errors are nearly
+independent of A.
+
+**Mantel** (distance matrices against A level; Spearman, p = 0.001 for every pair, the floor of this run's
+permutations; `clock_scores.json` uses 10,000 permutations and gives p = 0.0001): A simplex 0.97, B rare 0.99,
+B common 1.00, D 600 0.94, A bounce 0.52, C 0.49; A bounce against C 0.27.
+
 ## Nondimensional groups and tuning (step 4a)
 
 From `groups.json`.
@@ -166,7 +201,9 @@ From `cloud_checks.json` and `cloud_part3/`.
 
 | File | Holds |
 |---|---|
-| `first_order.json`, `standards.json` | step 0, from the earlier run (not rerun on the new sample) |
+| `followup.json` | step 0 rerun on the full 169-model sample: closure doses, error correlations, Mantel (`followup.py`) |
+| `first_order.json`, `standards.json` | step 0, first run on 17 models (136 pairs); kept for reference |
+| `../audit/B3.json` to `B6.json` | December 2026 audit tests |
 | `clock_scores.json` | scores, noise, split, closure, dose, combination |
 | `groups.json` | nondimensional groups, response surface, probe budget |
 | `cloud_checks.json`, `cloud_part3/` | cloud methods |
@@ -175,3 +212,9 @@ From `cloud_checks.json` and `cloud_part3/`.
 | `fig_plane.png`, `fig_closure.png`, `fig_concordia.png` | the three figures |
 
 Rebuild: `python score_clocks.py && python groups.py && python cloud_checks.py --gpt2 <gpt2 safetensors> && python report.py`.
+
+## Changelog
+
+| Date | Change | Why | Ledger |
+|---|---|---|---|
+| 10 Dec 2026 | Files table: `followup.json` added, `first_order.json` described as the 17-model first run. New section "Step 0 on the full sample" with closure doses, B4 intervals, error correlations, Mantel | The report said step 0 was not rerun; `followup.py` reran it | A3 |
