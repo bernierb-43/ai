@@ -1,5 +1,5 @@
 """B6: Fisher-Rao prediction of teacher-forced angle on lab models. See audit/tests/B6.md. src: internal.
-usage: python b6_fisher_rao.py [stories260K|stories15M]"""
+usage: python b6_fisher_rao.py [stories260K|stories15M ...]   (no argument: stories260K, then stories15M merged into B6.json)"""
 import sys, os, math, time, json
 import numpy as np, torch
 import common
@@ -81,8 +81,8 @@ def boot_ratio(recs, rng):
     return [round(float(np.percentile(r, 2.5)), 4), round(float(np.percentile(r, 97.5)), 4)]
 
 
-def main():
-    model = sys.argv[1] if len(sys.argv) > 1 else 'stories260K'; t0 = time.time()
+def main(model):
+    t0 = time.time()
     cfg, W0, toks, sc, ft = sw.load(model); ids = lm.encode('Once upon a time', toks, sc)
     g0, d0 = sw.greedy(cfg, W0, ids, 48); start = len(ids)
     # ---- self-checks
@@ -150,4 +150,4 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    for m in sys.argv[1:] or ['stories260K', 'stories15M']: main(m)  # 260K first: it writes the file, 15M merges into it
