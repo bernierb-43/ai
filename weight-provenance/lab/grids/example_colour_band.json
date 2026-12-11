@@ -1,0 +1,162 @@
+[
+ {
+  "model": "stories260K",
+  "tensor": "wq",
+  "layers": "all",
+  "rule": "band",
+  "band": [
+   1.0,
+   6.0
+  ],
+  "op": "scale",
+  "a": 1.5,
+  "repeat": 1,
+  "select": "locked",
+  "samples": 8,
+  "new": 60
+ },
+ {
+  "model": "stories260K",
+  "tensor": "wq",
+  "layers": "all",
+  "rule": "band",
+  "band": [
+   1.0,
+   6.0
+  ],
+  "op": "scale",
+  "a": 0.75,
+  "repeat": 1,
+  "select": "locked",
+  "samples": 8,
+  "new": 60
+ },
+ {
+  "model": "stories260K",
+  "tensor": "wq",
+  "layers": "all",
+  "rule": "band",
+  "band": [
+   1.0,
+   6.0
+  ],
+  "op": "scale",
+  "a": 0.5,
+  "repeat": 1,
+  "select": "locked",
+  "samples": 8,
+  "new": 60
+ },
+ {
+  "model": "stories260K",
+  "tensor": "wq",
+  "layers": "all",
+  "rule": "band",
+  "band": [
+   1.0,
+   6.0
+  ],
+  "op": "scale",
+  "a": 0.25,
+  "repeat": 1,
+  "select": "locked",
+  "samples": 8,
+  "new": 60
+ },
+ {
+  "model": "stories260K",
+  "tensor": "wq",
+  "layers": "all",
+  "rule": "band",
+  "band": [
+   1.0,
+   6.0
+  ],
+  "op": "scale",
+  "a": 0.0,
+  "repeat": 1,
+  "select": "locked",
+  "samples": 8,
+  "new": 60
+ },
+ {
+  "model": "stories260K",
+  "tensor": "w2",
+  "layers": "all",
+  "rule": "band",
+  "band": [
+   1.0,
+   6.0
+  ],
+  "op": "scale",
+  "a": 1.5,
+  "repeat": 1,
+  "select": "locked",
+  "samples": 8,
+  "new": 60
+ },
+ {
+  "model": "stories260K",
+  "tensor": "w2",
+  "layers": "all",
+  "rule": "band",
+  "band": [
+   1.0,
+   6.0
+  ],
+  "op": "scale",
+  "a": 0.75,
+  "repeat": 1,
+  "select": "locked",
+  "samples": 8,
+  "new": 60
+ },
+ {
+  "model": "stories260K",
+  "tensor": "w2",
+  "layers": "all",
+  "rule": "band",
+  "band": [
+   1.0,
+   6.0
+  ],
+  "op": "scale",
+  "a": 0.5,
+  "repeat": 1,
+  "select": "locked",
+  "samples": 8,
+  "new": 60
+ },
+ {
+  "model": "stories260K",
+  "tensor": "w2",
+  "layers": "all",
+  "rule": "band",
+  "band": [
+   1.0,
+   6.0
+  ],
+  "op": "scale",
+  "a": 0.25,
+  "repeat": 1,
+  "select": "locked",
+  "samples": 8,
+  "new": 60
+ },
+ {
+  "model": "stories260K",
+  "tensor": "w2",
+  "layers": "all",
+  "rule": "band",
+  "band": [
+   1.0,
+   6.0
+  ],
+  "op": "scale",
+  "a": 0.0,
+  "repeat": 1,
+  "select": "locked",
+  "samples": 8,
+  "new": 60
+ }
+]

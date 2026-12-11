@@ -127,6 +127,7 @@ been changed, not what it came from. Two models can look equally far from a pare
 | Weight-tweak lab: select cells by a rule, edit, measure answer and weight angles | `weight-provenance/lab/sweep.py`, `weight-provenance/lab/lab_model.py` |
 | Conversation Cloud methods on open-weight records (no API data) | `weight-provenance/cloud/`, `weight-provenance/cloud_checks.py` |
 | Weight Petrography page source (`python3 weight-petrography/build.py` writes `site/index.html`) | `weight-petrography/` |
+| Worked example: find weights by colour, edit them, tune the dose (page screenshots, script, results) | `weight-petrography/EXAMPLE.md` |
 | Offline checks | `weight-provenance/tests/` |
 
 Use cases: audit an open-weight fine-tune's distance from its stated parent; test a proposed provenance signal against
