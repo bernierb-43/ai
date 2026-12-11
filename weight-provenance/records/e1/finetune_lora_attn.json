@@ -1,0 +1,80 @@
+{
+ "src": "internal",
+ "model": "openai-community/gpt2",
+ "sha": "",
+ "text_files": [
+  "Apache-2.0",
+  "Artistic",
+  "BSD",
+  "CC0-1.0",
+  "GFDL-1.2",
+  "GFDL-1.3",
+  "GPL-1",
+  "GPL-2",
+  "GPL-3",
+  "LGPL-2",
+  "LGPL-2.1",
+  "LGPL-3",
+  "MPL-1.1",
+  "MPL-2.0"
+ ],
+ "text_tokens": 58206,
+ "recipe": {
+  "optimiser": "AdamW",
+  "lr": 0.001,
+  "weight_decay": 0.0,
+  "batch": 8,
+  "block": 64,
+  "seed": 5
+ },
+ "torch": "2.11.0",
+ "weights": 124439808,
+ "steps": {
+  "1": {
+   "comparable": true,
+   "deg_all": 0.008124813720785282,
+   "deg_blocks_med": 0.0,
+   "n_blocks": 48,
+   "shared": 148,
+   "turned": false,
+   "moved_all": 0.0001418047512379704,
+   "loss": 3.820826292037964,
+   "relative_change": 0.00014180475233470532
+  },
+  "10": {
+   "comparable": true,
+   "deg_all": 0.05790468892275753,
+   "deg_blocks_med": 0.0,
+   "n_blocks": 48,
+   "shared": 148,
+   "turned": false,
+   "moved_all": 0.0010106282094804778,
+   "loss": 3.601755142211914,
+   "relative_change": 0.0010106282146974917
+  },
+  "100": {
+   "comparable": true,
+   "deg_all": 0.3973503519842053,
+   "deg_blocks_med": 0.0,
+   "n_blocks": 48,
+   "shared": 148,
+   "turned": false,
+   "moved_all": 0.006935204079230472,
+   "loss": 2.4451024532318115,
+   "relative_change": 0.0069352041485270036
+  },
+  "300": {
+   "comparable": true,
+   "deg_all": 0.8311426724131399,
+   "deg_blocks_med": 0.0,
+   "n_blocks": 48,
+   "shared": 148,
+   "turned": false,
+   "moved_all": 0.014507251100739206,
+   "loss": 2.9315061569213867,
+   "relative_change": 0.014507251251941519
+  }
+ },
+ "method": "lora_attn",
+ "trainable": 294912
+}
