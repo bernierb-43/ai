@@ -139,6 +139,26 @@ independent of A.
 permutations; `clock_scores.json` uses 10,000 permutations and gives p = 0.0001): A simplex 0.97, B rare 0.99,
 B common 1.00, D 600 0.94, A bounce 0.52, C 0.49; A bounce against C 0.27.
 
+**Nearest-neighbour family hit rate by weight angle** (`followup.json`, `dose`; 155 models). A model "hits" when its
+nearest neighbour in answer distance is in its own family. Chance is the mean probability that a random neighbour is
+in the family, per bin.
+
+| Weight angle from root | Models | Chance | A level | A bounce | B rare 8 | D 600 | C |
+|---|---|---|---|---|---|---|---|
+| 0 to 0.1° | 36 | 0.59 | 1.00 | 0.97 | 1.00 | 1.00 | 1.00 |
+| 0.1 to 1° | 40 | 0.52 | 0.95 | 0.75 | 0.98 | 0.90 | 0.93 |
+| 1 to 5° | 31 | 0.55 | 0.87 | 0.61 | 0.81 | 0.74 | 0.90 |
+| 5 to 20° | 32 | 0.63 | 0.72 | 0.62 | 0.59 | 0.59 | 0.78 |
+| 20 to 90° | 16 | 0.59 | 0.69 | 0.56 | 0.44 | 0.69 | 0.69 |
+| All | 155 | 0.57 | 0.87 | 0.73 | 0.81 | 0.81 | 0.88 |
+
+Overall A level hits 0.87 against chance 0.57 (`hit_all`, `chance_all`); the other readouts hit 0.73 to 0.88. The rate
+falls with dose to chance. **The last bin (20° and more) is at chance**: with 16 models every readout is within about 0.15
+of 0.59 (0.44 to 0.69), on both sides of it. The 5 to 20° bin is already near chance for A bounce, B rare 8 and D 600. The overall
+figure is carried by lightly trained models, which are near-copies of their root (the first bin is 1.00 by
+construction); it is not evidence that the clocks track descent at high dose. The other readouts (A simplex, B common 8)
+are in `followup.json`.
+
 ## Nondimensional groups and tuning (step 4a)
 
 From `groups.json`.
@@ -218,3 +238,4 @@ Rebuild: `python score_clocks.py && python groups.py && python cloud_checks.py -
 | Date | Change | Why | Ledger |
 |---|---|---|---|
 | 10 Dec 2026 | Files table: `followup.json` added, `first_order.json` described as the 17-model first run. New section "Step 0 on the full sample" with closure doses, B4 intervals, error correlations, Mantel | The report said step 0 was not rerun; `followup.py` reran it | A3 |
+| 10 Dec 2026 | Nearest-neighbour family hit rate by weight-angle bin, with per-bin chance; last bin at chance | Missing from the report. The ledger quoted chance as 0.56; `followup.json` has `chance_all` 0.569, so 0.57 | A4 |
