@@ -37,10 +37,10 @@ Seeded 10 December 2026 by Brigid Bernier and Claude (Anthropic) from the queue,
 | id | item | source | imp | diff | owner | status | result |
 |---|---|---|---|---|---|---|---|
 | B1 | Rebuild check: `followup.py`, `score_clocks.py`, `groups.py` rerun with torch 2.11 / numpy 2.5.5; outputs byte-identical to the committed JSON | director | 1 | O | director | fixed | no diff |
-| B2 | REPORT.md text against the JSON it cites: every number | deliverable 2 | 1 | H | haiku-auditor → sonnet-scientist | assigned | findings/B2.md |
-| B3 | New test: partial Mantel, clock distance against family, controlling for weight angle | deliverable 1 | 1 | S | sonnet-scientist | assigned | tests/B3.md |
-| B4 | New test: bootstrap intervals on every closure dose w50 in `followup.json` | deliverable 1 | 1 | S | sonnet-scientist | assigned | tests/B4.md |
-| B5 | New test: Kendall's W across clocks | deliverable 1 | 2 | S | sonnet-scientist | assigned | tests/B5.md |
+| B2 | REPORT.md text against the JSON it cites: every number | deliverable 2 | 1 | H | haiku-auditor → sonnet-scientist | found | findings/B2.md: core tables match; moderate: A3 Files line, Jaccard quotes D600 not chosen D900, MiniLLM 14–23 should be 14–28, Π_closure upper quartile to 99 not 70, 3,570 draws unsourced; minor rounding. Counts in "What was run" unchecked |
+| B3 | New test: partial Mantel, clock distance against family, controlling for weight angle | deliverable 1 | 1 | S | sonnet-scientist | found | 9fcb53c: partial r +0.12 to +0.31 (positive: no ancestry signal); family and dose proxy collinear (r −0.76), so weak test; no pairwise non-root weight angles exist |
+| B4 | New test: bootstrap intervals on every closure dose w50 in `followup.json` | deliverable 1 | 1 | S | sonnet-scientist | found | 2c5ebe8: w50 intervals span ×6 to ×29 (A level 6.18°, 2.21–22.2; C 10.3°, 2.73–78.2); only A bounce vs C separable (p 0.011 corrected) |
+| B5 | New test: Kendall's W across clocks | deliverable 1 | 2 | S | sonnet-scientist | found | 43113bc: W 0.885 (0.839–0.921), 0.733 after removing dose; C least concordant. Rerun by director reproduces |
 | B6 | New test: Fisher-Rao prediction of degrees per degree on the lab models | deliverable 1 | 1 | S | sonnet-scientist | open | wave 2 |
 | B7 | `cloud_checks.py` rerun (needs GPT-2 safetensors, anonymous hub read) | deliverable 2 | 2 | S | | open | wave 2 |
 | B8 | Root README for three readers | deliverable 4 | 2 | S | sonnet-scientist | open | last |
@@ -49,3 +49,6 @@ Scope cut by Brigid, 10 Dec 2026: logit lens, activation patching, CKA/SVCCA, we
 A10, A11 and A13 to A20 are deferred (not rejected) to keep the audit to two waves.
 
 ## Progress
+- Wave 1 (10 Dec): B1 rebuild reproduces byte for byte; B2 report audit found 5 moderate text errors, no wrong headline; B3–B5 run, none changes a headline (BH over B3–B5 passes; B6 pending).
+- Plan: report corrections (B2 items, A3, A4, A5, A9, B4 intervals) wait for B6 so the BH family is final.
+- Next: wave 2 = B6 Fisher-Rao (scientist), B7 cloud rerun (director); then report edits, then README.
