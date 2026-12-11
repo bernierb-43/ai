@@ -16,10 +16,10 @@ Seeded 10 December 2026 by Brigid Bernier and Claude (Anthropic) from the queue,
 | A4 | Nearest-neighbour family hit rate by weight-angle bin (0.87 overall against chance 0.56; last bin at chance) is not in the report; check, add with per-bin chance | conversation | 2 | S | sonnet-scientist | fixed | c55e517 (chance is 0.57, not 0.56) |
 | A5 | MSWD-style consistency value (median 1,068) is uninformative while the readouts share no physical scale; find a common scale (e.g. Fisher-Rao / Bhattacharyya angle units for every clock) or drop the statistic | conversation | 1 | S | sonnet-scientist | fixed | 19ca832: dropped as not interpretable |
 | A6 | Batch unmixing of pooled samples ARI 0.84 against tree split 0.11: explain the gap (method, sample, or leakage) | report | 2 | S | | open | |
-| A7 | Gap-rule signature collapsed for 137 of 169 models because the rule cannot express "drawn to the last answer"; extend the rule or record it as a leftover strategy | report | 2 | S | | open | |
+| A7 | Gap-rule signature collapsed for 137 of 169 models because the rule cannot express "drawn to the last answer"; extend the rule or record it as a leftover strategy | report | 2 | S | director | rejected | recorded as a strategy that does not fit these models (REPORT "What did not work" 4): the rule cannot express "drawn to the last answer"; extending it is new modelling, not a fix |
 | A8 | Tune/report split by family leaves 24 models on the report side; decide on a better split or report its power | report | 2 | S | | open | |
 | A9 | Mac 0.3013° against runner 0.3017° for the same weights: name the runner as the reference ruler in the report and README | report | 3 | H | sonnet-scientist | fixed | efe0702 (torch also differs: 2.11.0 vs 2.15.0+cpu) |
-| A10 | E1 partial fine-tunes (plan E1); headline readouts clock C and the bounce | queue | 1 | S | | open | |
+| A10 | E1 partial fine-tunes (plan E1); headline readouts clock C and the bounce | queue | 1 | S | sonnet-engineer | assigned | records/e1/ |
 | A11 | E2 fire-text dose (plan E2): US federal public-domain records only, every source logged; two crossed factors | queue | 2 | S | | open | |
 | A12 | Closure-dose figure from `followup.json`: hit rate against weight angle per clock, fitted curves, per-bin chance | queue | 2 | S | | open | |
 | A13 | GPT-2 XL family (10 models) died out of memory: one model per job, or read the three specimen matrices by range | queue | 3 | S | | open | |
@@ -45,6 +45,7 @@ Seeded 10 December 2026 by Brigid Bernier and Claude (Anthropic) from the queue,
 | B7 | `cloud_checks.py` rerun (needs GPT-2 safetensors, anonymous hub read) | deliverable 2 | 2 | S | director | fixed | cloud_checks.py rerun (GPT-2 safetensors sha256 248dfc39…, anonymous hub read): cloud_checks.json byte-identical |
 | B8 | Root README for three readers | deliverable 4 | 2 | S | sonnet-scientist | fixed | eb2ebd4, 1b967b7 (director corrections: B3 range, hub wording, deps) |
 | B9 | Clock C "full and stored agree to 0.018°" was the float16 maximum; full vs stored reaches 1.08° | director, from report pass | 3 | O | director | fixed | see REPORT changelog |
+| B11 | Pairwise weight angles from the stored specimens (three matrices); validate against whole-model angle; rerun B3 with them; result figures | director | 1 | S | sonnet-scientist | assigned | tests/B11.md, records/audit/figs/ |
 | B10 | Unsourced numbers in "What did not work": 49,242 tokens, 13 byte tokens, "10 descendants" | report pass | 3 | H | | open | |
 
 Scope cut by Brigid, 10 Dec 2026: logit lens, activation patching, CKA/SVCCA, weight spectra, Aitchison/PERMANOVA,
@@ -63,3 +64,6 @@ A10, A11 and A13 to A20 are deferred (not rejected) to keep the audit to two wav
 - Wave 4 (10 Dec): README rewritten for three readers (B8); director ran every command it gives (B3–B5 reproduce, report.py runs; figures differ by pixels under another matplotlib).
 - Plan: all four deliverables done within the cut scope; B10 and deferred items stay open.
 - Next: ask Brigid before pushing `audit-2026-12` and opening the pull request.
+- Wave 5 (10 Dec, after the PR draft): Brigid asked for the next steps. A10 (E1) assigned with director decisions (marks not matched loss; LoRA lr 1e-3; hub adapters skipped); B11 pairwise specimen angles and result figures assigned; A7 closed as a recorded strategy.
+- Plan: B11 replaces B3's proxy if the specimen ruler validates against whole-model angles.
+- Next: review E1 and B11, rerun figures, report section.
