@@ -46,10 +46,12 @@ GPT-2 small trained on the 58,206 licence-text tokens (`finetune.py`, `finetune_
 | 1 | 0.0121° | runner |
 | 10 | 0.0634° | runner |
 | 100 | 0.3017° | runner; blocks median 0.2003°. The original run gave 0.3017° (ONNX start file) |
-| 100 | 0.3013° | rerun on the Mac (hub safetensors start file) |
+| 100 | 0.3013° | platform check on the Mac (hub safetensors start file) |
 
-The two start files are bit-identical, and the runner reproduces 0.3017° from the hub file, so the 0.0004° gap is the
-Mac's platform, not the weights or the definition.
+The runner is the reference ruler (0.3017°, GitHub runner, Linux x86-64, torch 2.15.0+cpu); the Mac value is a platform
+check (macOS arm64, torch 2.11.0). The two start files are bit-identical and the runner reproduces the original 0.3017°
+from the hub file, so the 0.0004° gap comes from the machine or the torch version (both differ; the records cannot
+separate them), not from the weights or the definition.
 
 ## Scores (step 4)
 
@@ -224,7 +226,7 @@ From `cloud_checks.json` and `cloud_part3/`.
 8. **Π_exposure and Π_window for hub fine-tunes.** Their training text and window lengths are not published, so both
    groups are measured on the licence fine-tune only.
 9. **An even tune/report split.** Splitting by family leaves 24 models on the report side.
-10. **Mac against runner.** The same code and start weights give 0.3013° on the Mac and 0.3017° on the runner.
+10. **Mac against runner.** The same code and start weights give 0.3013° on the Mac and 0.3017° on the runner (machine and torch version both differ). The runner is the reference.
 
 ## Files
 
@@ -249,3 +251,4 @@ Rebuild: `python score_clocks.py && python groups.py && python cloud_checks.py -
 | 10 Dec 2026 | Files table: `followup.json` added, `first_order.json` described as the 17-model first run. New section "Step 0 on the full sample" with closure doses, B4 intervals, error correlations, Mantel | The report said step 0 was not rerun; `followup.py` reran it | A3 |
 | 10 Dec 2026 | Nearest-neighbour family hit rate by weight-angle bin, with per-bin chance; last bin at chance | Missing from the report. The ledger quoted chance as 0.56; `followup.json` has `chance_all` 0.569, so 0.57 | A4 |
 | 10 Dec 2026 | MSWD-style value (median 1,068) declared not interpretable and left out of every conclusion; not re-expressed on a common scale | Readouts share no physical scale and measure different quantities, so the value is large by construction | A5 |
+| 10 Dec 2026 | Runner named as the reference ruler (0.3017°), Mac 0.3013° as a platform check; gap attributed to machine or torch version (2.11.0 against 2.15.0+cpu, both in `finetune_angles*.json`) | The report blamed the Mac's platform only | A9 |
