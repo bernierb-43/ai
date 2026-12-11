@@ -11,8 +11,8 @@ ancestry:
 
 - Every clock's family score is at chance (0.47 to 0.53; all intervals include 0.5).
 - Every clock moves 60 to 250 degrees of answer per degree of weight along a controlled fine-tune. After 100 steps
-  (0.30° of weights) GPT-2's answers have moved 19° to 33°, more than some unrelated seeds sit from it.
-- Clocks B and D rank model pairs the same way clock A does (Spearman 0.90 to 1.00). They are not independent clocks.
+  (0.30° of weights) GPT-2's answers have moved 19° to 33°.
+- Clocks B and D rank model pairs the same way clock A does (Spearman 0.89 to 1.00). They are not independent clocks.
 - Rare-token preambles sort families no better than common-token preambles; slightly worse at every length.
 - Combining clock A with the best other clock does not beat clock A (McNemar p = 1.0).
 
@@ -26,7 +26,7 @@ not markers of descent.
 |---|---|---|
 | Models in the sample | 208 | `manifests/sample_v1.json` |
 | Read by the runners | 193 | `records/parts/clocks-*.csv` |
-| With answers on all four clocks | 166, plus the 3 licence fine-tune checkpoints = 169 | `records/clocks/` |
+| With answers on all four clocks | 166, plus the 3 licence fine-tune checkpoints = 169 | `records/clocks/` (197 files: these 169, the 27 optics-only, and `clock_c_gpt2_full.npz`) |
 | Optics only (other vocabulary or layout) | 27 | same |
 | Twins (second seed) | 20 | `records/clocks_twin/` |
 | Not read | 15 | see "What did not work" |
@@ -67,14 +67,16 @@ hold-out, over 5 families).
 | C | 0.524 (0.47–0.59) | 0.53 (0.41–0.70) | 0.77 (0.52–0.80) | 0.48 | none (no draw) | 49 |
 | D, 300 filler | 0.488 (0.43–0.55) | 0.77 (0.58–0.93) | 0.67 (0.47–0.72) | 0.92 | 1.29° | 38 |
 | D, 600 filler | 0.478 (0.41–0.54) | 0.74 (0.54–0.89) | 0.66 (0.50–0.77) | 0.94 | 0.72° | 70 |
-| D, 900 filler | 0.495 (0.43–0.56) | 0.79 (0.59–0.96) | 0.73 (0.44–0.77) | 0.89 | 1.99° | 25 |
+| D, 900 filler | 0.495 (0.43–0.56) | 0.78 (0.59–0.96) | 0.73 (0.44–0.77) | 0.89 | 1.99° | 25 |
 
 - **Family score at chance.** The GPT-2 small family dominates: its fine-tunes are as far from each other in their
   answers as from unrelated models.
 - **The report half looks better but is small.** Splitting by family puts GPT-2 small on the tuning side: 145 models
   to tune on, 24 to report on (two families of more than one model). Its intervals run from about 0.5 to 0.9.
-- **Independence.** Mantel p = 0.0001 for every clock against A. The misassigned models overlap with A's by Jaccard
-  0.32 (bounce), 0.34 (C), 0.38 (D at 600), 0.53 (B rare), 0.68 (B common). Only C and the bounce are partly separate.
+- **Independence.** Mantel p = 0.0001 for every clock against A (10,000 permutations). The misassigned models overlap
+  with A's by Jaccard 0.32 (bounce), 0.34 (C), 0.27 / 0.38 / 0.27 (D at 300 / 600 / 900 filler), 0.53 (B rare 8), 0.68
+  (B common 8; 0.40 at the chosen 4 tokens). Only B at 8 tokens overlaps A's errors strongly; the bounce, C and D are
+  partly separate in their errors, though D ranks pairs like A (Spearman 0.89 to 0.94).
 - **Clock B's claim.** Family score, rare against common: 0.468 / 0.480 (2 tokens), 0.467 / 0.480 (4), 0.472 / 0.477
   (8), 0.468 / 0.478 (16).
 - **Combination.** A level 0.820, best other (C, chosen on the tuning half) 0.766, both 0.787. McNemar both against A:
@@ -98,7 +100,7 @@ Across the 109 GPT-2 small descendants with a weight angle above zero (quartiles
 angle from GPT-2 rises with the weight angle: Spearman 0.64 to 0.73 for A, B and D, 0.56 for C. The median is 16 to 25
 degrees of answer per degree of weight for every clock.
 
-The MiniLLM sequence (init → SFT, init → MiniLLM) moves 54° to 65° and 14° to 23° on A, B and D; its weight angles
+The MiniLLM sequence (init → SFT, init → MiniLLM) moves 53° to 65° and 14° to 28° on A, B and D; its weight angles
 were not available on one ruler, so it has no per-degree value.
 
 ![concordia](fig_concordia.png)
@@ -177,11 +179,11 @@ From `groups.json`.
 | Group | Value | Reading |
 |---|---|---|
 | Π_noise | 25 to 195 (median, by readout) | precision is not the limit |
-| Π_closure | median 16 to 25; quartiles about 4 to 70 | far from small for every clock |
+| Π_closure | median 16 to 25; lower quartile 3 to 6, upper quartile 58 to 99 | far from small for every clock |
 | Π_dose | quartiles 0.004, 0.044, 0.18; licence fine-tune 0.0002, 0.0011, 0.0053 | relative weight change |
 | Π_budget | 40 or more (A, B, D); 4 (C) | 5 probes already give 95% of the full-budget hold-out accuracy |
 | Π_mass | median 0.81 to 0.83; 39 models under 0.5 (46 on D) | valid for most, flagged for the rest |
-| Π_window | 0.8, 5.5, 10.2, 14.8 for filler 0, 300, 600, 900 | above 1 for every filler setting used |
+| Π_window | 0.8, 5.5, 10.2, 14.8 for filler 0, 300, 600, 900 | above 1 for filler of 300 or more; 0.8 with none |
 | Π_exposure | 0 for the rare tokens (none of the 50 occurs in the training text); the common tokens are 15.6% of it | known for the licence fine-tune only |
 
 **Response surface.** Settings were chosen on the tuning half by family score: 8 rare tokens, 4 common tokens, 900
@@ -202,7 +204,7 @@ From `cloud_checks.json` and `cloud_part3/`.
   setting. GPT-2 at four other temperatures called "setting" 1 of 4; 3 were called "same".
 - **Unmixing pooled bags** (20 bags). By batches: mean adjusted Rand index 0.84, right number of sources in 10. By the
   tree: 0.11, right in 2, mean share error 0.41.
-- **Part 3, run as written** on `microsoft/DialoGPT-small` (3,570 draws): predicted pass share 0.330 against 0.331
+- **Part 3, run as written** on `microsoft/DialoGPT-small` (119 prompt cells; 2,376 scored and 1,190 raw draws, `cloud_part3/summary.json`): predicted pass share 0.330 against 0.331
   observed; per-cell correlation 0.375 at 10 draws a cell; the hard count was at least the typical count in 119 of
   119 cells.
 
@@ -252,3 +254,12 @@ Rebuild: `python score_clocks.py && python groups.py && python cloud_checks.py -
 | 10 Dec 2026 | Nearest-neighbour family hit rate by weight-angle bin, with per-bin chance; last bin at chance | Missing from the report. The ledger quoted chance as 0.56; `followup.json` has `chance_all` 0.569, so 0.57 | A4 |
 | 10 Dec 2026 | MSWD-style value (median 1,068) declared not interpretable and left out of every conclusion; not re-expressed on a common scale | Readouts share no physical scale and measure different quantities, so the value is large by construction | A5 |
 | 10 Dec 2026 | Runner named as the reference ruler (0.3017°), Mac 0.3013° as a platform check; gap attributed to machine or torch version (2.11.0 against 2.15.0+cpu, both in `finetune_angles*.json`) | The report blamed the Mac's platform only | A9 |
+| 10 Dec 2026 | Spearman range for B and D 0.90 to 1.00 to 0.89 to 1.00 | D 900 is 0.89 (`clock_scores.json`) | B2-2 |
+| 10 Dec 2026 | Jaccard line quotes D at all three filler settings and B common at 8 and at the chosen 4 tokens; "only C and the bounce are partly separate" replaced | The chosen D is 900 (0.27), not 600; B common chosen is 4 tokens (0.40) (`groups.json` `chosen`); D at 300 and 900 is as separate as the bounce | B2-3 |
+| 10 Dec 2026 | MiniLLM ranges 54° to 65° and 14° to 23° to 53° to 65° and 14° to 28° | D 900 init to SFT is 53.4; B rare k4 init to MiniLLM is 27.9 (`clock_scores.json`, `closure`) | B2-4 |
+| 10 Dec 2026 | Π_closure quartiles "about 4 to 70" to 3 to 6 and 58 to 99 | `groups.json` `pi_closure` quartiles per readout | B2-5 |
+| 10 Dec 2026 | D 900 report-half score 0.79 to 0.78 | 0.7845 in `clock_scores.json`; the prose already said 0.78 | B2-6 |
+| 10 Dec 2026 | Π_window "above 1 for every filler setting used" qualified (none: 0.8) | The row's own value for filler 0 is 0.78 | B2-7 |
+| 10 Dec 2026 | Clause "more than some unrelated seeds sit from it" removed | No file the report cites holds an unrelated-seed distance | B2-8 |
+| 10 Dec 2026 | "3,570 draws" replaced by 2,376 scored and 1,190 raw draws in 119 cells | Sums of `n` and `n_raw` in `cloud_part3/summary.json` (3,566 in all; 3,570 is 119 x 30, not in any file) | B2-9 |
+| 10 Dec 2026 | Counts in "What was run" confirmed (208, 193, 166, 27, 15, 20 twins); the 197 files in `records/clocks` explained | Checked against `manifests/sample_v1.json` and `records/parts/clocks-*.csv`; 197 = 169 + 27 + `clock_c_gpt2_full.npz` | B2 |
