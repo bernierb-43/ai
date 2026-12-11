@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git checkout:*)",
+      "Bash(git branch:*)",
+      "Bash(ls:*)",
+      "Bash(mkdir:*)"
+    ],
+    "ask": [
+      "Bash(git push:*)",
+      "Bash(gh pr create:*)",
+      "Bash(pip:*)",
+      "Bash(pip3:*)",
+      "Bash(python3 -m pip:*)",
+      "Bash(git rm:*)",
+      "WebFetch"
+    ],
+    "deny": [
+      "Read(**/key*.txt)",
+      "Read(**/.env*)",
+      "Read(~/.ssh/**)",
+      "Bash(git push --force:*)",
+      "Bash(git push -f:*)",
+      "Bash(git push origin main:*)",
+      "Bash(gh pr merge:*)",
+      "Bash(rm -rf:*)",
+      "Bash(hf jobs:*)",
+      "Bash(hf auth:*)",
+      "Bash(huggingface-cli login:*)"
+    ]
+  }
+}

@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weight Petrography</title>
+<meta name="claude:search" content="Weight Petrography is a microscope for the raw numbers inside a neural network. It shows each weight of a model file as one coloured cell: in plane light, between crossed polarisers with computed interference colours, with a wave plate, or as strain. It opens on thin sections, a core, a stacked block and an atlas of GPT-2 small on a dark bench, and reads safetensors files on your own computer. Also called a weight visualiser or weight raster viewer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Figtree:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* A scanning-microscope console for weights. The chrome follows the chosen theme (Pearl or Night); the stage and the hero band are always a
+   dark, neutral viewport, because interference colours and the dark-centred plane-light scale are calibrated against
+   black: a light surround would wash out their saturation and shift how hues are read (simultaneous contrast). */
+:root{
+  --bg:#F6F1EF; --panel:#FFFDFC; --raise:#F8F3F1; --line:#E2DAD8; --ink:#2A2229; --dim:#787174; --faint:#A09A9C;
+  --accent:#944284; --accent-soft:#EAD8E4; --well:#0B0A0C; --band:#1B1719; --bandink:#F1ECF2; --banddim:#B9B0BB; --label:#FFFFFF; --labelink:#2A2229; --shadow:0 1px 2px #2a222914,0 6px 18px #2a22290d;
+  --glass:rgba(246,241,239,.72); --track:.04em;
+  --disp:'Figtree','Segoe UI',system-ui,sans-serif; --body:'IBM Plex Sans','Segoe UI',system-ui,sans-serif; --mono:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace;
+  --histo:#2A222970; --r-s:8px; --r-m:14px; --r-l:18px; --s1:4px; --s2:8px; --s3:12px; --s4:18px; --s5:28px; color-scheme:light }
+:root[data-theme=night]{
+  --bg:#17151B; --panel:#1F1C24; --raise:#26222C; --line:#352F3C; --ink:#EFE8F0; --dim:#A89DAC; --faint:#786E7C; --band:#0F0E12;
+  --accent:#D59CC9; --accent-soft:#D59CC926; --label:#2A2530; --labelink:#EFE8F0; --histo:#EFE8F0B0; --shadow:0 1px 2px #0006,0 6px 18px #0004; --glass:rgba(23,21,27,.72); color-scheme:dark }
+/* the stage keeps its own dark tokens in every theme */
+#stage,.hero{ --panel:#19171C; --raise:#211E25; --line:#2E2A33; --ink:#ECE6EE; --dim:#9E95A1; --faint:#6E6672; --accent:#D59CC9; --accent-soft:#D59CC926; color:var(--ink); color-scheme:dark }
+*{box-sizing:border-box}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:13px/1.45 var(--body);font-variant-numeric:tabular-nums}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+[hidden]{display:none!important}
+.dim{color:var(--dim)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>try { const t = localStorage.getItem('wp-theme'); if (t === 'night' || t === 'pearl') document.documentElement.dataset.theme = t; } catch (e) { /* storage may be unavailable */ }</script>
+</head>
+<body>
+
+<style>
+/* top bar: clear over the page at rest; on scroll it shrinks and turns to frosted glass */
+.top{position:sticky;top:0;z-index:30;display:flex;flex-wrap:wrap;align-items:center;gap:var(--s2) var(--s4);padding:16px 28px;background:var(--bg);border-bottom:1px solid transparent;transition:padding .25s ease,background-color .25s ease,border-color .25s ease,box-shadow .25s ease}
+.top h1{font:500 28px/1 var(--disp);letter-spacing:var(--track);margin:0;white-space:nowrap;transition:font-size .25s ease}
+.top h1 small{display:block;font:400 12px/1.3 var(--body);color:var(--dim);letter-spacing:0;margin-top:5px;max-height:20px;overflow:hidden;transition:max-height .25s ease,opacity .2s ease,margin .25s ease}
+.top.glass{padding:8px 28px;background:var(--glass);-webkit-backdrop-filter:blur(16px) saturate(1.4);backdrop-filter:blur(16px) saturate(1.4);border-bottom-color:var(--line);box-shadow:0 4px 22px #2a222912}
+.top.glass h1{font-size:19px}
+.top.glass h1 small{max-height:0;opacity:0;margin-top:0}
+.slide{margin-left:auto;display:flex;flex-wrap:wrap;align-items:center;gap:var(--s2)}
+.slide .lab{display:flex;align-items:center;gap:8px;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:3px 4px 3px 14px;max-width:min(560px,80vw);line-height:1.2}
+.slide .lab b{font:500 13.5px/1.2 var(--disp);letter-spacing:var(--track);white-space:nowrap}
+.slide .lab span{font-size:11.5px;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:240px}
+.top.glass .slide .lab span{display:none}
+.btn{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:6px 14px;transition:border-color .15s,background .15s}
+.btn:hover{border-color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+:root[data-theme=night] .btn.primary{color:#1A1418}
+.btn:disabled{opacity:.45;cursor:default}
+.pick{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:6px 30px 6px 14px;appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--dim) 50%),linear-gradient(135deg,var(--dim) 50%,transparent 50%);background-position:calc(100% - 15px) 52%,calc(100% - 10px) 52%;background-size:5px 5px;background-repeat:no-repeat;max-width:260px}
+.lab .pick{border:0;background-color:var(--raise);padding:4px 28px 4px 12px;font-size:12.5px}
+.themes{display:flex;background:var(--raise);border:1px solid var(--line);border-radius:999px;padding:2px}
+.themes button{border:0;background:none;border-radius:999px;padding:4px 11px;color:var(--dim)}
+.themes button[aria-pressed=true]{background:var(--panel);color:var(--ink);box-shadow:var(--shadow)}
+/* hero band */
+.hero{background:var(--band);color:var(--bandink);display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:48px;align-items:center;padding:56px 40px 52px}
+.hero h2{color:var(--bandink);font:500 50px/1.06 var(--disp);letter-spacing:var(--track);margin:0 0 14px;max-width:14ch}
+.hero p{color:var(--banddim);font-size:15px;line-height:1.6;margin:0 0 24px;max-width:46ch}
+.hero .go{display:flex;gap:10px;flex-wrap:wrap}
+.hero .go .btn{text-decoration:none;padding:10px 22px;font-size:14px;background:transparent;color:#E8C4DF;border-color:#E8C4DF}
+.hero .go .btn.primary{background:#944284;border-color:#944284;color:#fff}
+:root[data-theme=night] .hero .go .btn.primary{background:#B8579F;border-color:#B8579F}
+.hero canvas{width:100%;height:auto;aspect-ratio:2/1;border-radius:var(--r-m);background:#000;display:block}
+@media (max-width:900px){.hero{grid-template-columns:1fr;padding:36px 22px}.hero h2{font-size:38px}}
+</style>
+<header class="top" id="top">
+  <h1>Weight Petrography<small>Thin sections of a neural network's weights</small></h1>
+  <div class="slide">
+    <div class="lab" title="The specimen on the stage"><b id="spName">GPT-2 small</b><span id="spMeta"></span><select class="pick" id="model" aria-label="Model"></select></div>
+    <select class="pick" id="plates" aria-label="Example plates"></select>
+    <button class="btn primary" id="openA" type="button">Open a weight file</button><input type="file" id="fileA" accept=".safetensors,.npy,.png" hidden>
+    <button class="btn" id="openB" type="button" hidden>Add its deformed state</button><input type="file" id="fileB" accept=".safetensors,.npy" hidden>
+    <button class="btn" id="useSample" type="button" hidden>Back to the sample set</button>
+    <div class="themes" id="themes" role="group" aria-label="Theme"><button type="button" data-v="pearl">Pearl</button><button type="button" data-v="night">Night</button></div>
+  </div>
+</header>
+
+<section class="hero" aria-label="Introduction">
+  <div>
+    <h2>Thin sections of a language model</h2>
+    <p>Read a model's weights the way a petrographer reads rock: under polarised light, at any thickness, before and after training.</p>
+    <div class="go"><a class="btn primary" href="#bench">Go to the stage</a><button class="btn" id="heroOpen" type="button">Open a weight file</button></div>
+  </div>
+  <canvas id="heroCv" width="640" height="320" aria-label="The position table of GPT-2 small between crossed polars"></canvas>
+</section>
+
+<style>
+.bench{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:var(--s4);padding:var(--s4) 28px;align-items:start}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-l);box-shadow:var(--shadow);position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;scrollbar-width:thin}
+h2{font:500 12.5px var(--body);color:var(--dim);margin:var(--s4) 0 var(--s2)}
+h2:first-child{margin-top:0}
+@media (max-width:1100px){.bench{grid-template-columns:1fr}.panel{position:static;max-height:none}}
+</style>
+<main class="bench" id="bench">
+
+<style>
+.scope{display:flex;flex-direction:column;min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:var(--r-l);box-shadow:var(--shadow);overflow:hidden}
+.tabs{display:flex;align-items:center;gap:6px;padding:var(--s2) var(--s3);overflow-x:auto;scrollbar-width:none}
+.tabs .pills{display:flex;gap:2px;background:var(--raise);border:1px solid var(--line);border-radius:999px;padding:2px}
+.tabs .pills button{white-space:nowrap;flex:none;background:none;border:0;border-radius:999px;padding:5px 13px;color:var(--dim)}
+.tabs .pills button[aria-pressed=true]{background:var(--panel);color:var(--ink);box-shadow:var(--shadow)}
+.zoom{margin-left:auto;display:flex;gap:4px}
+.zoom button{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:12px}
+#drawerBtn{flex:none;display:flex;align-items:center;gap:6px;background:var(--accent-soft);color:var(--ink);border:1px solid transparent;border-radius:999px;padding:5px 12px 5px 14px;font-weight:500}
+#drawerBtn::after{content:'';width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);margin:-3px 0 0 2px;transition:transform .2s}
+#drawerBtn[aria-expanded=true]::after{transform:rotate(-135deg);margin-top:3px}
+.viewer{display:grid;grid-template-columns:minmax(0,1fr) 0;transition:grid-template-columns .25s ease;height:clamp(460px,calc(100vh - 230px),900px)}
+.viewer.open{grid-template-columns:minmax(0,1fr) 350px}
+#stage{position:relative;min-height:0;background:var(--well);margin:0 0 0 var(--s3);border-radius:var(--r-m);box-shadow:inset 0 0 0 1px #00000040,inset 0 0 40px #00000080}
+  .viewer:not(.open) #stage{margin-right:var(--s3)}
+#stage.over{box-shadow:inset 0 0 0 2px var(--accent)}
+#secWrap,#auxWrap{position:absolute;inset:0;overflow:hidden;border-radius:var(--r-m)}
+#auxWrap.scroll{overflow:auto}
+#modelsWrap{position:absolute;inset:0;overflow:auto;padding:12px 16px 16px;border-radius:var(--r-m)}
+#modelsWrap h3{font:500 17px var(--disp);margin:2px 0 6px;color:var(--ink)}
+#modelsWrap h4{font:500 12.5px var(--body);color:var(--dim);margin:0 0 6px}
+#modelsWrap canvas{display:block}
+.mnav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.mnav .pills{display:flex;gap:2px;background:var(--raise);border:1px solid var(--line);border-radius:999px;padding:2px}
+.mnav .pills button{border:0;background:none;border-radius:999px;padding:4px 12px;color:var(--dim);white-space:nowrap}
+.mnav .pills button[aria-pressed=true]{background:var(--accent-soft);color:var(--ink)}
+.mchips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.mchips div{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-m);padding:5px 12px}
+.mchips b{display:block;font:500 17px var(--disp)}
+.mchips span{font-size:11.5px;color:var(--dim)}
+.mrow{display:flex;gap:18px;align-items:flex-start}
+.mcol{min-width:0}
+.mcard{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-m);padding:10px 14px}
+.mrow{align-items:flex-start}
+.mside{flex:0 0 320px;position:sticky;top:0}
+.mside:not([open]){flex:0 0 auto}
+.mside>summary{list-style:none;cursor:pointer;font:500 13px var(--disp);letter-spacing:var(--track);color:var(--dim);padding:4px 12px;border:1px solid var(--line);border-radius:999px;margin-bottom:8px;white-space:nowrap;text-align:center}
+.mside>summary::-webkit-details-marker{display:none}
+.mside:not([open])>summary{writing-mode:vertical-rl;padding:12px 4px}
+.mcard h3{font-size:16px!important;overflow-wrap:anywhere}
+.mnear{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0}
+.mnear ol{margin:0;padding-left:18px;font-size:12px;line-height:1.6}
+.mnear b{font-weight:500}
+.mfind{flex:1 1 280px;max-width:460px}
+.mkey{list-style:none;margin:4px 0 10px;padding:0}
+.mkey li{padding:7px 0;border-bottom:1px solid var(--line)}
+.mkey b{font-weight:600}
+.mtabwrap{overflow-x:auto}
+.mtab{border-collapse:collapse;font-size:12.5px}
+.mtab th{font-weight:500;font-size:11.5px;color:var(--dim);text-align:left;padding:4px 12px 6px 0;border-bottom:1px solid var(--line);vertical-align:bottom}
+.mtab td{padding:4px 12px 4px 0;border-bottom:1px solid var(--line);white-space:nowrap}
+.mtab td:first-child{max-width:260px;overflow:hidden;text-overflow:ellipsis}
+.mtab tr{cursor:pointer}
+.mtab tr:hover td{background:#ffffff08}
+.mtab tr.on td{background:var(--accent-soft)}
+.mtab .bars{display:flex;align-items:flex-end;gap:2px;height:24px}
+.mtab .bars i{display:block;width:7px}
+#stage .fold>summary,#stage .note{font-size:12px}
+#secWrap canvas{position:absolute;left:0;top:0;touch-action:none}
+#cvOver{pointer-events:none}
+#cvMain{cursor:crosshair}
+#cvMain.noting{cursor:copy}
+#busy{position:absolute;left:50%;top:14px;transform:translateX(-50%);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-size:12px;color:var(--dim);z-index:2}
+#msg{position:absolute;left:12px;right:12px;bottom:12px;background:#2a1820;border:1px solid var(--accent);border-radius:var(--r-m);padding:8px 12px;z-index:2}
+#filterTag{position:absolute;right:14px;bottom:12px;display:flex;gap:6px;pointer-events:none}
+#readout{font:11.5px/1.5 var(--mono);padding:var(--s2) var(--s4) 0;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:26px}
+.cap{padding:2px var(--s4) var(--s3);display:flex;align-items:baseline;gap:var(--s3);flex-wrap:wrap}
+.cap b{font:500 15px var(--disp);letter-spacing:var(--track);overflow-wrap:anywhere}
+.cap details{flex:1 1 300px}
+.cap details>summary{font-size:12px}
+.cap span{color:var(--dim);display:block;max-width:92ch;margin-top:4px}
+/* the stage drawer: every setting of the stage, beside it, so a slider never sits a scroll away from its picture */
+.drawer{min-width:0;overflow:hidden}
+.drawer>div{width:350px;height:100%;overflow-y:auto;scrollbar-width:thin;padding:0 var(--s3) var(--s3) var(--s3)}
+.drawer details.part{border-bottom:1px solid var(--line);padding:6px 0}
+.drawer details.part>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;padding:6px 0;font:500 14px var(--disp);letter-spacing:var(--track)}
+.drawer details.part>summary::-webkit-details-marker{display:none}
+.drawer details.part>summary output{margin-left:auto;font:12px var(--body);color:var(--dim);letter-spacing:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:150px}
+.drawer details.part>summary::after{content:'';width:6px;height:6px;border-right:1.5px solid var(--faint);border-bottom:1.5px solid var(--faint);transform:rotate(45deg);margin:0 4px 3px 2px;transition:transform .15s}
+.drawer details.part[open]>summary::after{transform:rotate(-135deg);margin-bottom:-2px}
+.drawer details.part>.body{padding:2px 0 8px}
+.tag{display:inline-block;font:500 10.5px var(--body);letter-spacing:0;padding:1px 8px;border-radius:999px;border:1px solid currentColor;white-space:nowrap}
+.tag.l{color:var(--accent)}.tag.e{color:#B0413E}.tag.v{color:#2F6FA8}.tag.p{color:#A35E14}.tag.x{color:var(--faint)}
+:root[data-theme=night] .tag.v,#stage .tag.v{color:#8FC3F0} :root[data-theme=night] .tag.e,#stage .tag.e{color:#F09A8F} :root[data-theme=night] .tag.p,#stage .tag.p{color:#E9B27A}
+#stage .tag{background:#000000b0}
+#mini{display:block;width:100%;border-radius:var(--r-s);background:var(--well);cursor:pointer;touch-action:none}
+.goto{display:grid;grid-template-columns:auto 1fr auto 1fr;gap:6px;align-items:center;margin-top:8px}
+.goto input{width:100%;background:var(--raise);border:1px solid var(--line);border-radius:var(--r-s);padding:3px 6px}
+.goto label{color:var(--dim)}
+.notes{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:6px}
+.notes li{display:grid;grid-template-columns:22px 1fr auto;gap:6px;align-items:center}
+.notes li b{display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--accent);color:#fff;font:600 11px var(--body)}
+.notes input{width:100%;background:var(--raise);border:1px solid var(--line);border-radius:var(--r-s);padding:3px 6px}
+.notes button{background:none;border:0;color:var(--faint);font-size:16px;line-height:1;padding:0 4px}
+#angles{display:block;width:100%;margin-top:8px}
+/* the Models tab: the instrument panel folds away and the stage grows to fit the plot */
+body.tab-models .bench{grid-template-columns:minmax(0,1fr)}
+body.tab-models .panel{display:none}
+body.tab-models .viewer{height:auto;min-height:clamp(460px,calc(100vh - 230px),900px)}
+body.tab-models #modelsWrap{position:relative;inset:auto;overflow:visible}
+@media (max-width:760px){.viewer.open{grid-template-columns:1fr}.viewer{height:auto;grid-template-columns:1fr}#stage{height:62vh;margin-right:var(--s3)}.drawer>div{width:auto}}
+</style>
+<section class="scope" aria-label="Microscope">
+  <div class="tabs">
+    <div class="pills" id="tabs" role="group" aria-label="View"><button type="button" data-v="section">Thin section</button><button type="button" data-v="core">Core</button><button type="button" data-v="block">Block</button><button type="button" data-v="atlas">Atlas</button><button type="button" data-v="fabric">Fabric</button><button type="button" data-v="compare">Compare</button><button type="button" data-v="models">Models</button></div>
+    <div class="zoom" id="zoomBox"><button type="button" id="zOut" aria-label="Zoom out">−</button><button type="button" id="zIn" aria-label="Zoom in">+</button><button type="button" id="zOne" title="One screen pixel per weight">1:1</button><button type="button" id="zFit">Fit</button></div>
+    <button type="button" id="drawerBtn" aria-expanded="true" aria-controls="drawer">Stage settings</button>
+  </div>
+  <div class="viewer open" id="viewer">
+    <div id="stage">
+      <div id="secWrap"><canvas id="cvMain" aria-label="Thin section of the chosen tensor"></canvas><canvas id="cvOver"></canvas></div>
+      <div id="auxWrap" hidden><canvas id="cvAux"></canvas></div>
+      <div id="modelsWrap" hidden></div>
+      <div id="filterTag"></div>
+      <div id="busy">loading the sample set</div>
+      <div id="msg" role="status" hidden></div>
+    </div>
+    <aside class="drawer" id="drawer" aria-label="Stage settings"><div>
+      <details class="part" open><summary>Light<output id="sumLight"></output></summary><div class="body">
+        <div class="seg" id="light" role="group" aria-label="Light"><button type="button" data-v="ppl">Plane</button><button type="button" data-v="xpl">Crossed</button><button type="button" data-v="plate">λ plate</button><button type="button" data-v="strain">Strain</button><button type="button" data-v="bits">Raw bits</button></div>
+        <div id="strainBox"><div class="row"><label for="rot">Turn the stage</label><output id="rotVal"></output><input id="rot" type="range" min="0" max="90" step="1" value="0"></div>
+          <details class="fold sub"><summary>Strain options</summary>
+          <div class="row"><label for="strainAxis">Stretch measured</label><select id="strainAxis"><option value="both">along both axes</option><option value="rows">down the rows only</option><option value="cols">across the columns only</option></select></div>
+          <label class="chk"><input type="checkbox" id="circ"> Circular polarisers</label></details></div>
+        <div class="row"><label for="thick">Section thickness</label><output id="thickVal"></output><input id="thick" type="range" min="-1" max="2" step="0.02" value="0"></div>
+        <div id="legendBox"><canvas id="legend" aria-label="Colour scale with the distribution of this tensor's values"></canvas><p class="note" id="legendNote"></p></div>
+        <div class="row"><label for="hide">Hide the smallest</label><output id="hideVal"></output><input id="hide" type="range" min="0" max="99" step="1" value="0"></div>
+        <div class="row"><label>Scan</label><output id="sumRes"></output></div>
+        <div class="seg" id="res" role="group" aria-label="Colour resolution"><button type="button" data-v="full" title="Every colour the optics give">Full</button><button type="button" data-v="8" title="Eight tones">8 tones</button><button type="button" data-v="4" title="Four tones">4</button><button type="button" data-v="2" title="Two tones">2</button></div>
+        <div class="row" id="scaleBox"><label for="scale">Colour runs</label><select id="scale"><option value="linear">evenly with size</option><option value="log">by logarithm</option><option value="rank">by rank</option></select></div>
+        <p class="note"><span class="tag l">light filter</span> changes the colours, never the values.</p>
+      </div></details>
+      <details class="part" open><summary>View<output id="sumAperture"></output></summary><div class="body">
+        <div class="row"><label>Aperture</label><span></span></div>
+        <div class="seg" id="aperture" role="group" aria-label="Aperture"><button type="button" data-v="square">Square</button><button type="button" data-v="circle">Circle</button></div>
+        <label class="chk"><input type="checkbox" id="scalebar" checked> Scale bar</label>
+        <label class="chk"><input type="checkbox" id="guides" checked> Guide lines at heads and parts</label>
+      </div></details>
+      <details class="part" open><summary>Navigate<output id="sumNav"></output></summary><div class="body">
+        <canvas id="mini" aria-label="The whole section; the box is what the stage shows. Click or drag to move it."></canvas>
+        <div class="goto"><label for="goR">Row</label><input id="goR" type="number" min="0" value="0"><label for="goC">Column</label><input id="goC" type="number" min="0" value="0"></div>
+        <div class="row"><label for="goK">Magnification</label><output id="goKVal"></output><input id="goK" type="range" min="-3" max="7.3" step="0.05" value="0"></div>
+        <p class="note">Drag the box, or type a row and column. Arrow keys move a screen; with Shift, one cell.</p>
+      </div></details>
+      <details class="part"><summary>Annotate and save<output id="sumNotes"></output></summary><div class="body">
+        <label class="chk"><input type="checkbox" id="noting"> Click the section to place a note</label>
+        <ol class="notes" id="notes"></ol>
+        <div class="saves sub"><button class="btn primary" id="savePdf" type="button">Save as PDF</button><button class="btn" id="saveView" type="button">Save as PNG</button><button class="btn" id="saveRaster" type="button" title="One pixel per weight, #RRGGBBAA holding its 32 bits. Opens again here as the same numbers.">Lossless raster</button></div>
+        <p class="note">Notes, the scale bar and the caption go into the PDF and the PNG.</p>
+      </div></details>
+      <details class="part"><summary>Tuning<output id="sumTune"></output></summary><div class="body">
+        <div class="row"><label for="denoise">Reduce noise</label><select id="denoise"><option value="none">off</option><option value="pc1">keep principal component 1</option><option value="pc4">keep the top 4 components</option><option value="pc16">keep the top 16 components</option><option value="pc64">keep the top 64 components</option><option value="median">median of 3 × 3</option><option value="g1">smooth, 1 cell</option><option value="g2">smooth, 2 cells</option><option value="g4">smooth, 4 cells</option></select></div>
+        <div class="row"><label for="sim">Correlate</label><select id="sim"><option value="none">nothing: the weights</option><option value="R">every pair of rows</option><option value="C">every pair of columns</option></select></div>
+        <label class="chk"><input type="checkbox" id="centred"> Centre first (Pearson, not cosine)</label>
+        <p class="note"><span class="tag p">process filter</span> both compute new numbers from the weights. The tag on the stage says when one is on.</p>
+      </div></details>
+      <details class="part" id="labPart" hidden><summary>Edit weights<output id="sumLab"></output></summary><div class="body">
+        <p class="note" id="labWhat"></p>
+        <div class="row"><label for="labSel">Select by</label><select id="labSel"><option value="band">colour band (size of weight)</option><option value="rows">strongest rows</option><option value="cols">strongest columns</option><option value="pc1">principal pattern (rank 1)</option><option value="small">smallest weights</option><option value="moved">most moved by fine-tuning</option></select></div>
+        <div id="labBand"><div class="row"><label for="labLo">From |w| / w99</label><output id="labLoVal"></output><input id="labLo" type="range" min="0" max="3" step="0.01" value="1"></div>
+          <div class="row"><label for="labHi">to |w| / w99</label><output id="labHiVal"></output><input id="labHi" type="range" min="0" max="6" step="0.01" value="6"></div>
+          <div class="row"><label for="labSign">Sign</label><select id="labSign"><option value="both">either sign</option><option value="pos">positive only</option><option value="neg">negative only</option></select></div></div>
+        <div class="row" id="labPRow"><label for="labP">Share of cells</label><output id="labPVal"></output><input id="labP" type="range" min="0.1" max="50" step="0.1" value="5"></div>
+        <label class="chk"><input type="checkbox" id="labAll"> The same tensor in every layer</label>
+        <label class="chk"><input type="checkbox" id="labShow" checked> Veil the cells not selected</label>
+        <p class="labCount" id="labCount"></p>
+        <div class="row"><label for="labOp">Then</label><select id="labOp"><option value="scale">scale by a</option><option value="zero">set to zero</option><option value="flip">flip the sign</option><option value="noise">add noise, σ = a × rms</option></select></div>
+        <div class="row" id="labARow"><label for="labA">a</label><output id="labAVal"></output><input id="labA" type="range" min="-2" max="4" step="0.05" value="2"></div>
+        <div class="saves sub"><button class="btn primary" id="labApply" type="button">Apply</button><button class="btn" id="labUndo" type="button">Undo</button><button class="btn" id="labResetT" type="button">Reset tensor</button><button class="btn" id="labResetAll" type="button">Reset all</button></div>
+        <div class="row"><label for="labPrompt">Prompt</label><input id="labPrompt" type="text" value="Once upon a time" spellcheck="false"></div>
+        <div id="labFacts" class="labFacts"></div>
+        <canvas id="labTop" aria-label="Next-token probabilities, original against edited"></canvas>
+        <canvas id="labSpark" aria-label="Angle between the original and edited next-token distributions at each position"></canvas>
+        <div class="stories"><div><b>Original</b><p id="labOrig"></p></div><div><b>Edited</b><p id="labEdit"></p></div></div>
+        <p class="note"><span class="tag e">weights edited</span> these change the weights themselves, in this page only; the model reads them back at once.</p>
+      </div></details>
+      <details class="part"><summary>Response angles<output id="sumAng"></output></summary><div class="body">
+        <div class="row"><label for="angView">Show</label><select id="angView"><option value="iter">through one answer list</option><option value="train">through training</option><option value="init">from GPT-2's answers</option><option value="pca">principal components</option></select></div>
+        <canvas id="angles" aria-label="Angle between answer distributions, and its Laplace transform"></canvas>
+        <p class="note" id="angNote"></p>
+      </div></details>
+    </div></aside>
+  </div>
+  <div id="readout">&nbsp;</div>
+  <div class="cap"><b id="capTitle">&nbsp;</b><details class="fold"><summary>About this view</summary><span id="capText"></span></details></div>
+</section>
+
+<style>
+.panel{padding:var(--s2) var(--s3) var(--s3)}
+details.step{border-bottom:1px solid var(--line);padding:var(--s2) 0}
+details.step:last-of-type{border-bottom:0}
+details.step>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:var(--s2);padding:4px 0}
+details.step>summary::-webkit-details-marker{display:none}
+details.step>summary .n{flex:none;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font:500 12px var(--body);color:var(--accent);background:var(--accent-soft)}
+details.step>summary .t{font:500 15px var(--disp);letter-spacing:var(--track);margin-right:auto}
+details.step>summary output{font-size:12px;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:150px}
+details.step>summary::after{content:'';width:6px;height:6px;border-right:1.5px solid var(--faint);border-bottom:1.5px solid var(--faint);transform:rotate(45deg);margin:0 4px 3px 2px;transition:transform .15s}
+details.step[open]>summary::after{transform:rotate(-135deg);margin-bottom:-2px}
+details.step>.body{padding:var(--s1) 0 var(--s2) 30px}
+.seg{display:flex;flex-wrap:wrap;gap:4px}
+.seg button{flex:1 1 auto;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:4px 10px;white-space:nowrap;font-size:12.5px}
+.seg button:hover{border-color:var(--faint)}
+.seg button[aria-pressed=true]{border-color:var(--accent);background:var(--accent-soft);color:var(--ink)}
+.seg button:disabled{opacity:.4;cursor:default}
+#stages,#benchStages{margin-top:6px}
+.row{display:grid;grid-template-columns:1fr auto;gap:2px 8px;align-items:center;margin-top:10px}
+.row:first-child{margin-top:2px}
+.row label{color:var(--dim)}
+.row output{font-size:12px;color:var(--ink)}
+.row input[type=range]{grid-column:1/-1;width:100%;accent-color:var(--accent);margin:2px 0 0}
+.row select,.row input[type=number]{background:var(--raise);border:1px solid var(--line);border-radius:var(--r-s);padding:3px 6px;max-width:180px}
+.row input[type=number]{width:70px}
+.chk{display:flex;align-items:center;gap:6px;margin-top:8px;color:var(--dim)}
+.chk input{accent-color:var(--accent);margin:0}
+.note{font-size:11.5px;color:var(--faint);margin:6px 0 0}
+#legend,#texture,#tern{display:block;max-width:100%}
+#legend{margin-top:10px}
+.labCount{font-size:12px;color:var(--dim);margin:6px 0 0}
+.labFacts{margin-top:10px;font-size:12px}
+#labTop,#labSpark{display:block;width:100%;margin-top:8px}
+#labTop{height:190px}#labSpark{height:70px}
+.stories{display:grid;gap:8px;margin-top:8px;font-size:12.5px;line-height:1.45}
+.stories b{font:500 12px var(--disp);letter-spacing:var(--track);color:var(--dim)}
+.stories p{margin:2px 0 0;padding:6px 8px;background:var(--raise);border-radius:8px;min-height:3em;white-space:pre-wrap}
+.stories del{text-decoration:none;background:var(--accent-soft)}
+#labPrompt{grid-column:1/-1;width:100%;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);font:13px var(--body)}
+.fact{display:flex;justify-content:space-between;gap:10px;padding:2px 0;border-bottom:1px solid var(--line)}
+.fact span{color:var(--dim)}
+.fact b{font-weight:500;text-align:right}
+.tx{display:flex;align-items:center;gap:4px;font-size:12px;margin-top:3px}
+.tx span{flex:1;color:var(--dim)}
+.tx em{font-size:11px;font-style:normal;padding:0 7px;border-radius:999px;border:1px solid var(--line)}
+.tx em.yes{color:#14161a;background:#8fd3a8;border-color:#8fd3a8}
+.tx em.yes::before{content:'✓ '}
+#surveyBox{margin-top:10px;font-size:12px;color:var(--dim)}
+#surveyBox div{height:4px;background:var(--raise);border-radius:999px;margin-top:4px;overflow:hidden}
+#surveyBar{display:block;height:100%;width:0;background:var(--accent)}
+.saves{display:flex;gap:6px;flex-wrap:wrap}
+.sub{margin-top:10px}
+#compBar{display:flex;height:8px;border-radius:999px;overflow:hidden;gap:1px;background:var(--raise)}
+#compKey{display:flex;flex-wrap:wrap;gap:2px 10px;margin:6px 0 2px;font-size:11.5px;color:var(--dim)}
+#compKey i,.tx i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:4px}
+#filter{width:100%;background:var(--raise);border:1px solid var(--line);border-radius:999px;padding:6px 12px;margin:4px 0 2px}
+#list{max-height:340px;overflow:auto;scrollbar-width:thin;margin:0 -4px;padding:0 4px}
+#list h3{display:flex;justify-content:space-between;gap:8px;font:500 11.5px var(--body);color:var(--dim);margin:12px 0 3px}
+#list h3 small{font-weight:400;color:var(--faint)}
+#list h4{font:400 11.5px var(--body);color:var(--faint);margin:6px 0 2px 2px}
+#list button{display:flex;align-items:center;gap:6px;width:100%;background:none;border:0;border-radius:var(--r-s);padding:3px 6px;text-align:left;font:12px/1.45 var(--body)}
+#list button:hover{background:var(--raise)}
+#list button[aria-current=true]{background:var(--accent-soft);box-shadow:inset 2px 0 0 var(--accent)}
+#list .nm{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#list .sh{color:var(--faint);flex:none;font-size:11px}
+.dot{flex:none;width:7px;height:7px;border-radius:50%;border:1px solid var(--faint)}
+.dot.full{background:var(--dim);border-color:var(--dim)}
+.keynote{font-size:11px;color:var(--faint);margin:8px 0 0}
+details.fold>summary{cursor:pointer;list-style:none;color:var(--dim);font-size:12.5px;padding:2px 0}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary::before{content:'';display:inline-block;width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(-45deg);margin:0 8px 2px 1px;transition:transform .15s}
+details.fold[open]>summary::before{transform:rotate(45deg)}
+</style>
+<aside class="panel" aria-label="Instrument">
+  <details class="step" open><summary><span class="n">1</span><span class="t">Specimen</span><output id="sumSpec"></output></summary><div class="body">
+    <input id="filter" type="search" placeholder="Filter by name" aria-label="Filter tensors by name">
+    <div id="list"></div>
+    <p class="keynote"><i class="dot full" style="display:inline-block"></i> one weight per cell &nbsp; <i class="dot" style="display:inline-block"></i> reduced in the sample set</p>
+    <details class="fold sub"><summary>Composition</summary><div id="compBar"></div><div id="compKey"></div>
+      <canvas id="tern" aria-label="Ternary plot of the share of weights in embedding, attention and MLP, with the GPT-2 family for reference"></canvas>
+      <p class="keynote">Share of the weights in each part. Grey points: the GPT-2 family, from layer count and width.</p></details>
+  </div></details>
+  <details class="step" open><summary><span class="n">2</span><span class="t">State</span><output id="sumState"></output></summary><div class="body">
+    <div class="seg" id="field" role="group" aria-label="State"><button type="button" data-v="A">Original</button><button type="button" data-v="B">Deformed</button><button type="button" data-v="D">Change</button><button type="button" data-v="X">Bits changed</button></div>
+    <div class="seg" id="stages" role="group" aria-label="Deformed state"></div>
+    <p class="note" id="noB" hidden>Add a second file of the same model, such as a fine-tune, to see a real second state.</p>
+    <details class="fold sub"><summary>Bench copies</summary><div class="seg" id="benchStages" role="group" aria-label="Bench deformations"></div></details>
+    <div id="surveyBox" hidden><span id="surveyText"></span> <button class="btn" id="surveyGo" type="button" hidden>Log the whole file</button><div><i id="surveyBar"></i></div></div>
+  </div></details>
+  <details class="step"><summary><span class="n">3</span><span class="t">Field of view</span><output id="sumView"></output></summary><div class="body">
+  <div id="orderBox">
+    <div class="row"><label for="ordR">Order of rows</label><select id="ordR"><option value="stored">as stored</option><option value="norm">by length</option><option value="pc">by first stretch</option></select></div>
+    <div class="row"><label for="ordC">Order of columns</label><select id="ordC"><option value="stored">as stored</option><option value="norm">by length</option><option value="pc">by first stretch</option></select></div>
+    <div class="row"><label for="agg">Zoomed out, a pixel shows</label><select id="agg"><option value="max">the strongest</option><option value="rms">the rms</option><option value="mean">the mean</option></select></div>
+  </div>
+  <div id="blockBox"><div class="row"><label for="fam">Matrix</label><select id="fam"></select></div>
+    <div class="row"><label for="az">Turn</label><span></span><input id="az" type="range" min="0" max="80" step="1" value="35"></div>
+    <div class="row"><label for="tilt">Tilt</label><span></span><input id="tilt" type="range" min="15" max="85" step="1" value="52"></div>
+    <div class="row"><label for="gap">Spacing</label><span></span><input id="gap" type="range" min="0.15" max="1" step="0.01" value="1"></div></div>
+  <div id="coreBox"><div class="row"><label for="coreLog">Log beside the core</label><select id="coreLog"><option value="sd">spread of the weights</option><option value="move">how far they moved</option><option value="s1">largest stretch</option><option value="srank">stable rank</option></select></div></div>
+  <div id="fabBox"><div class="row"><label for="fabPlane">Plane of section</label><select id="fabPlane"><option value="pc">two leading directions</option><option value="axes">two stored axes</option></select></div>
+    <div class="row" id="fabAxes"><label for="fabA">Axes</label><span><input id="fabA" type="number" min="0" value="0" aria-label="First axis"> <input id="fabB" type="number" min="0" value="1" aria-label="Second axis"></span></div>
+    <label class="chk"><input type="checkbox" id="fabCentre"> Remove what all rows share</label></div>
+  </div></details>
+  <details class="step"><summary><span class="n">4</span><span class="t">Readings</span></summary><div class="body">
+  <div id="texBox"><h2>Is the order real?</h2>
+    <canvas id="texture" aria-label="Variogram along each axis"></canvas>
+    <div id="texText"></div>
+    <details class="fold"><summary>How to read it</summary><p class="note">Half the squared difference between cells, against how far apart they are, as a share of the variance. A flat line at 1 means neighbours are strangers and texture between them is an accident of numbering.</p></details></div>
+  <div id="factBox"><h2>Numbers</h2><div id="facts"></div></div>
+  <div id="modelBox" hidden><h2>This model</h2><div id="modelFacts"></div></div>
+  </div></details>
+</aside>
+</main>
+
+<style>
+.foot{padding:0 var(--s4) var(--s3);color:var(--dim);font-size:12px}
+.foot summary{cursor:pointer;color:var(--dim)}
+.foot .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:4px 34px;margin-top:8px;max-width:1500px}
+.foot h4{font:500 15px var(--disp);color:var(--ink);margin:10px 0 3px}
+.foot p{margin:0 0 6px;max-width:68ch}
+.foot code{font:11.5px var(--mono);color:var(--ink)}
+.foot .by{margin-top:8px}
+</style>
+<footer class="foot">
+  <details class="fold">
+    <summary>How to read these sections</summary>
+    <div class="cols">
+      <div>
+        <h4>What is real and what is numbering</h4>
+        <p>A model's hidden units can be renumbered without changing one output. This sample has more than 10<sup>112,576</sup> such arrangements, and each gives a different raster. So the fine grain inside a block of a weight matrix is an accident of storage. What survives renumbering: the blocks themselves (heads, the query, key and value parts), anything along a truly ordered axis (position, depth, the shared hidden axis), the change between two states of one model, and summaries that ignore order (stretches, the fabric view).</p>
+        <p>The meter under the scale tests each axis. Trust texture only where it says <i>ordered</i>.</p>
+        <h4>Plane light</h4>
+        <p>Blue above zero, amber below, brighter with size. Full colour at <code>w₉₉ / thickness</code>, where <code>w₉₉</code> is the size below which 99% of the tensor's values lie.</p>
+      </div>
+      <div>
+        <h4>Crossed polars</h4>
+        <p>A plate of thickness <code>d</code> [nm] and birefringence <code>Δn</code> retards one ray by <code>Γ = d·Δn</code> [nm], or <code>Γ = ∫Δn dz</code> through a layered plate. Between crossed polarisers it passes the fraction <code>T(λ) = sin²(2φ)·sin²(πΓ/λ)</code>. The colour is <code>∫ S(λ)·T(λ)·x̄(λ) dλ</code> and its two partners, with a 6,500 K lamp. Here <code>Γ = 1,100 nm × thickness × |w| / w₉₉</code>, so colour order counts size, and <code>φ = 45°</code>.</p>
+        <p>λ plate: <code>Γ = |550 nm + 1,100 nm × thickness × w / w₉₉|</code>. Values above zero add to the plate and go up the chart; values below subtract.</p>
+        <h4>Strain light</h4>
+        <p>The values lift a flat sheet of unit cells, so each bond has length <code>dl = √(1 + (∂w/∂x)²) dx</code>. With slope <code>p = ∇w / a</code> and <code>a = w₉₉ / (6 × thickness)</code>, the sheet's stretches are <code>√(1 + |p|²)</code> along the slope and 1 across it. <code>Γ = 550 nm × (√(1 + |p|²) − 1)</code>, slow axis along the slope, brightness <code>sin²(2(θ − stage))</code>.</p>
+      </div>
+      <div>
+        <h4>Fabric</h4>
+        <p>A matrix <code>W</code> deforms its input space. <code>C = WᵀW</code> is the right Cauchy–Green tensor and its eigenvalues are the squared principal stretches. A plane through two axes cuts a 2 × 2 section of <code>C</code>, drawn as a Mohr circle. Along a unit direction <code>n</code> the squared stretch is <code>Σ sₖ² (n·eₖ)²</code>, the same form as Malus's law.</p>
+        <h4>The sample set</h4>
+        <p>GPT-2 small, open weights, from the ONNX model zoo. Not a Claude model. The deformed states are the same weights after 1, 10 and 100 steps of fine-tuning on 14 open-source licence texts (AdamW, learning rate 3×10⁻⁵, 8 windows of 64 tokens). The position table, number tokens and all vectors are exact. Fifteen large matrices are carried at half precision (error about 2 parts in 10,000); the rest as 48 × 48 reductions.</p>
+        <h4>Bits changed, and the bench</h4>
+        <p><i>Bits changed</i> counts, for each weight, from the first of its 32 bits that differs between two states down to the last: 0 means identical, 32 means the sign flipped. In the sample set it is exact to one unit in the last place. The bench makes five deformed copies of any tensor from its original: a 16-bit copy, 256 evenly spaced levels, noise of 0.1% and 1% of the tensor's rms, and a renumbering of its rows. <i>Compare</i> sets them beside real training. Its last column goes by fixed rules: stretches within 0.1% at an angle above 30° reads as renumbering; at most 4,096 distinct values as levels; six or more new trailing zero bits as a shorter number format; a change whose stable rank is under half of what pure noise over the same rows and columns would give as training, otherwise as noise.</p>
+        <h4>Your own files</h4>
+        <p>Open any <code>.safetensors</code> or <code>.npy</code> file. It is read by this page on your computer and is not sent anywhere. Add a second file of the same model to see the change between them.</p>
+      </div>
+    </div>
+  </details>
+  <p class="by">Brigid Bernier and Claude (Anthropic) · December 2026 · interference colours computed from the transmission formula and CIE 1931 colour matching</p>
+</footer>
+
+<script>
+/*__JS__*/
+</script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+[
+ {"model": "stories260K", "tensor": "wq", "layers": "all", "rule": "rows", "share": 5, "op": "zero", "repeat": 3, "select": "both", "samples": 8},
+ {"model": "stories260K", "tensor": "w2", "layers": "all", "rule": "band", "band": [1.0, 6.0], "share": 5, "op": "scale", "a": 0.5, "repeat": 2, "select": "both", "samples": 8}
+]

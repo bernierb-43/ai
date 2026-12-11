@@ -1,0 +1,38 @@
+# Audit ledger
+
+The director's task board. One row per item. Columns: id · item · source · importance (1 high to 3 low) ·
+difficulty (H = Haiku can do it, S = Sonnet, O = needs the director or Brigid) · owner · status
+(open, assigned, found, fixed, rejected, needs-brigid) · result (commit or findings file).
+
+Seeded 10 December 2026 by Brigid Bernier and Claude (Anthropic) from the queue, the report and the conversation.
+
+## A. Carried over (open before this audit)
+
+| id | item | source | imp | diff | owner | status | result |
+|---|---|---|---|---|---|---|---|
+| A1 | Lab page: add a free-running measure beside the teacher-forced angle (split token already shown; add KL per token from sampled stories, as `lab/sweep.py`) | lab, 10 Dec | 1 | S | | open | |
+| A2 | Lab page: add a "lock selection to the original weights" switch (Lagrangian frame), default on for experiments; label the current behaviour "re-select on current weights" | lab, 10 Dec | 1 | S | | open | |
+| A3 | REPORT.md says Step 0 was not rerun on the new sample; `followup.py` did rerun it (commit 0a9851a). Fold `records/analysis/followup.json` (closure doses, error correlations, Mantel) into the report | report | 1 | S | | open | |
+| A4 | Nearest-neighbour family hit rate by weight-angle bin (0.87 overall against chance 0.56; last bin at chance) is not in the report; check, add with per-bin chance | conversation | 2 | S | | open | |
+| A5 | MSWD-style consistency value (median 1,068) is uninformative while the readouts share no physical scale; find a common scale (e.g. Fisher-Rao / Bhattacharyya angle units for every clock) or drop the statistic | conversation | 1 | S | | open | |
+| A6 | Batch unmixing of pooled samples ARI 0.84 against tree split 0.11: explain the gap (method, sample, or leakage) | report | 2 | S | | open | |
+| A7 | Gap-rule signature collapsed for 137 of 169 models because the rule cannot express "drawn to the last answer"; extend the rule or record it as a leftover strategy | report | 2 | S | | open | |
+| A8 | Tune/report split by family leaves 24 models on the report side; decide on a better split or report its power | report | 2 | S | | open | |
+| A9 | Mac 0.3013° against runner 0.3017° for the same weights: name the runner as the reference ruler in the report and README | report | 3 | H | | open | |
+| A10 | E1 partial fine-tunes (plan E1); headline readouts clock C and the bounce | queue | 1 | S | | open | |
+| A11 | E2 fire-text dose (plan E2): US federal public-domain records only, every source logged; two crossed factors | queue | 2 | S | | open | |
+| A12 | Closure-dose figure from `followup.json`: hit rate against weight angle per clock, fitted curves, per-bin chance | queue | 2 | S | | open | |
+| A13 | GPT-2 XL family (10 models) died out of memory: one model per job, or read the three specimen matrices by range | queue | 3 | S | | open | |
+| A14 | Five large and medium models not read (names in QUEUE.md) | queue | 3 | H | | open | |
+| A15 | MiniLLM init → SFT → MiniLLM weight angles on the one ruler (degrees per degree for that sequence) | queue | 2 | S | | open | |
+| A16 | Cloud Part 3 on plain GPT-2 needs transformers 4.x (fails silently with zero replies) | queue | 3 | S | | open | |
+| A17 | More prompt families for the answer clocks (text, binary strings) | queue | 2 | S | | open | |
+| A18 | Sweep follow-ups: push-map reading in `impacts.py`; roots by clustering the sketches; all-layer recheck; position tables across roots; a "pruned" kind label; more seeds | queue | 3 | S | | open | |
+| A19 | Page: cloud tree view in Response angles (open-weight samples only); cut-off "127" label on the Models histogram | queue | 3 | S | | open | |
+| A20 | End-to-end cloud estimator notebook (given a prompt and model info, list the unknowns to assume or calibrate) | queue | 2 | S | | open | |
+| A21 | Delete the leftover `weight-provenance` branch name in Sandbox | queue | 3 | O | Brigid | needs-brigid | |
+
+## B. New this audit (filled by the director)
+
+| id | item | source | imp | diff | owner | status | result |
+|---|---|---|---|---|---|---|---|
