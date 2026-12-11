@@ -1,0 +1,168 @@
+{
+ "src": "internal",
+ "n_models_kept": 155,
+ "resamples": 2000,
+ "seed": 20261210,
+ "readouts": {
+  "A_level": {
+   "w50_point": 6.181,
+   "w50_followup": 6.181,
+   "followup_ci95_200": [
+    2.524,
+    19.798
+   ],
+   "ci95_all": [
+    2.214,
+    22.225
+   ],
+   "ci95_nonfailed": [
+    2.214,
+    22.187
+   ],
+   "ratio_upper_to_lower": 10.0,
+   "failed_share": 0.0005,
+   "share_pinned_low": 0.0,
+   "share_pinned_high": 0.0005,
+   "point_inside_ci": true
+  },
+  "A_simplex": {
+   "w50_point": 3.721,
+   "w50_followup": 3.721,
+   "followup_ci95_200": [
+    1.177,
+    17.503
+   ],
+   "ci95_all": [
+    1.285,
+    12.98
+   ],
+   "ci95_nonfailed": [
+    1.284,
+    12.947
+   ],
+   "ratio_upper_to_lower": 10.1,
+   "failed_share": 0.0005,
+   "share_pinned_low": 0.0,
+   "share_pinned_high": 0.0005,
+   "point_inside_ci": true
+  },
+  "A_bounce": {
+   "w50_point": 0.382,
+   "w50_followup": 0.382,
+   "followup_ci95_200": [
+    0.137,
+    1.168
+   ],
+   "ci95_all": [
+    0.14,
+    1.17
+   ],
+   "ci95_nonfailed": [
+    0.14,
+    1.17
+   ],
+   "ratio_upper_to_lower": 8.4,
+   "failed_share": 0.0,
+   "share_pinned_low": 0.0,
+   "share_pinned_high": 0.0,
+   "point_inside_ci": true
+  },
+  "B_rare8": {
+   "w50_point": 3.614,
+   "w50_followup": 3.614,
+   "followup_ci95_200": [
+    1.351,
+    8.858
+   ],
+   "ci95_all": [
+    1.23,
+    8.786
+   ],
+   "ci95_nonfailed": [
+    1.23,
+    8.786
+   ],
+   "ratio_upper_to_lower": 7.1,
+   "failed_share": 0.0,
+   "share_pinned_low": 0.0,
+   "share_pinned_high": 0.0,
+   "point_inside_ci": true
+  },
+  "B_common8": {
+   "w50_point": 3.671,
+   "w50_followup": 3.671,
+   "followup_ci95_200": [
+    1.461,
+    8.164
+   ],
+   "ci95_all": [
+    1.477,
+    8.963
+   ],
+   "ci95_nonfailed": [
+    1.477,
+    8.963
+   ],
+   "ratio_upper_to_lower": 6.1,
+   "failed_share": 0.0,
+   "share_pinned_low": 0.0,
+   "share_pinned_high": 0.0,
+   "point_inside_ci": true
+  },
+  "D_600": {
+   "w50_point": 1.736,
+   "w50_followup": 1.736,
+   "followup_ci95_200": [
+    0.695,
+    5.01
+   ],
+   "ci95_all": [
+    0.71,
+    4.788
+   ],
+   "ci95_nonfailed": [
+    0.71,
+    4.788
+   ],
+   "ratio_upper_to_lower": 6.7,
+   "failed_share": 0.0,
+   "share_pinned_low": 0.0,
+   "share_pinned_high": 0.0,
+   "point_inside_ci": true
+  },
+  "C": {
+   "w50_point": 10.329,
+   "w50_followup": 10.329,
+   "followup_ci95_200": [
+    3.816,
+    77.276
+   ],
+   "ci95_all": [
+    2.725,
+    78.232
+   ],
+   "ci95_nonfailed": [
+    2.72,
+    51.775
+   ],
+   "ratio_upper_to_lower": 28.7,
+   "failed_share": 0.0205,
+   "share_pinned_low": 0.0,
+   "share_pinned_high": 0.0205,
+   "point_inside_ci": true
+  }
+ },
+ "extreme_pair": {
+  "smallest": "A_bounce",
+  "largest": "C",
+  "log_ratio_mean": 3.361,
+  "ci95_log_ratio": [
+   1.857,
+   5.193
+  ],
+  "p_two_sided": 0.0005,
+  "p_x21": 0.0105
+ },
+ "test_p_for_BH": 0.0105,
+ "note": "hits held fixed when resampling (as followup.py); see tests/B4.md"
+}
