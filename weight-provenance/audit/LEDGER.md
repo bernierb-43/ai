@@ -41,8 +41,8 @@ Seeded 10 December 2026 by Brigid Bernier and Claude (Anthropic) from the queue,
 | B3 | New test: partial Mantel, clock distance against family, controlling for weight angle | deliverable 1 | 1 | S | sonnet-scientist | found | 9fcb53c: partial r +0.12 to +0.31 (positive: no ancestry signal); family and dose proxy collinear (r −0.76), so weak test; no pairwise non-root weight angles exist |
 | B4 | New test: bootstrap intervals on every closure dose w50 in `followup.json` | deliverable 1 | 1 | S | sonnet-scientist | found | 2c5ebe8: w50 intervals span ×6 to ×29 (A level 6.18°, 2.21–22.2; C 10.3°, 2.73–78.2); only A bounce vs C separable (p 0.011 corrected) |
 | B5 | New test: Kendall's W across clocks | deliverable 1 | 2 | S | sonnet-scientist | found | 43113bc: W 0.885 (0.839–0.921), 0.733 after removing dose; C least concordant. Rerun by director reproduces |
-| B6 | New test: Fisher-Rao prediction of degrees per degree on the lab models | deliverable 1 | 1 | S | sonnet-scientist | open | wave 2 |
-| B7 | `cloud_checks.py` rerun (needs GPT-2 safetensors, anonymous hub read) | deliverable 2 | 2 | S | | open | wave 2 |
+| B6 | New test: Fisher-Rao prediction of degrees per degree on the lab models | deliverable 1 | 1 | S | sonnet-scientist | found | f32ada6: ratio measured/predicted 1.046 (1.017–1.084) in the registered small regime; transformer matrices within 1% to ~1° predicted, super-linear beyond; tied embedding fails from ~0.1°. 260K part reruns identically; 15M block merged by hand |
+| B7 | `cloud_checks.py` rerun (needs GPT-2 safetensors, anonymous hub read) | deliverable 2 | 2 | S | director | fixed | cloud_checks.py rerun (GPT-2 safetensors sha256 248dfc39…, anonymous hub read): cloud_checks.json byte-identical |
 | B8 | Root README for three readers | deliverable 4 | 2 | S | sonnet-scientist | open | last |
 
 Scope cut by Brigid, 10 Dec 2026: logit lens, activation patching, CKA/SVCCA, weight spectra, Aitchison/PERMANOVA,
@@ -52,3 +52,6 @@ A10, A11 and A13 to A20 are deferred (not rejected) to keep the audit to two wav
 - Wave 1 (10 Dec): B1 rebuild reproduces byte for byte; B2 report audit found 5 moderate text errors, no wrong headline; B3–B5 run, none changes a headline (BH over B3–B5 passes; B6 pending).
 - Plan: report corrections (B2 items, A3, A4, A5, A9, B4 intervals) wait for B6 so the BH family is final.
 - Next: wave 2 = B6 Fisher-Rao (scientist), B7 cloud rerun (director); then report edits, then README.
+- Wave 2 (10 Dec): B6 Fisher-Rao holds to first order for transformer matrices, breaks early for the tied embedding; BH over B3–B6 all pass. B7: every committed analysis JSON now reproduces byte for byte.
+- Plan unchanged; no finding changes a headline conclusion.
+- Next: report corrections (B2 items, A3, A4, A5, A9, B4 intervals, B3–B6 summary), then README (B8).
