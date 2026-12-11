@@ -159,6 +159,15 @@ figure is carried by lightly trained models, which are near-copies of their root
 construction); it is not evidence that the clocks track descent at high dose. The other readouts (A simplex, B common 8)
 are in `followup.json`.
 
+**MSWD-style consistency: not interpretable, not used.** The first run (`first_order.json`, 17 models, 136 pairs,
+three answer readouts) gave a median of 1,068 (quartiles 402 to 1,753; 0.99 of pairs above 2). That statistic asks
+whether several readouts agree as measurements of one quantity. They do not measure one quantity: A bounce shares almost
+no signal or error with A level (above), and each readout is divided by its own spread across pairs, so the values have
+no common physical scale. Putting every clock in degrees of Bhattacharyya angle would not fix this, because the
+quantities would still differ (level, bounce, other probe sets); a value far above 1 would be expected even for
+noise-free readouts. No conclusion in this report rests on it; error correlation and Mantel (above) are the
+independence evidence.
+
 ## Nondimensional groups and tuning (step 4a)
 
 From `groups.json`.
@@ -239,3 +248,4 @@ Rebuild: `python score_clocks.py && python groups.py && python cloud_checks.py -
 |---|---|---|---|
 | 10 Dec 2026 | Files table: `followup.json` added, `first_order.json` described as the 17-model first run. New section "Step 0 on the full sample" with closure doses, B4 intervals, error correlations, Mantel | The report said step 0 was not rerun; `followup.py` reran it | A3 |
 | 10 Dec 2026 | Nearest-neighbour family hit rate by weight-angle bin, with per-bin chance; last bin at chance | Missing from the report. The ledger quoted chance as 0.56; `followup.json` has `chance_all` 0.569, so 0.57 | A4 |
+| 10 Dec 2026 | MSWD-style value (median 1,068) declared not interpretable and left out of every conclusion; not re-expressed on a common scale | Readouts share no physical scale and measure different quantities, so the value is large by construction | A5 |
