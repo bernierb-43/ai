@@ -208,6 +208,43 @@ From `cloud_checks.json` and `cloud_part3/`.
   observed; per-cell correlation 0.375 at 10 draws a cell; the hard count was at least the typical count in 119 of
   119 cells.
 
+## Audit tests (December 2026)
+
+Four tests, pre-registered in `audit/tests/B3.md` to `B6.md`, results in `records/audit/B3.json` to `B6.json`. None
+changes a headline conclusion.
+
+- **B3, partial Mantel (family against answer distance, holding weight angle).** 155 models. Partial Spearman r is
+  +0.29 to +0.31 for A level, A bounce, B rare 8, B common 8 and D 600 (intervals about 0.17 to 0.45, p = 0.0002) and
+  +0.12 for C (0.02 to 0.23, p = 0.076). The sign is positive: at matched weight distance same-family pairs are
+  farther apart in answers, the opposite of ancestry. Caveat: pairwise weight angles between non-root models do not
+  exist, so the control is a proxy that is almost the family label (correlation -0.76). The test cannot find ancestry at
+  matched dose; it does not show it absent. Without GPT-2 small (34 models) the intervals include 0.
+- **B4, bootstrap on w50.** Intervals span a factor of 6 to 29; they are in the Step 0 section. w50 is an
+  order-of-magnitude statement and overlapping readouts are not ranked.
+- **B5, Kendall's W across six clocks** (120 GPT-2 small descendants). W = 0.885 (0.839 to 0.921), p = 0.0005; 0.733
+  (0.658 to 0.788) after removing weight dose (109 models). Without C it rises to 0.949, so C is the least concordant.
+  A, B and D are near-copies, so there are about three effective raters, not six.
+- **B6, Fisher-Rao prediction of the lab's degrees per degree** (stories260K, 336 records). In the registered
+  small-edit regime (predicted 0.01 to 1°) measured / predicted = 1.046 (1.017 to 1.084). Per tensor family the ratio
+  is within 0.6% of 1 for wq, wk, wv, wo, w1, w2, w3 and 1.41 for the tied embedding, which leaves the band from about
+  0.1° predicted. The transformer matrices stay inside [0.9, 1.1] to roughly 1° and break at several degrees
+  (super-linear above). stories15M (reduced grid, 48 records) agrees in pattern only.
+  **This lab number is teacher-forced, on lab models; it is not comparable to the hub clocks' degrees of answer per
+  degree of weight** (free-running answer distributions on hub models), and nothing in B6 touches those clocks.
+
+Benjamini-Hochberg over the four tests (q = 0.05; `audit/tests/B6.md`):
+
+| Test | p | Rank | BH-adjusted p | Passes |
+|---|---|---|---|---|
+| B5 | 0.0005 | 1 | 0.0010 | yes |
+| B6 | 0.0005 | 2 | 0.0010 | yes |
+| B3 | 0.0012 | 3 | 0.0016 | yes |
+| B4 | 0.0105 | 4 | 0.0105 | yes |
+
+B3's p is the smallest of six readout p-values times 6; B4's is the A bounce against C pair times 21; B6's is at the
+bootstrap floor (a test of an identity that is exact to first order, so the interval carries the result). B6's records
+are not independent, so its intervals are narrow.
+
 ## What did not work
 
 1. **No high-closure clock.** None of A, B, C, D separates families beyond chance by family score.
@@ -263,3 +300,4 @@ Rebuild: `python score_clocks.py && python groups.py && python cloud_checks.py -
 | 10 Dec 2026 | Clause "more than some unrelated seeds sit from it" removed | No file the report cites holds an unrelated-seed distance | B2-8 |
 | 10 Dec 2026 | "3,570 draws" replaced by 2,376 scored and 1,190 raw draws in 119 cells | Sums of `n` and `n_raw` in `cloud_part3/summary.json` (3,566 in all; 3,570 is 119 x 30, not in any file) | B2-9 |
 | 10 Dec 2026 | Counts in "What was run" confirmed (208, 193, 166, 27, 15, 20 twins); the 197 files in `records/clocks` explained | Checked against `manifests/sample_v1.json` and `records/parts/clocks-*.csv`; 197 = 169 + 27 + `clock_c_gpt2_full.npz` | B2 |
+| 10 Dec 2026 | Section "Audit tests (December 2026)": B3 to B6 with uncertainty, BH table, B6 teacher-forced caveat | Summarise the audit tests; no headline changed | B3-B6 |
