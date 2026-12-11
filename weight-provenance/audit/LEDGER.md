@@ -45,7 +45,7 @@ Seeded 10 December 2026 by Brigid Bernier and Claude (Anthropic) from the queue,
 | B7 | `cloud_checks.py` rerun (needs GPT-2 safetensors, anonymous hub read) | deliverable 2 | 2 | S | director | fixed | cloud_checks.py rerun (GPT-2 safetensors sha256 248dfc39…, anonymous hub read): cloud_checks.json byte-identical |
 | B8 | Root README for three readers | deliverable 4 | 2 | S | sonnet-scientist | fixed | eb2ebd4, 1b967b7 (director corrections: B3 range, hub wording, deps) |
 | B9 | Clock C "full and stored agree to 0.018°" was the float16 maximum; full vs stored reaches 1.08° | director, from report pass | 3 | O | director | fixed | see REPORT changelog |
-| B11 | Pairwise weight angles from the stored specimens (three matrices); validate against whole-model angle; rerun B3 with them; result figures | director | 1 | S | sonnet-scientist | assigned | tests/B11.md, records/audit/figs/ |
+| B11 | Pairwise weight angles from the stored specimens (three matrices); validate against whole-model angle; rerun B3 with them; result figures | director | 1 | S | sonnet-scientist | found | bec4c08, 2200713: specimen ruler validates (Spearman 0.969, 0.940–0.987, n 138); partial r with real pairwise angle +0.02 (C) to +0.23, no ancestry signal; matched dose: all CIs include 0. Director caveat: the "different family" arm is DialoGPT, itself trained from GPT-2 weights (pairs sit near 13°, not 90°), so this arm compares siblings with cousins, not related with unrelated |
 | B10 | Unsourced numbers in "What did not work": 49,242 tokens, 13 byte tokens, "10 descendants" | report pass | 3 | H | | open | |
 
 Scope cut by Brigid, 10 Dec 2026: logit lens, activation patching, CKA/SVCCA, weight spectra, Aitchison/PERMANOVA,
