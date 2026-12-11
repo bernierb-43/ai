@@ -44,7 +44,7 @@ answer distance track family (ancestry) or only weight distance (dose)?
 | Combining clocks | A with the best other clock does not beat A (McNemar p = 1.0) |
 | Closure dose w50 (weight angle at which half the above-chance neighbour signal is gone) | 0.38° (A bounce) to 10.3° (C); intervals span a factor of 6 to 29, so do not rank overlapping readouts |
 | Neighbour hit rate at high dose | 20° to 90° bin (16 models): every readout within about 0.15 of chance 0.59 |
-| Partial Mantel (B3) | partial r +0.29 to +0.31, wrong sign for ancestry; the control is almost the family label (-0.76), so the test is weak |
+| Partial Mantel (B3) | partial r +0.12 (C) to +0.31, wrong sign for ancestry; the control is almost the family label (-0.76), so the test is weak |
 | MSWD-style consistency | dropped as not interpretable (readouts share no scale) |
 | Conversation Cloud methods | gap-rule signature collapses to a fair die for 137 of 169 models; batch unmixing ARI 0.84 against 0.11 by tree |
 | Not read | GPT-2 XL family (10 models, out of memory); five large or medium models |
@@ -52,21 +52,24 @@ answer distance track family (ancestry) or only weight distance (dose)?
 All four audit tests pass Benjamini-Hochberg at q = 0.05 (B5, B6, B3, B4; adjusted p 0.0010 to 0.0105).
 
 **Two different "degrees per degree".** The lab number (B6, stories260K, stories15M) is **teacher-forced** on small lab
-models. The hub clocks' numbers (60 to 250, above) are **free-running** answer distributions on hub models. They are
-not comparable, and B6 does not touch the hub clocks. B6 also found that the tied embedding leaves the band from about
+models. The hub clocks' numbers (60 to 250, above) are angles between the answer distributions of hub models,
+measured from their own sampled answers. They are not comparable, and B6 does not touch the hub clocks. B6 also found that the tied embedding leaves the band from about
 0.1° predicted; transformer matrices stay inside [0.9, 1.1] to roughly 1° and break at several degrees.
 
-**Rerun.** From `weight-provenance/`. The score scripts need `numpy` and `scipy`; no network is needed.
+**Rerun.** From `weight-provenance/`. `score_clocks.py`, `groups.py`, `followup.py` and the B3 to B5 scripts need
+`numpy` and `scipy` only; `cloud_checks.py` also needs `torch` and `scikit-learn`. No network is needed beyond the
+GPT-2 file below.
 
 ```
 python3 score_clocks.py && python3 groups.py && python3 cloud_checks.py --gpt2 <gpt2 safetensors> && python3 report.py
 python3 followup.py                              # step 0 on the full sample
 python3 audit/analysis/b3_partial_mantel.py      # also b4_w50_bootstrap.py, b5_kendall_w.py
 python3 audit/analysis/b6_fisher_rao.py          # needs torch; about 2 minutes
-python3 tests/test_clocks.py                     # offline checks (see tests/)
+python3 tests/test_pipeline.py                   # offline checks; tests/test_clocks.py needs torch
 ```
 
-`cloud_checks.py` needs GPT-2's safetensors file (anonymous hub read). `replies.py`, `finetune.py`, `impacts.py` and
+`cloud_checks.py` needs GPT-2's safetensors file (anonymous hub read). `report.py` redraws the figures; with
+another matplotlib version the PNGs differ by pixels while the JSON does not. `replies.py`, `finetune.py`, `impacts.py` and
 `lab/lab_model.py` need torch. Each audit test has its pre-registration in `weight-provenance/audit/tests/B3.md` to
 `B6.md` and its result in `weight-provenance/records/audit/`. Committed JSON reproduces byte for byte on a rerun
 (ledger B1, B7).
