@@ -1,0 +1,3014 @@
+{
+ "src": "internal",
+ "model": "stories260K",
+ "n_records": 336,
+ "seed": 20261210,
+ "boot": 2000,
+ "rule": "rows",
+ "self_check": {
+  "jvp_vs_fd_max_rel_err": 8.564918989003105e-09
+ },
+ "small_regime": {
+  "n_rec": 180,
+  "geo_mean_ratio": 1.0459,
+  "ci95": [
+   1.01662,
+   1.08381
+  ],
+  "per_family": {
+   "tok": {
+    "n_rec": 24,
+    "ratio": 1.407
+   },
+   "w1": {
+    "n_rec": 22,
+    "ratio": 1.0002
+   },
+   "w2": {
+    "n_rec": 20,
+    "ratio": 1.0018
+   },
+   "w3": {
+    "n_rec": 21,
+    "ratio": 0.9989
+   },
+   "wk": {
+    "n_rec": 23,
+    "ratio": 0.9996
+   },
+   "wo": {
+    "n_rec": 23,
+    "ratio": 1.0033
+   },
+   "wq": {
+    "n_rec": 23,
+    "ratio": 0.9941
+   },
+   "wv": {
+    "n_rec": 24,
+    "ratio": 0.9974
+   }
+  }
+ },
+ "leaves_band_0p9_1p1": {
+  "tok/noise": {
+   "a": 0.3,
+   "ratio": 1.349,
+   "pred_mean_deg": 0.322824,
+   "weight_deg": 3.744
+  },
+  "tok/scale": {
+   "a": 1.3,
+   "ratio": 1.4332,
+   "pred_mean_deg": 0.141478,
+   "weight_deg": 4.4385
+  },
+  "w1/noise": {
+   "a": 1,
+   "ratio": 1.7298,
+   "pred_mean_deg": 8.189594,
+   "weight_deg": 8.5164
+  },
+  "w1/scale": {
+   "a": 2,
+   "ratio": 1.4222,
+   "pred_mean_deg": 11.642987,
+   "weight_deg": 9.6474
+  },
+  "w2/noise": {
+   "a": 1,
+   "ratio": 1.3606,
+   "pred_mean_deg": 9.938402,
+   "weight_deg": 8.2748
+  },
+  "w2/scale": {
+   "a": 2,
+   "ratio": 1.1505,
+   "pred_mean_deg": 11.152866,
+   "weight_deg": 9.4806
+  },
+  "w3/noise": {
+   "a": 1,
+   "ratio": 1.2344,
+   "pred_mean_deg": 9.034971,
+   "weight_deg": 7.0716
+  },
+  "w3/scale": {
+   "a": 2,
+   "ratio": 1.1952,
+   "pred_mean_deg": 10.902001,
+   "weight_deg": 8.3859
+  },
+  "wk/noise": {
+   "a": 1,
+   "ratio": 1.1827,
+   "pred_mean_deg": 6.93055,
+   "weight_deg": 8.8412
+  },
+  "wk/scale": null,
+  "wo/noise": {
+   "a": 3,
+   "ratio": 2.054,
+   "pred_mean_deg": 14.57159,
+   "weight_deg": 9.857
+  },
+  "wo/scale": {
+   "a": 2,
+   "ratio": 1.4062,
+   "pred_mean_deg": 6.609063,
+   "weight_deg": 3.971
+  },
+  "wq/noise": {
+   "a": 3,
+   "ratio": 1.2406,
+   "pred_mean_deg": 15.535239,
+   "weight_deg": 35.9866
+  },
+  "wq/scale": {
+   "a": 2,
+   "ratio": 1.7681,
+   "pred_mean_deg": 9.776441,
+   "weight_deg": 13.1701
+  },
+  "wv/noise": {
+   "a": 1,
+   "ratio": 1.1084,
+   "pred_mean_deg": 8.431156,
+   "weight_deg": 1.6214
+  },
+  "wv/scale": {
+   "a": 4,
+   "ratio": 2.1302,
+   "pred_mean_deg": 18.278748,
+   "weight_deg": 6.3502
+  }
+ },
+ "pooled_by_pred_angle": [
+  {
+   "pred_lo": 0,
+   "pred_hi": 0.01,
+   "n_rec": 12,
+   "ratio": 1.0025,
+   "ratio_ci95": [
+    1.0003,
+    1.0055
+   ]
+  },
+  {
+   "pred_lo": 0.01,
+   "pred_hi": 0.03,
+   "n_rec": 34,
+   "ratio": 1.0015,
+   "ratio_ci95": [
+    0.9998,
+    1.0044
+   ]
+  },
+  {
+   "pred_lo": 0.03,
+   "pred_hi": 0.1,
+   "n_rec": 50,
+   "ratio": 1.005,
+   "ratio_ci95": [
+    0.9997,
+    1.0133
+   ]
+  },
+  {
+   "pred_lo": 0.1,
+   "pred_hi": 0.3,
+   "n_rec": 46,
+   "ratio": 1.0268,
+   "ratio_ci95": [
+    1.0003,
+    1.069
+   ]
+  },
+  {
+   "pred_lo": 0.3,
+   "pred_hi": 1,
+   "n_rec": 50,
+   "ratio": 1.2537,
+   "ratio_ci95": [
+    1.0249,
+    1.5978
+   ]
+  },
+  {
+   "pred_lo": 1,
+   "pred_hi": 3,
+   "n_rec": 46,
+   "ratio": 2.3908,
+   "ratio_ci95": [
+    1.154,
+    4.6263
+   ]
+  },
+  {
+   "pred_lo": 3,
+   "pred_hi": 10,
+   "n_rec": 46,
+   "ratio": 1.8714,
+   "ratio_ci95": [
+    1.2193,
+    2.8458
+   ]
+  },
+  {
+   "pred_lo": 10,
+   "pred_hi": 30,
+   "n_rec": 40,
+   "ratio": 1.7932,
+   "ratio_ci95": [
+    1.5408,
+    2.0367
+   ]
+  },
+  {
+   "pred_lo": 30,
+   "pred_hi": 90,
+   "n_rec": 12,
+   "ratio": 1.6494,
+   "ratio_ci95": [
+    1.376,
+    1.9415
+   ]
+  }
+ ],
+ "cells": [
+  {
+   "tensor": "tok",
+   "op": "noise",
+   "a": 0.003,
+   "n_rec": 3,
+   "pred_mean_deg": 0.003228,
+   "meas_mean_deg": 0.003232,
+   "ratio": 1.0012,
+   "ratio_ci95": [
+    0.9997,
+    1.0034
+   ],
+   "pos_ratio_median": 1.0006,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.0375
+  },
+  {
+   "tensor": "tok",
+   "op": "noise",
+   "a": 0.01,
+   "n_rec": 3,
+   "pred_mean_deg": 0.010761,
+   "meas_mean_deg": 0.010804,
+   "ratio": 1.004,
+   "ratio_ci95": [
+    0.9993,
+    1.011
+   ],
+   "pos_ratio_median": 1.002,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.125
+  },
+  {
+   "tensor": "tok",
+   "op": "noise",
+   "a": 0.03,
+   "n_rec": 3,
+   "pred_mean_deg": 0.032282,
+   "meas_mean_deg": 0.032694,
+   "ratio": 1.0127,
+   "ratio_ci95": [
+    0.9976,
+    1.0344
+   ],
+   "pos_ratio_median": 1.006,
+   "pos_in_band": 0.993,
+   "weight_deg_mean": 0.375
+  },
+  {
+   "tensor": "tok",
+   "op": "noise",
+   "a": 0.1,
+   "n_rec": 3,
+   "pred_mean_deg": 0.107608,
+   "meas_mean_deg": 0.113382,
+   "ratio": 1.0537,
+   "ratio_ci95": [
+    0.9973,
+    1.1468
+   ],
+   "pos_ratio_median": 1.0181,
+   "pos_in_band": 0.653,
+   "weight_deg_mean": 1.2497
+  },
+  {
+   "tensor": "tok",
+   "op": "noise",
+   "a": 0.3,
+   "n_rec": 3,
+   "pred_mean_deg": 0.322824,
+   "meas_mean_deg": 0.435481,
+   "ratio": 1.349,
+   "ratio_ci95": [
+    1.0384,
+    1.9392
+   ],
+   "pos_ratio_median": 1.1236,
+   "pos_in_band": 0.201,
+   "weight_deg_mean": 3.744
+  },
+  {
+   "tensor": "tok",
+   "op": "noise",
+   "a": 1,
+   "n_rec": 3,
+   "pred_mean_deg": 1.076081,
+   "meas_mean_deg": 6.329325,
+   "ratio": 5.8818,
+   "ratio_ci95": [
+    2.4745,
+    10.6534
+   ],
+   "pos_ratio_median": 2.6572,
+   "pos_in_band": 0.042,
+   "weight_deg_mean": 12.3022
+  },
+  {
+   "tensor": "tok",
+   "op": "noise",
+   "a": 3,
+   "n_rec": 3,
+   "pred_mean_deg": 3.228242,
+   "meas_mean_deg": 82.960493,
+   "ratio": 25.6984,
+   "ratio_ci95": [
+    20.3956,
+    31.84
+   ],
+   "pos_ratio_median": 36.0187,
+   "pos_in_band": 0.0,
+   "weight_deg_mean": 33.1748
+  },
+  {
+   "tensor": "tok",
+   "op": "scale",
+   "a": 1.003,
+   "n_rec": 3,
+   "pred_mean_deg": 0.001415,
+   "meas_mean_deg": 0.001417,
+   "ratio": 1.0019,
+   "ratio_ci95": [
+    0.9996,
+    1.0035
+   ],
+   "pos_ratio_median": 0.9988,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.0461
+  },
+  {
+   "tensor": "tok",
+   "op": "scale",
+   "a": 1.01,
+   "n_rec": 3,
+   "pred_mean_deg": 0.004716,
+   "meas_mean_deg": 0.004746,
+   "ratio": 1.0063,
+   "ratio_ci95": [
+    0.9988,
+    1.0122
+   ],
+   "pos_ratio_median": 0.9958,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.1534
+  },
+  {
+   "tensor": "tok",
+   "op": "scale",
+   "a": 1.03,
+   "n_rec": 3,
+   "pred_mean_deg": 0.014148,
+   "meas_mean_deg": 0.014435,
+   "ratio": 1.0203,
+   "ratio_ci95": [
+    0.9958,
+    1.038
+   ],
+   "pos_ratio_median": 0.988,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.4592
+  },
+  {
+   "tensor": "tok",
+   "op": "scale",
+   "a": 1.1,
+   "n_rec": 3,
+   "pred_mean_deg": 0.047159,
+   "meas_mean_deg": 0.051106,
+   "ratio": 1.0837,
+   "ratio_ci95": [
+    0.9936,
+    1.1493
+   ],
+   "pos_ratio_median": 0.9677,
+   "pos_in_band": 0.847,
+   "weight_deg_mean": 1.5176
+  },
+  {
+   "tensor": "tok",
+   "op": "scale",
+   "a": 1.3,
+   "n_rec": 3,
+   "pred_mean_deg": 0.141478,
+   "meas_mean_deg": 0.202769,
+   "ratio": 1.4332,
+   "ratio_ci95": [
+    1.0403,
+    1.7229
+   ],
+   "pos_ratio_median": 0.9445,
+   "pos_in_band": 0.458,
+   "weight_deg_mean": 4.4385
+  },
+  {
+   "tensor": "tok",
+   "op": "scale",
+   "a": 2,
+   "n_rec": 3,
+   "pred_mean_deg": 0.471592,
+   "meas_mean_deg": 2.332116,
+   "ratio": 4.9452,
+   "ratio_ci95": [
+    2.1969,
+    6.9248
+   ],
+   "pos_ratio_median": 0.9791,
+   "pos_in_band": 0.188,
+   "weight_deg_mean": 13.4523
+  },
+  {
+   "tensor": "tok",
+   "op": "scale",
+   "a": 4,
+   "n_rec": 3,
+   "pred_mean_deg": 1.414777,
+   "meas_mean_deg": 9.234187,
+   "ratio": 6.527,
+   "ratio_ci95": [
+    4.5662,
+    8.928
+   ],
+   "pos_ratio_median": 1.0453,
+   "pos_in_band": 0.035,
+   "weight_deg_mean": 30.9192
+  },
+  {
+   "tensor": "wq",
+   "op": "noise",
+   "a": 0.003,
+   "n_rec": 3,
+   "pred_mean_deg": 0.015535,
+   "meas_mean_deg": 0.015535,
+   "ratio": 1.0,
+   "ratio_ci95": [
+    0.9993,
+    1.0007
+   ],
+   "pos_ratio_median": 1.0,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.0417
+  },
+  {
+   "tensor": "wq",
+   "op": "noise",
+   "a": 0.01,
+   "n_rec": 3,
+   "pred_mean_deg": 0.051784,
+   "meas_mean_deg": 0.051784,
+   "ratio": 1.0,
+   "ratio_ci95": [
+    0.9978,
+    1.0023
+   ],
+   "pos_ratio_median": 0.9998,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.1389
+  },
+  {
+   "tensor": "wq",
+   "op": "noise",
+   "a": 0.03,
+   "n_rec": 3,
+   "pred_mean_deg": 0.155352,
+   "meas_mean_deg": 0.155379,
+   "ratio": 1.0002,
+   "ratio_ci95": [
+    0.9942,
+    1.0067
+   ],
+   "pos_ratio_median": 0.9989,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.4167
+  },
+  {
+   "tensor": "wq",
+   "op": "noise",
+   "a": 0.1,
+   "n_rec": 3,
+   "pred_mean_deg": 0.517841,
+   "meas_mean_deg": 0.519213,
+   "ratio": 1.0026,
+   "ratio_ci95": [
+    0.9826,
+    1.0249
+   ],
+   "pos_ratio_median": 0.9948,
+   "pos_in_band": 0.736,
+   "weight_deg_mean": 1.3887
+  },
+  {
+   "tensor": "wq",
+   "op": "noise",
+   "a": 0.3,
+   "n_rec": 3,
+   "pred_mean_deg": 1.553524,
+   "meas_mean_deg": 1.588084,
+   "ratio": 1.0222,
+   "ratio_ci95": [
+    0.9612,
+    1.0848
+   ],
+   "pos_ratio_median": 0.9956,
+   "pos_in_band": 0.444,
+   "weight_deg_mean": 4.1591
+  },
+  {
+   "tensor": "wq",
+   "op": "noise",
+   "a": 1,
+   "n_rec": 3,
+   "pred_mean_deg": 5.178413,
+   "meas_mean_deg": 5.682911,
+   "ratio": 1.0974,
+   "ratio_ci95": [
+    0.9791,
+    1.2219
+   ],
+   "pos_ratio_median": 1.0789,
+   "pos_in_band": 0.229,
+   "weight_deg_mean": 13.6207
+  },
+  {
+   "tensor": "wq",
+   "op": "noise",
+   "a": 3,
+   "n_rec": 3,
+   "pred_mean_deg": 15.535239,
+   "meas_mean_deg": 19.272979,
+   "ratio": 1.2406,
+   "ratio_ci95": [
+    1.0588,
+    1.475
+   ],
+   "pos_ratio_median": 1.1776,
+   "pos_in_band": 0.118,
+   "weight_deg_mean": 35.9866
+  },
+  {
+   "tensor": "wq",
+   "op": "scale",
+   "a": 1.003,
+   "n_rec": 3,
+   "pred_mean_deg": 0.02933,
+   "meas_mean_deg": 0.029291,
+   "ratio": 0.9987,
+   "ratio_ci95": [
+    0.9979,
+    0.9995
+   ],
+   "pos_ratio_median": 0.9991,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.0433
+  },
+  {
+   "tensor": "wq",
+   "op": "scale",
+   "a": 1.01,
+   "n_rec": 3,
+   "pred_mean_deg": 0.097764,
+   "meas_mean_deg": 0.09734,
+   "ratio": 0.9957,
+   "ratio_ci95": [
+    0.993,
+    0.9984
+   ],
+   "pos_ratio_median": 0.9968,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.1444
+  },
+  {
+   "tensor": "wq",
+   "op": "scale",
+   "a": 1.03,
+   "n_rec": 3,
+   "pred_mean_deg": 0.293293,
+   "meas_mean_deg": 0.289627,
+   "ratio": 0.9875,
+   "ratio_ci95": [
+    0.9798,
+    0.9955
+   ],
+   "pos_ratio_median": 0.9914,
+   "pos_in_band": 0.979,
+   "weight_deg_mean": 0.4325
+  },
+  {
+   "tensor": "wq",
+   "op": "scale",
+   "a": 1.1,
+   "n_rec": 3,
+   "pred_mean_deg": 0.977644,
+   "meas_mean_deg": 0.944495,
+   "ratio": 0.9661,
+   "ratio_ci95": [
+    0.9404,
+    0.9926
+   ],
+   "pos_ratio_median": 0.9759,
+   "pos_in_band": 0.576,
+   "weight_deg_mean": 1.4337
+  },
+  {
+   "tensor": "wq",
+   "op": "scale",
+   "a": 1.3,
+   "n_rec": 3,
+   "pred_mean_deg": 2.932932,
+   "meas_mean_deg": 2.957154,
+   "ratio": 1.0083,
+   "ratio_ci95": [
+    0.9021,
+    1.1455
+   ],
+   "pos_ratio_median": 0.982,
+   "pos_in_band": 0.236,
+   "weight_deg_mean": 4.2292
+  },
+  {
+   "tensor": "wq",
+   "op": "scale",
+   "a": 2,
+   "n_rec": 3,
+   "pred_mean_deg": 9.776441,
+   "meas_mean_deg": 17.285956,
+   "ratio": 1.7681,
+   "ratio_ci95": [
+    0.9344,
+    2.7407
+   ],
+   "pos_ratio_median": 1.3373,
+   "pos_in_band": 0.104,
+   "weight_deg_mean": 13.1701
+  },
+  {
+   "tensor": "wq",
+   "op": "scale",
+   "a": 4,
+   "n_rec": 3,
+   "pred_mean_deg": 29.329324,
+   "meas_mean_deg": 34.822575,
+   "ratio": 1.1873,
+   "ratio_ci95": [
+    0.7498,
+    1.6761
+   ],
+   "pos_ratio_median": 1.2641,
+   "pos_in_band": 0.076,
+   "weight_deg_mean": 31.573
+  },
+  {
+   "tensor": "wk",
+   "op": "noise",
+   "a": 0.003,
+   "n_rec": 3,
+   "pred_mean_deg": 0.020792,
+   "meas_mean_deg": 0.02079,
+   "ratio": 0.9999,
+   "ratio_ci95": [
+    0.9994,
+    1.0005
+   ],
+   "pos_ratio_median": 0.9998,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.0267
+  },
+  {
+   "tensor": "wk",
+   "op": "noise",
+   "a": 0.01,
+   "n_rec": 3,
+   "pred_mean_deg": 0.069306,
+   "meas_mean_deg": 0.069295,
+   "ratio": 0.9999,
+   "ratio_ci95": [
+    0.9979,
+    1.0016
+   ],
+   "pos_ratio_median": 0.9994,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.0891
+  },
+  {
+   "tensor": "wk",
+   "op": "noise",
+   "a": 0.03,
+   "n_rec": 3,
+   "pred_mean_deg": 0.207916,
+   "meas_mean_deg": 0.207924,
+   "ratio": 1.0,
+   "ratio_ci95": [
+    0.9945,
+    1.0055
+   ],
+   "pos_ratio_median": 0.999,
+   "pos_in_band": 0.986,
+   "weight_deg_mean": 0.2673
+  },
+  {
+   "tensor": "wk",
+   "op": "noise",
+   "a": 0.1,
+   "n_rec": 3,
+   "pred_mean_deg": 0.693055,
+   "meas_mean_deg": 0.696659,
+   "ratio": 1.0052,
+   "ratio_ci95": [
+    0.9857,
+    1.0249
+   ],
+   "pos_ratio_median": 1.0098,
+   "pos_in_band": 0.715,
+   "weight_deg_mean": 0.8909
+  },
+  {
+   "tensor": "wk",
+   "op": "noise",
+   "a": 0.3,
+   "n_rec": 3,
+   "pred_mean_deg": 2.079165,
+   "meas_mean_deg": 2.181698,
+   "ratio": 1.0493,
+   "ratio_ci95": [
+    0.9822,
+    1.1175
+   ],
+   "pos_ratio_median": 1.0245,
+   "pos_in_band": 0.306,
+   "weight_deg_mean": 2.6711
+  },
+  {
+   "tensor": "wk",
+   "op": "noise",
+   "a": 1,
+   "n_rec": 3,
+   "pred_mean_deg": 6.93055,
+   "meas_mean_deg": 8.19695,
+   "ratio": 1.1827,
+   "ratio_ci95": [
+    0.906,
+    1.4646
+   ],
+   "pos_ratio_median": 1.1245,
+   "pos_in_band": 0.125,
+   "weight_deg_mean": 8.8412
+  },
+  {
+   "tensor": "wk",
+   "op": "noise",
+   "a": 3,
+   "n_rec": 3,
+   "pred_mean_deg": 20.791649,
+   "meas_mean_deg": 27.908117,
+   "ratio": 1.3423,
+   "ratio_ci95": [
+    1.0654,
+    1.74
+   ],
+   "pos_ratio_median": 1.2813,
+   "pos_in_band": 0.125,
+   "weight_deg_mean": 25.0285
+  },
+  {
+   "tensor": "wk",
+   "op": "scale",
+   "a": 1.003,
+   "n_rec": 3,
+   "pred_mean_deg": 0.026314,
+   "meas_mean_deg": 0.026283,
+   "ratio": 0.9988,
+   "ratio_ci95": [
+    0.9974,
+    1.0005
+   ],
+   "pos_ratio_median": 0.9999,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.029
+  },
+  {
+   "tensor": "wk",
+   "op": "scale",
+   "a": 1.01,
+   "n_rec": 3,
+   "pred_mean_deg": 0.087711,
+   "meas_mean_deg": 0.087374,
+   "ratio": 0.9962,
+   "ratio_ci95": [
+    0.9915,
+    1.0014
+   ],
+   "pos_ratio_median": 0.9998,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.0968
+  },
+  {
+   "tensor": "wk",
+   "op": "scale",
+   "a": 1.03,
+   "n_rec": 3,
+   "pred_mean_deg": 0.263133,
+   "meas_mean_deg": 0.260243,
+   "ratio": 0.989,
+   "ratio_ci95": [
+    0.9751,
+    1.0051
+   ],
+   "pos_ratio_median": 0.9991,
+   "pos_in_band": 0.965,
+   "weight_deg_mean": 0.2902
+  },
+  {
+   "tensor": "wk",
+   "op": "scale",
+   "a": 1.1,
+   "n_rec": 3,
+   "pred_mean_deg": 0.877111,
+   "meas_mean_deg": 0.850782,
+   "ratio": 0.97,
+   "ratio_ci95": [
+    0.9236,
+    1.0218
+   ],
+   "pos_ratio_median": 1.005,
+   "pos_in_band": 0.611,
+   "weight_deg_mean": 0.9652
+  },
+  {
+   "tensor": "wk",
+   "op": "scale",
+   "a": 1.3,
+   "n_rec": 3,
+   "pred_mean_deg": 2.631331,
+   "meas_mean_deg": 2.476432,
+   "ratio": 0.9411,
+   "ratio_ci95": [
+    0.8384,
+    1.0711
+   ],
+   "pos_ratio_median": 1.0117,
+   "pos_in_band": 0.264,
+   "weight_deg_mean": 2.8751
+  },
+  {
+   "tensor": "wk",
+   "op": "scale",
+   "a": 2,
+   "n_rec": 3,
+   "pred_mean_deg": 8.771104,
+   "meas_mean_deg": 8.704294,
+   "ratio": 0.9924,
+   "ratio_ci95": [
+    0.7952,
+    1.2702
+   ],
+   "pos_ratio_median": 1.0502,
+   "pos_in_band": 0.132,
+   "weight_deg_mean": 9.2993
+  },
+  {
+   "tensor": "wk",
+   "op": "scale",
+   "a": 4,
+   "n_rec": 3,
+   "pred_mean_deg": 26.313311,
+   "meas_mean_deg": 25.543743,
+   "ratio": 0.9708,
+   "ratio_ci95": [
+    0.6919,
+    1.3723
+   ],
+   "pos_ratio_median": 0.975,
+   "pos_in_band": 0.111,
+   "weight_deg_mean": 24.7949
+  },
+  {
+   "tensor": "wv",
+   "op": "noise",
+   "a": 0.003,
+   "n_rec": 3,
+   "pred_mean_deg": 0.025294,
+   "meas_mean_deg": 0.025291,
+   "ratio": 0.9999,
+   "ratio_ci95": [
+    0.9995,
+    1.0004
+   ],
+   "pos_ratio_median": 0.9999,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.0049
+  },
+  {
+   "tensor": "wv",
+   "op": "noise",
+   "a": 0.01,
+   "n_rec": 3,
+   "pred_mean_deg": 0.084312,
+   "meas_mean_deg": 0.08428,
+   "ratio": 0.9996,
+   "ratio_ci95": [
+    0.9982,
+    1.0012
+   ],
+   "pos_ratio_median": 0.9998,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.0162
+  },
+  {
+   "tensor": "wv",
+   "op": "noise",
+   "a": 0.03,
+   "n_rec": 3,
+   "pred_mean_deg": 0.252935,
+   "meas_mean_deg": 0.252672,
+   "ratio": 0.999,
+   "ratio_ci95": [
+    0.9948,
+    1.0036
+   ],
+   "pos_ratio_median": 0.9995,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.0487
+  },
+  {
+   "tensor": "wv",
+   "op": "noise",
+   "a": 0.1,
+   "n_rec": 3,
+   "pred_mean_deg": 0.843116,
+   "meas_mean_deg": 0.841057,
+   "ratio": 0.9976,
+   "ratio_ci95": [
+    0.9841,
+    1.0122
+   ],
+   "pos_ratio_median": 0.9978,
+   "pos_in_band": 0.958,
+   "weight_deg_mean": 0.1622
+  },
+  {
+   "tensor": "wv",
+   "op": "noise",
+   "a": 0.3,
+   "n_rec": 3,
+   "pred_mean_deg": 2.529347,
+   "meas_mean_deg": 2.53342,
+   "ratio": 1.0016,
+   "ratio_ci95": [
+    0.9608,
+    1.0448
+   ],
+   "pos_ratio_median": 1.0097,
+   "pos_in_band": 0.514,
+   "weight_deg_mean": 0.4865
+  },
+  {
+   "tensor": "wv",
+   "op": "noise",
+   "a": 1,
+   "n_rec": 3,
+   "pred_mean_deg": 8.431156,
+   "meas_mean_deg": 9.34477,
+   "ratio": 1.1084,
+   "ratio_ci95": [
+    0.9752,
+    1.255
+   ],
+   "pos_ratio_median": 1.1178,
+   "pos_in_band": 0.188,
+   "weight_deg_mean": 1.6214
+  },
+  {
+   "tensor": "wv",
+   "op": "noise",
+   "a": 3,
+   "n_rec": 3,
+   "pred_mean_deg": 25.293468,
+   "meas_mean_deg": 47.836015,
+   "ratio": 1.8912,
+   "ratio_ci95": [
+    1.5676,
+    2.3047
+   ],
+   "pos_ratio_median": 2.2072,
+   "pos_in_band": 0.09,
+   "weight_deg_mean": 4.8539
+  },
+  {
+   "tensor": "wv",
+   "op": "scale",
+   "a": 1.003,
+   "n_rec": 3,
+   "pred_mean_deg": 0.018279,
+   "meas_mean_deg": 0.018268,
+   "ratio": 0.9994,
+   "ratio_ci95": [
+    0.999,
+    1.0
+   ],
+   "pos_ratio_median": 1.0001,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.0064
+  },
+  {
+   "tensor": "wv",
+   "op": "scale",
+   "a": 1.01,
+   "n_rec": 3,
+   "pred_mean_deg": 0.060929,
+   "meas_mean_deg": 0.06081,
+   "ratio": 0.998,
+   "ratio_ci95": [
+    0.9968,
+    1.0001
+   ],
+   "pos_ratio_median": 1.0002,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.0214
+  },
+  {
+   "tensor": "wv",
+   "op": "scale",
+   "a": 1.03,
+   "n_rec": 3,
+   "pred_mean_deg": 0.182787,
+   "meas_mean_deg": 0.181743,
+   "ratio": 0.9943,
+   "ratio_ci95": [
+    0.9905,
+    0.9999
+   ],
+   "pos_ratio_median": 1.0008,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.0642
+  },
+  {
+   "tensor": "wv",
+   "op": "scale",
+   "a": 1.1,
+   "n_rec": 3,
+   "pred_mean_deg": 0.609292,
+   "meas_mean_deg": 0.59883,
+   "ratio": 0.9828,
+   "ratio_ci95": [
+    0.9707,
+    1.0013
+   ],
+   "pos_ratio_median": 1.0041,
+   "pos_in_band": 0.896,
+   "weight_deg_mean": 0.214
+  },
+  {
+   "tensor": "wv",
+   "op": "scale",
+   "a": 1.3,
+   "n_rec": 3,
+   "pred_mean_deg": 1.827874,
+   "meas_mean_deg": 1.763852,
+   "ratio": 0.965,
+   "ratio_ci95": [
+    0.9272,
+    1.0119
+   ],
+   "pos_ratio_median": 1.0174,
+   "pos_in_band": 0.451,
+   "weight_deg_mean": 0.6417
+  },
+  {
+   "tensor": "wv",
+   "op": "scale",
+   "a": 2,
+   "n_rec": 3,
+   "pred_mean_deg": 6.092916,
+   "meas_mean_deg": 6.611864,
+   "ratio": 1.0852,
+   "ratio_ci95": [
+    0.953,
+    1.2391
+   ],
+   "pos_ratio_median": 1.1695,
+   "pos_in_band": 0.174,
+   "weight_deg_mean": 2.1351
+  },
+  {
+   "tensor": "wv",
+   "op": "scale",
+   "a": 4,
+   "n_rec": 3,
+   "pred_mean_deg": 18.278748,
+   "meas_mean_deg": 38.938088,
+   "ratio": 2.1302,
+   "ratio_ci95": [
+    1.771,
+    2.6172
+   ],
+   "pos_ratio_median": 2.3485,
+   "pos_in_band": 0.076,
+   "weight_deg_mean": 6.3502
+  },
+  {
+   "tensor": "wo",
+   "op": "noise",
+   "a": 0.003,
+   "n_rec": 3,
+   "pred_mean_deg": 0.014572,
+   "meas_mean_deg": 0.01457,
+   "ratio": 0.9999,
+   "ratio_ci95": [
+    0.9996,
+    1.0001
+   ],
+   "pos_ratio_median": 0.9999,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.01
+  },
+  {
+   "tensor": "wo",
+   "op": "noise",
+   "a": 0.01,
+   "n_rec": 3,
+   "pred_mean_deg": 0.048572,
+   "meas_mean_deg": 0.048549,
+   "ratio": 0.9995,
+   "ratio_ci95": [
+    0.9988,
+    1.0003
+   ],
+   "pos_ratio_median": 0.9996,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.0332
+  },
+  {
+   "tensor": "wo",
+   "op": "noise",
+   "a": 0.03,
+   "n_rec": 3,
+   "pred_mean_deg": 0.145716,
+   "meas_mean_deg": 0.145521,
+   "ratio": 0.9987,
+   "ratio_ci95": [
+    0.9964,
+    1.001
+   ],
+   "pos_ratio_median": 0.9988,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.0996
+  },
+  {
+   "tensor": "wo",
+   "op": "noise",
+   "a": 0.1,
+   "n_rec": 3,
+   "pred_mean_deg": 0.48572,
+   "meas_mean_deg": 0.48391,
+   "ratio": 0.9963,
+   "ratio_ci95": [
+    0.9889,
+    1.0041
+   ],
+   "pos_ratio_median": 0.996,
+   "pos_in_band": 0.993,
+   "weight_deg_mean": 0.3319
+  },
+  {
+   "tensor": "wo",
+   "op": "noise",
+   "a": 0.3,
+   "n_rec": 3,
+   "pred_mean_deg": 1.457159,
+   "meas_mean_deg": 1.450075,
+   "ratio": 0.9951,
+   "ratio_ci95": [
+    0.972,
+    1.0185
+   ],
+   "pos_ratio_median": 0.9968,
+   "pos_in_band": 0.583,
+   "weight_deg_mean": 0.9956
+  },
+  {
+   "tensor": "wo",
+   "op": "noise",
+   "a": 1,
+   "n_rec": 3,
+   "pred_mean_deg": 4.857197,
+   "meas_mean_deg": 5.160824,
+   "ratio": 1.0625,
+   "ratio_ci95": [
+    0.9891,
+    1.1388
+   ],
+   "pos_ratio_median": 1.0842,
+   "pos_in_band": 0.208,
+   "weight_deg_mean": 3.3151
+  },
+  {
+   "tensor": "wo",
+   "op": "noise",
+   "a": 3,
+   "n_rec": 3,
+   "pred_mean_deg": 14.57159,
+   "meas_mean_deg": 29.929708,
+   "ratio": 2.054,
+   "ratio_ci95": [
+    1.7355,
+    2.4424
+   ],
+   "pos_ratio_median": 2.0112,
+   "pos_in_band": 0.035,
+   "weight_deg_mean": 9.857
+  },
+  {
+   "tensor": "wo",
+   "op": "scale",
+   "a": 1.003,
+   "n_rec": 3,
+   "pred_mean_deg": 0.019827,
+   "meas_mean_deg": 0.019821,
+   "ratio": 0.9997,
+   "ratio_ci95": [
+    0.999,
+    1.0005
+   ],
+   "pos_ratio_median": 1.0004,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.012
+  },
+  {
+   "tensor": "wo",
+   "op": "scale",
+   "a": 1.01,
+   "n_rec": 3,
+   "pred_mean_deg": 0.066091,
+   "meas_mean_deg": 0.066023,
+   "ratio": 0.999,
+   "ratio_ci95": [
+    0.9967,
+    1.0017
+   ],
+   "pos_ratio_median": 1.0014,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.04
+  },
+  {
+   "tensor": "wo",
+   "op": "scale",
+   "a": 1.03,
+   "n_rec": 3,
+   "pred_mean_deg": 0.198272,
+   "meas_mean_deg": 0.197726,
+   "ratio": 0.9972,
+   "ratio_ci95": [
+    0.9905,
+    1.0055
+   ],
+   "pos_ratio_median": 1.0044,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.1201
+  },
+  {
+   "tensor": "wo",
+   "op": "scale",
+   "a": 1.1,
+   "n_rec": 3,
+   "pred_mean_deg": 0.660906,
+   "meas_mean_deg": 0.657156,
+   "ratio": 0.9943,
+   "ratio_ci95": [
+    0.9728,
+    1.0198
+   ],
+   "pos_ratio_median": 1.0157,
+   "pos_in_band": 0.854,
+   "weight_deg_mean": 0.4001
+  },
+  {
+   "tensor": "wo",
+   "op": "scale",
+   "a": 1.3,
+   "n_rec": 3,
+   "pred_mean_deg": 1.982719,
+   "meas_mean_deg": 2.011377,
+   "ratio": 1.0145,
+   "ratio_ci95": [
+    0.9641,
+    1.0743
+   ],
+   "pos_ratio_median": 1.0661,
+   "pos_in_band": 0.417,
+   "weight_deg_mean": 1.1986
+  },
+  {
+   "tensor": "wo",
+   "op": "scale",
+   "a": 2,
+   "n_rec": 3,
+   "pred_mean_deg": 6.609063,
+   "meas_mean_deg": 9.293445,
+   "ratio": 1.4062,
+   "ratio_ci95": [
+    1.2589,
+    1.5587
+   ],
+   "pos_ratio_median": 1.4542,
+   "pos_in_band": 0.097,
+   "weight_deg_mean": 3.971
+  },
+  {
+   "tensor": "wo",
+   "op": "scale",
+   "a": 4,
+   "n_rec": 3,
+   "pred_mean_deg": 19.827189,
+   "meas_mean_deg": 52.988305,
+   "ratio": 2.6725,
+   "ratio_ci95": [
+    2.0579,
+    3.9157
+   ],
+   "pos_ratio_median": 3.3178,
+   "pos_in_band": 0.056,
+   "weight_deg_mean": 11.5929
+  },
+  {
+   "tensor": "w1",
+   "op": "noise",
+   "a": 0.003,
+   "n_rec": 3,
+   "pred_mean_deg": 0.024569,
+   "meas_mean_deg": 0.024575,
+   "ratio": 1.0003,
+   "ratio_ci95": [
+    0.9997,
+    1.0009
+   ],
+   "pos_ratio_median": 1.0001,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.0257
+  },
+  {
+   "tensor": "w1",
+   "op": "noise",
+   "a": 0.01,
+   "n_rec": 3,
+   "pred_mean_deg": 0.081896,
+   "meas_mean_deg": 0.081969,
+   "ratio": 1.0009,
+   "ratio_ci95": [
+    0.9989,
+    1.0032
+   ],
+   "pos_ratio_median": 1.0003,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.0858
+  },
+  {
+   "tensor": "w1",
+   "op": "noise",
+   "a": 0.03,
+   "n_rec": 3,
+   "pred_mean_deg": 0.245688,
+   "meas_mean_deg": 0.246412,
+   "ratio": 1.0029,
+   "ratio_ci95": [
+    0.9967,
+    1.0094
+   ],
+   "pos_ratio_median": 1.0007,
+   "pos_in_band": 0.993,
+   "weight_deg_mean": 0.2573
+  },
+  {
+   "tensor": "w1",
+   "op": "noise",
+   "a": 0.1,
+   "n_rec": 3,
+   "pred_mean_deg": 0.818959,
+   "meas_mean_deg": 0.829566,
+   "ratio": 1.013,
+   "ratio_ci95": [
+    0.9927,
+    1.0361
+   ],
+   "pos_ratio_median": 1.0016,
+   "pos_in_band": 0.771,
+   "weight_deg_mean": 0.8577
+  },
+  {
+   "tensor": "w1",
+   "op": "noise",
+   "a": 0.3,
+   "n_rec": 3,
+   "pred_mean_deg": 2.456878,
+   "meas_mean_deg": 2.620221,
+   "ratio": 1.0665,
+   "ratio_ci95": [
+    0.9982,
+    1.1487
+   ],
+   "pos_ratio_median": 1.0317,
+   "pos_in_band": 0.34,
+   "weight_deg_mean": 2.5717
+  },
+  {
+   "tensor": "w1",
+   "op": "noise",
+   "a": 1,
+   "n_rec": 3,
+   "pred_mean_deg": 8.189594,
+   "meas_mean_deg": 14.166611,
+   "ratio": 1.7298,
+   "ratio_ci95": [
+    1.4437,
+    2.0885
+   ],
+   "pos_ratio_median": 1.5504,
+   "pos_in_band": 0.132,
+   "weight_deg_mean": 8.5164
+  },
+  {
+   "tensor": "w1",
+   "op": "noise",
+   "a": 3,
+   "n_rec": 3,
+   "pred_mean_deg": 24.568782,
+   "meas_mean_deg": 78.437131,
+   "ratio": 3.1926,
+   "ratio_ci95": [
+    2.7867,
+    3.6854
+   ],
+   "pos_ratio_median": 3.6479,
+   "pos_in_band": 0.021,
+   "weight_deg_mean": 24.2015
+  },
+  {
+   "tensor": "w1",
+   "op": "scale",
+   "a": 1.003,
+   "n_rec": 3,
+   "pred_mean_deg": 0.034929,
+   "meas_mean_deg": 0.034896,
+   "ratio": 0.9991,
+   "ratio_ci95": [
+    0.9984,
+    0.9997
+   ],
+   "pos_ratio_median": 0.9989,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.0305
+  },
+  {
+   "tensor": "w1",
+   "op": "scale",
+   "a": 1.01,
+   "n_rec": 3,
+   "pred_mean_deg": 0.11643,
+   "meas_mean_deg": 0.116076,
+   "ratio": 0.997,
+   "ratio_ci95": [
+    0.9947,
+    0.9991
+   ],
+   "pos_ratio_median": 0.9965,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.1016
+  },
+  {
+   "tensor": "w1",
+   "op": "scale",
+   "a": 1.03,
+   "n_rec": 3,
+   "pred_mean_deg": 0.349289,
+   "meas_mean_deg": 0.346368,
+   "ratio": 0.9916,
+   "ratio_ci95": [
+    0.9849,
+    0.998
+   ],
+   "pos_ratio_median": 0.9905,
+   "pos_in_band": 0.993,
+   "weight_deg_mean": 0.3047
+  },
+  {
+   "tensor": "w1",
+   "op": "scale",
+   "a": 1.1,
+   "n_rec": 3,
+   "pred_mean_deg": 1.164299,
+   "meas_mean_deg": 1.140936,
+   "ratio": 0.9799,
+   "ratio_ci95": [
+    0.9592,
+    0.9994
+   ],
+   "pos_ratio_median": 0.9718,
+   "pos_in_band": 0.653,
+   "weight_deg_mean": 1.0125
+  },
+  {
+   "tensor": "w1",
+   "op": "scale",
+   "a": 1.3,
+   "n_rec": 3,
+   "pred_mean_deg": 3.492895,
+   "meas_mean_deg": 3.450003,
+   "ratio": 0.9877,
+   "ratio_ci95": [
+    0.9383,
+    1.0374
+   ],
+   "pos_ratio_median": 0.9735,
+   "pos_in_band": 0.361,
+   "weight_deg_mean": 3.0092
+  },
+  {
+   "tensor": "w1",
+   "op": "scale",
+   "a": 2,
+   "n_rec": 3,
+   "pred_mean_deg": 11.642987,
+   "meas_mean_deg": 16.558705,
+   "ratio": 1.4222,
+   "ratio_ci95": [
+    1.156,
+    1.6749
+   ],
+   "pos_ratio_median": 1.1991,
+   "pos_in_band": 0.132,
+   "weight_deg_mean": 9.6474
+  },
+  {
+   "tensor": "w1",
+   "op": "scale",
+   "a": 4,
+   "n_rec": 3,
+   "pred_mean_deg": 34.92896,
+   "meas_mean_deg": 56.660728,
+   "ratio": 1.6222,
+   "ratio_ci95": [
+    1.2993,
+    2.0981
+   ],
+   "pos_ratio_median": 1.5641,
+   "pos_in_band": 0.083,
+   "weight_deg_mean": 25.1224
+  },
+  {
+   "tensor": "w2",
+   "op": "noise",
+   "a": 0.003,
+   "n_rec": 3,
+   "pred_mean_deg": 0.029815,
+   "meas_mean_deg": 0.029817,
+   "ratio": 1.0001,
+   "ratio_ci95": [
+    0.9997,
+    1.0004
+   ],
+   "pos_ratio_median": 1.0002,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.025
+  },
+  {
+   "tensor": "w2",
+   "op": "noise",
+   "a": 0.01,
+   "n_rec": 3,
+   "pred_mean_deg": 0.099384,
+   "meas_mean_deg": 0.099408,
+   "ratio": 1.0002,
+   "ratio_ci95": [
+    0.999,
+    1.0014
+   ],
+   "pos_ratio_median": 1.0006,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.0833
+  },
+  {
+   "tensor": "w2",
+   "op": "noise",
+   "a": 0.03,
+   "n_rec": 3,
+   "pred_mean_deg": 0.298152,
+   "meas_mean_deg": 0.298412,
+   "ratio": 1.0009,
+   "ratio_ci95": [
+    0.9973,
+    1.0042
+   ],
+   "pos_ratio_median": 1.0023,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.25
+  },
+  {
+   "tensor": "w2",
+   "op": "noise",
+   "a": 0.1,
+   "n_rec": 3,
+   "pred_mean_deg": 0.99384,
+   "meas_mean_deg": 0.998459,
+   "ratio": 1.0046,
+   "ratio_ci95": [
+    0.9932,
+    1.0163
+   ],
+   "pos_ratio_median": 1.009,
+   "pos_in_band": 0.819,
+   "weight_deg_mean": 0.8333
+  },
+  {
+   "tensor": "w2",
+   "op": "noise",
+   "a": 0.3,
+   "n_rec": 3,
+   "pred_mean_deg": 2.981521,
+   "meas_mean_deg": 3.070665,
+   "ratio": 1.0299,
+   "ratio_ci95": [
+    0.9956,
+    1.0657
+   ],
+   "pos_ratio_median": 1.037,
+   "pos_in_band": 0.326,
+   "weight_deg_mean": 2.4984
+  },
+  {
+   "tensor": "w2",
+   "op": "noise",
+   "a": 1,
+   "n_rec": 3,
+   "pred_mean_deg": 9.938402,
+   "meas_mean_deg": 13.522353,
+   "ratio": 1.3606,
+   "ratio_ci95": [
+    1.2074,
+    1.5745
+   ],
+   "pos_ratio_median": 1.4918,
+   "pos_in_band": 0.139,
+   "weight_deg_mean": 8.2748
+  },
+  {
+   "tensor": "w2",
+   "op": "noise",
+   "a": 3,
+   "n_rec": 3,
+   "pred_mean_deg": 29.815205,
+   "meas_mean_deg": 65.936162,
+   "ratio": 2.2115,
+   "ratio_ci95": [
+    1.9274,
+    2.5865
+   ],
+   "pos_ratio_median": 2.6521,
+   "pos_in_band": 0.09,
+   "weight_deg_mean": 23.5679
+  },
+  {
+   "tensor": "w2",
+   "op": "scale",
+   "a": 1.003,
+   "n_rec": 3,
+   "pred_mean_deg": 0.033459,
+   "meas_mean_deg": 0.033464,
+   "ratio": 1.0001,
+   "ratio_ci95": [
+    0.9996,
+    1.0006
+   ],
+   "pos_ratio_median": 1.0004,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.0299
+  },
+  {
+   "tensor": "w2",
+   "op": "scale",
+   "a": 1.01,
+   "n_rec": 3,
+   "pred_mean_deg": 0.111529,
+   "meas_mean_deg": 0.111586,
+   "ratio": 1.0005,
+   "ratio_ci95": [
+    0.9989,
+    1.002
+   ],
+   "pos_ratio_median": 1.0013,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.0997
+  },
+  {
+   "tensor": "w2",
+   "op": "scale",
+   "a": 1.03,
+   "n_rec": 3,
+   "pred_mean_deg": 0.334586,
+   "meas_mean_deg": 0.33516,
+   "ratio": 1.0017,
+   "ratio_ci95": [
+    0.997,
+    1.0061
+   ],
+   "pos_ratio_median": 1.0044,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.2987
+  },
+  {
+   "tensor": "w2",
+   "op": "scale",
+   "a": 1.1,
+   "n_rec": 3,
+   "pred_mean_deg": 1.115287,
+   "meas_mean_deg": 1.123606,
+   "ratio": 1.0075,
+   "ratio_ci95": [
+    0.9939,
+    1.0208
+   ],
+   "pos_ratio_median": 1.0151,
+   "pos_in_band": 0.806,
+   "weight_deg_mean": 0.9929
+  },
+  {
+   "tensor": "w2",
+   "op": "scale",
+   "a": 1.3,
+   "n_rec": 3,
+   "pred_mean_deg": 3.345859,
+   "meas_mean_deg": 3.454625,
+   "ratio": 1.0325,
+   "ratio_ci95": [
+    1.0003,
+    1.0654
+   ],
+   "pos_ratio_median": 1.0538,
+   "pos_in_band": 0.444,
+   "weight_deg_mean": 2.9521
+  },
+  {
+   "tensor": "w2",
+   "op": "scale",
+   "a": 2,
+   "n_rec": 3,
+   "pred_mean_deg": 11.152866,
+   "meas_mean_deg": 12.831218,
+   "ratio": 1.1505,
+   "ratio_ci95": [
+    1.0623,
+    1.2561
+   ],
+   "pos_ratio_median": 1.2286,
+   "pos_in_band": 0.153,
+   "weight_deg_mean": 9.4806
+  },
+  {
+   "tensor": "w2",
+   "op": "scale",
+   "a": 4,
+   "n_rec": 3,
+   "pred_mean_deg": 33.458598,
+   "meas_mean_deg": 42.948293,
+   "ratio": 1.2836,
+   "ratio_ci95": [
+    1.1271,
+    1.4805
+   ],
+   "pos_ratio_median": 1.4615,
+   "pos_in_band": 0.104,
+   "weight_deg_mean": 24.8076
+  },
+  {
+   "tensor": "w3",
+   "op": "noise",
+   "a": 0.003,
+   "n_rec": 3,
+   "pred_mean_deg": 0.027105,
+   "meas_mean_deg": 0.027107,
+   "ratio": 1.0001,
+   "ratio_ci95": [
+    0.9994,
+    1.0005
+   ],
+   "pos_ratio_median": 1.0,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.0213
+  },
+  {
+   "tensor": "w3",
+   "op": "noise",
+   "a": 0.01,
+   "n_rec": 3,
+   "pred_mean_deg": 0.09035,
+   "meas_mean_deg": 0.090369,
+   "ratio": 1.0002,
+   "ratio_ci95": [
+    0.9982,
+    1.0018
+   ],
+   "pos_ratio_median": 1.0,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.0711
+  },
+  {
+   "tensor": "w3",
+   "op": "noise",
+   "a": 0.03,
+   "n_rec": 3,
+   "pred_mean_deg": 0.271049,
+   "meas_mean_deg": 0.271269,
+   "ratio": 1.0008,
+   "ratio_ci95": [
+    0.9947,
+    1.0056
+   ],
+   "pos_ratio_median": 1.0001,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.2133
+  },
+  {
+   "tensor": "w3",
+   "op": "noise",
+   "a": 0.1,
+   "n_rec": 3,
+   "pred_mean_deg": 0.903497,
+   "meas_mean_deg": 0.907536,
+   "ratio": 1.0045,
+   "ratio_ci95": [
+    0.9848,
+    1.0202
+   ],
+   "pos_ratio_median": 1.0003,
+   "pos_in_band": 0.847,
+   "weight_deg_mean": 0.7108
+  },
+  {
+   "tensor": "w3",
+   "op": "noise",
+   "a": 0.3,
+   "n_rec": 3,
+   "pred_mean_deg": 2.710491,
+   "meas_mean_deg": 2.785491,
+   "ratio": 1.0277,
+   "ratio_ci95": [
+    0.9681,
+    1.0737
+   ],
+   "pos_ratio_median": 1.0172,
+   "pos_in_band": 0.431,
+   "weight_deg_mean": 2.1315
+  },
+  {
+   "tensor": "w3",
+   "op": "noise",
+   "a": 1,
+   "n_rec": 3,
+   "pred_mean_deg": 9.034971,
+   "meas_mean_deg": 11.152598,
+   "ratio": 1.2344,
+   "ratio_ci95": [
+    1.0904,
+    1.3653
+   ],
+   "pos_ratio_median": 1.2043,
+   "pos_in_band": 0.167,
+   "weight_deg_mean": 7.0716
+  },
+  {
+   "tensor": "w3",
+   "op": "noise",
+   "a": 3,
+   "n_rec": 3,
+   "pred_mean_deg": 27.104913,
+   "meas_mean_deg": 62.508523,
+   "ratio": 2.3062,
+   "ratio_ci95": [
+    2.0105,
+    2.688
+   ],
+   "pos_ratio_median": 2.8011,
+   "pos_in_band": 0.062,
+   "weight_deg_mean": 20.4097
+  },
+  {
+   "tensor": "w3",
+   "op": "scale",
+   "a": 1.003,
+   "n_rec": 3,
+   "pred_mean_deg": 0.032706,
+   "meas_mean_deg": 0.032689,
+   "ratio": 0.9995,
+   "ratio_ci95": [
+    0.999,
+    1.0
+   ],
+   "pos_ratio_median": 0.9997,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.0262
+  },
+  {
+   "tensor": "w3",
+   "op": "scale",
+   "a": 1.01,
+   "n_rec": 3,
+   "pred_mean_deg": 0.10902,
+   "meas_mean_deg": 0.108827,
+   "ratio": 0.9982,
+   "ratio_ci95": [
+    0.9968,
+    1.0
+   ],
+   "pos_ratio_median": 0.9991,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.0873
+  },
+  {
+   "tensor": "w3",
+   "op": "scale",
+   "a": 1.03,
+   "n_rec": 3,
+   "pred_mean_deg": 0.32706,
+   "meas_mean_deg": 0.3254,
+   "ratio": 0.9949,
+   "ratio_ci95": [
+    0.9906,
+    0.9998
+   ],
+   "pos_ratio_median": 0.9978,
+   "pos_in_band": 1.0,
+   "weight_deg_mean": 0.2618
+  },
+  {
+   "tensor": "w3",
+   "op": "scale",
+   "a": 1.1,
+   "n_rec": 3,
+   "pred_mean_deg": 1.0902,
+   "meas_mean_deg": 1.074536,
+   "ratio": 0.9856,
+   "ratio_ci95": [
+    0.9719,
+    1.0013
+   ],
+   "pos_ratio_median": 0.9943,
+   "pos_in_band": 0.819,
+   "weight_deg_mean": 0.8707
+  },
+  {
+   "tensor": "w3",
+   "op": "scale",
+   "a": 1.3,
+   "n_rec": 3,
+   "pred_mean_deg": 3.2706,
+   "meas_mean_deg": 3.19494,
+   "ratio": 0.9769,
+   "ratio_ci95": [
+    0.9391,
+    1.0174
+   ],
+   "pos_ratio_median": 1.0009,
+   "pos_in_band": 0.34,
+   "weight_deg_mean": 2.5932
+  },
+  {
+   "tensor": "w3",
+   "op": "scale",
+   "a": 2,
+   "n_rec": 3,
+   "pred_mean_deg": 10.902001,
+   "meas_mean_deg": 13.030306,
+   "ratio": 1.1952,
+   "ratio_ci95": [
+    1.0246,
+    1.3834
+   ],
+   "pos_ratio_median": 1.1816,
+   "pos_in_band": 0.111,
+   "weight_deg_mean": 8.3859
+  },
+  {
+   "tensor": "w3",
+   "op": "scale",
+   "a": 4,
+   "n_rec": 3,
+   "pred_mean_deg": 32.706003,
+   "meas_mean_deg": 54.275556,
+   "ratio": 1.6595,
+   "ratio_ci95": [
+    1.3649,
+    2.0152
+   ],
+   "pos_ratio_median": 1.9567,
+   "pos_in_band": 0.097,
+   "weight_deg_mean": 22.4335
+  }
+ ],
+ "test_p_for_BH": 0.0005,
+ "runtime_s": 50,
+ "note": "B6; stories260K primary; see tests/B6.md",
+ "stories15M": {
+  "model": "stories15M",
+  "n_records": 48,
+  "seed": 20261210,
+  "boot": 2000,
+  "rule": "rows",
+  "self_check": {
+   "jvp_vs_fd_max_rel_err": 3.104240491040655e-09
+  },
+  "small_regime": {
+   "n_rec": 19,
+   "geo_mean_ratio": 1.2447,
+   "ci95": [
+    0.80226,
+    2.40773
+   ],
+   "per_family": {
+    "tok": {
+     "n_rec": 2,
+     "ratio": 8.0529
+    },
+    "w1": {
+     "n_rec": 2,
+     "ratio": 1.0001
+    },
+    "w2": {
+     "n_rec": 2,
+     "ratio": 0.9991
+    },
+    "w3": {
+     "n_rec": 2,
+     "ratio": 0.9988
+    },
+    "wk": {
+     "n_rec": 4,
+     "ratio": 0.9999
+    },
+    "wo": {
+     "n_rec": 2,
+     "ratio": 1.0002
+    },
+    "wq": {
+     "n_rec": 3,
+     "ratio": 0.9965
+    },
+    "wv": {
+     "n_rec": 2,
+     "ratio": 1.0007
+    }
+   }
+  },
+  "leaves_band_0p9_1p1": {
+   "tok/noise": {
+    "a": 1,
+    "ratio": 261.3132,
+    "pred_mean_deg": 0.074056,
+    "weight_deg": 12.4074
+   },
+   "tok/scale": {
+    "a": 1.1,
+    "ratio": 0.8156,
+    "pred_mean_deg": 0.009994,
+    "weight_deg": 1.2259
+   },
+   "w1/noise": {
+    "a": 1,
+    "ratio": 1.2225,
+    "pred_mean_deg": 14.47067,
+    "weight_deg": 3.5533
+   },
+   "w1/scale": {
+    "a": 2,
+    "ratio": 1.2878,
+    "pred_mean_deg": 17.351876,
+    "weight_deg": 3.5387
+   },
+   "w2/noise": {
+    "a": 1,
+    "ratio": 1.221,
+    "pred_mean_deg": 17.165271,
+    "weight_deg": 3.0347
+   },
+   "w2/scale": null,
+   "w3/noise": null,
+   "w3/scale": null,
+   "wk/noise": null,
+   "wk/scale": {
+    "a": 2,
+    "ratio": 1.2201,
+    "pred_mean_deg": 8.530643,
+    "weight_deg": 3.5375
+   },
+   "wo/noise": {
+    "a": 1,
+    "ratio": 1.1305,
+    "pred_mean_deg": 10.246896,
+    "weight_deg": 1.52
+   },
+   "wo/scale": {
+    "a": 2,
+    "ratio": 1.707,
+    "pred_mean_deg": 22.198391,
+    "weight_deg": 1.5214
+   },
+   "wq/noise": null,
+   "wq/scale": {
+    "a": 2,
+    "ratio": 1.3614,
+    "pred_mean_deg": 12.451129,
+    "weight_deg": 3.7096
+   },
+   "wv/noise": {
+    "a": 1,
+    "ratio": 1.2383,
+    "pred_mean_deg": 22.690406,
+    "weight_deg": 1.6487
+   },
+   "wv/scale": {
+    "a": 2,
+    "ratio": 2.0303,
+    "pred_mean_deg": 20.582673,
+    "weight_deg": 1.6495
+   }
+  },
+  "pooled_by_pred_angle": [
+   {
+    "pred_lo": 0,
+    "pred_hi": 0.01,
+    "n_rec": 4,
+    "ratio": 0.9325,
+    "ratio_ci95": [
+     0.8188,
+     1.0734
+    ]
+   },
+   {
+    "pred_lo": 0.03,
+    "pred_hi": 0.1,
+    "n_rec": 5,
+    "ratio": 52.9734,
+    "ratio_ci95": [
+     0.5027,
+     169.256
+    ]
+   },
+   {
+    "pred_lo": 0.1,
+    "pred_hi": 0.3,
+    "n_rec": 10,
+    "ratio": 1.0004,
+    "ratio_ci95": [
+     0.9992,
+     1.0016
+    ]
+   },
+   {
+    "pred_lo": 0.3,
+    "pred_hi": 1,
+    "n_rec": 4,
+    "ratio": 0.9969,
+    "ratio_ci95": [
+     0.9855,
+     1.0097
+    ]
+   },
+   {
+    "pred_lo": 1,
+    "pred_hi": 3,
+    "n_rec": 10,
+    "ratio": 1.0068,
+    "ratio_ci95": [
+     0.9945,
+     1.0192
+    ]
+   },
+   {
+    "pred_lo": 3,
+    "pred_hi": 10,
+    "n_rec": 4,
+    "ratio": 1.0939,
+    "ratio_ci95": [
+     0.9577,
+     1.2413
+    ]
+   },
+   {
+    "pred_lo": 10,
+    "pred_hi": 30,
+    "n_rec": 10,
+    "ratio": 1.3593,
+    "ratio_ci95": [
+     1.1417,
+     1.5927
+    ]
+   },
+   {
+    "pred_lo": 30,
+    "pred_hi": 90,
+    "n_rec": 1,
+    "ratio": 1.0805,
+    "ratio_ci95": [
+     0.8919,
+     1.3446
+    ]
+   }
+  ],
+  "cells": [
+   {
+    "tensor": "tok",
+    "op": "noise",
+    "a": 0.01,
+    "n_rec": 1,
+    "pred_mean_deg": 0.000741,
+    "meas_mean_deg": 0.000742,
+    "ratio": 1.0011,
+    "ratio_ci95": [
+     1.0007,
+     1.0017
+    ],
+    "pos_ratio_median": 1.0008,
+    "pos_in_band": 1.0,
+    "weight_deg_mean": 0.1261
+   },
+   {
+    "tensor": "tok",
+    "op": "noise",
+    "a": 0.1,
+    "n_rec": 1,
+    "pred_mean_deg": 0.007406,
+    "meas_mean_deg": 0.007977,
+    "ratio": 1.0771,
+    "ratio_ci95": [
+     1.0714,
+     1.0846
+    ],
+    "pos_ratio_median": 1.0734,
+    "pos_in_band": 0.958,
+    "weight_deg_mean": 1.2602
+   },
+   {
+    "tensor": "tok",
+    "op": "noise",
+    "a": 1,
+    "n_rec": 1,
+    "pred_mean_deg": 0.074056,
+    "meas_mean_deg": 19.351713,
+    "ratio": 261.3132,
+    "ratio_ci95": [
+     188.4767,
+     385.3373
+    ],
+    "pos_ratio_median": 215.3498,
+    "pos_in_band": 0.0,
+    "weight_deg_mean": 12.4074
+   },
+   {
+    "tensor": "tok",
+    "op": "scale",
+    "a": 1.01,
+    "n_rec": 1,
+    "pred_mean_deg": 0.000995,
+    "meas_mean_deg": 0.000974,
+    "ratio": 0.979,
+    "ratio_ci95": [
+     0.9764,
+     0.9814
+    ],
+    "pos_ratio_median": 0.9757,
+    "pos_in_band": 1.0,
+    "weight_deg_mean": 0.1225
+   },
+   {
+    "tensor": "tok",
+    "op": "scale",
+    "a": 1.1,
+    "n_rec": 1,
+    "pred_mean_deg": 0.009994,
+    "meas_mean_deg": 0.008151,
+    "ratio": 0.8156,
+    "ratio_ci95": [
+     0.796,
+     0.8333
+    ],
+    "pos_ratio_median": 0.7875,
+    "pos_in_band": 0.104,
+    "weight_deg_mean": 1.2259
+   },
+   {
+    "tensor": "tok",
+    "op": "scale",
+    "a": 2,
+    "n_rec": 1,
+    "pred_mean_deg": 0.099771,
+    "meas_mean_deg": 0.02476,
+    "ratio": 0.2482,
+    "ratio_ci95": [
+     0.2191,
+     0.2777
+    ],
+    "pos_ratio_median": 0.1994,
+    "pos_in_band": 0.0,
+    "weight_deg_mean": 11.5829
+   },
+   {
+    "tensor": "wq",
+    "op": "noise",
+    "a": 0.01,
+    "n_rec": 1,
+    "pred_mean_deg": 0.050587,
+    "meas_mean_deg": 0.050523,
+    "ratio": 0.9987,
+    "ratio_ci95": [
+     0.9978,
+     0.9999
+    ],
+    "pos_ratio_median": 0.9992,
+    "pos_in_band": 1.0,
+    "weight_deg_mean": 0.0372
+   },
+   {
+    "tensor": "wq",
+    "op": "noise",
+    "a": 0.1,
+    "n_rec": 1,
+    "pred_mean_deg": 0.50356,
+    "meas_mean_deg": 0.497532,
+    "ratio": 0.988,
+    "ratio_ci95": [
+     0.9786,
+     0.999
+    ],
+    "pos_ratio_median": 0.9917,
+    "pos_in_band": 0.979,
+    "weight_deg_mean": 0.3717
+   },
+   {
+    "tensor": "wq",
+    "op": "noise",
+    "a": 1,
+    "n_rec": 1,
+    "pred_mean_deg": 5.037763,
+    "meas_mean_deg": 4.842784,
+    "ratio": 0.9613,
+    "ratio_ci95": [
+     0.8775,
+     1.0552
+    ],
+    "pos_ratio_median": 0.9917,
+    "pos_in_band": 0.333,
+    "weight_deg_mean": 3.7117
+   },
+   {
+    "tensor": "wq",
+    "op": "scale",
+    "a": 1.01,
+    "n_rec": 1,
+    "pred_mean_deg": 0.12431,
+    "meas_mean_deg": 0.12466,
+    "ratio": 1.0028,
+    "ratio_ci95": [
+     0.9999,
+     1.006
+    ],
+    "pos_ratio_median": 1.0053,
+    "pos_in_band": 1.0,
+    "weight_deg_mean": 0.0373
+   },
+   {
+    "tensor": "wq",
+    "op": "scale",
+    "a": 1.1,
+    "n_rec": 1,
+    "pred_mean_deg": 1.245193,
+    "meas_mean_deg": 1.289731,
+    "ratio": 1.0358,
+    "ratio_ci95": [
+     1.0057,
+     1.0687
+    ],
+    "pos_ratio_median": 1.0587,
+    "pos_in_band": 0.688,
+    "weight_deg_mean": 0.3729
+   },
+   {
+    "tensor": "wq",
+    "op": "scale",
+    "a": 2,
+    "n_rec": 1,
+    "pred_mean_deg": 12.451129,
+    "meas_mean_deg": 16.951114,
+    "ratio": 1.3614,
+    "ratio_ci95": [
+     1.1067,
+     1.7074
+    ],
+    "pos_ratio_median": 1.5149,
+    "pos_in_band": 0.083,
+    "weight_deg_mean": 3.7096
+   },
+   {
+    "tensor": "wk",
+    "op": "noise",
+    "a": 0.01,
+    "n_rec": 1,
+    "pred_mean_deg": 0.059719,
+    "meas_mean_deg": 0.059725,
+    "ratio": 1.0001,
+    "ratio_ci95": [
+     0.9983,
+     1.0017
+    ],
+    "pos_ratio_median": 1.0002,
+    "pos_in_band": 1.0,
+    "weight_deg_mean": 0.0354
+   },
+   {
+    "tensor": "wk",
+    "op": "noise",
+    "a": 0.1,
+    "n_rec": 1,
+    "pred_mean_deg": 0.597917,
+    "meas_mean_deg": 0.598491,
+    "ratio": 1.001,
+    "ratio_ci95": [
+     0.9821,
+     1.0192
+    ],
+    "pos_ratio_median": 1.0024,
+    "pos_in_band": 0.958,
+    "weight_deg_mean": 0.3542
+   },
+   {
+    "tensor": "wk",
+    "op": "noise",
+    "a": 1,
+    "n_rec": 1,
+    "pred_mean_deg": 5.977776,
+    "meas_mean_deg": 6.487443,
+    "ratio": 1.0853,
+    "ratio_ci95": [
+     0.9381,
+     1.2816
+    ],
+    "pos_ratio_median": 1.055,
+    "pos_in_band": 0.104,
+    "weight_deg_mean": 3.5377
+   },
+   {
+    "tensor": "wk",
+    "op": "scale",
+    "a": 1.01,
+    "n_rec": 1,
+    "pred_mean_deg": 0.085337,
+    "meas_mean_deg": 0.085286,
+    "ratio": 0.9994,
+    "ratio_ci95": [
+     0.9965,
+     1.0021
+    ],
+    "pos_ratio_median": 0.9998,
+    "pos_in_band": 1.0,
+    "weight_deg_mean": 0.0356
+   },
+   {
+    "tensor": "wk",
+    "op": "scale",
+    "a": 1.1,
+    "n_rec": 1,
+    "pred_mean_deg": 0.852691,
+    "meas_mean_deg": 0.85199,
+    "ratio": 0.9992,
+    "ratio_ci95": [
+     0.9689,
+     1.0277
+    ],
+    "pos_ratio_median": 0.9993,
+    "pos_in_band": 0.812,
+    "weight_deg_mean": 0.3554
+   },
+   {
+    "tensor": "wk",
+    "op": "scale",
+    "a": 2,
+    "n_rec": 1,
+    "pred_mean_deg": 8.530643,
+    "meas_mean_deg": 10.407953,
+    "ratio": 1.2201,
+    "ratio_ci95": [
+     1.0175,
+     1.4821
+    ],
+    "pos_ratio_median": 1.0826,
+    "pos_in_band": 0.229,
+    "weight_deg_mean": 3.5375
+   },
+   {
+    "tensor": "wv",
+    "op": "noise",
+    "a": 0.01,
+    "n_rec": 1,
+    "pred_mean_deg": 0.226764,
+    "meas_mean_deg": 0.226499,
+    "ratio": 0.9988,
+    "ratio_ci95": [
+     0.9963,
+     1.0012
+    ],
+    "pos_ratio_median": 0.9993,
+    "pos_in_band": 1.0,
+    "weight_deg_mean": 0.0165
+   },
+   {
+    "tensor": "wv",
+    "op": "noise",
+    "a": 0.1,
+    "n_rec": 1,
+    "pred_mean_deg": 2.269126,
+    "meas_mean_deg": 2.251931,
+    "ratio": 0.9924,
+    "ratio_ci95": [
+     0.9685,
+     1.0156
+    ],
+    "pos_ratio_median": 0.9976,
+    "pos_in_band": 0.667,
+    "weight_deg_mean": 0.1649
+   },
+   {
+    "tensor": "wv",
+    "op": "noise",
+    "a": 1,
+    "n_rec": 1,
+    "pred_mean_deg": 22.690406,
+    "meas_mean_deg": 28.097363,
+    "ratio": 1.2383,
+    "ratio_ci95": [
+     1.0118,
+     1.5375
+    ],
+    "pos_ratio_median": 1.3465,
+    "pos_in_band": 0.125,
+    "weight_deg_mean": 1.6487
+   },
+   {
+    "tensor": "wv",
+    "op": "scale",
+    "a": 1.01,
+    "n_rec": 1,
+    "pred_mean_deg": 0.206385,
+    "meas_mean_deg": 0.206904,
+    "ratio": 1.0025,
+    "ratio_ci95": [
+     0.9998,
+     1.005
+    ],
+    "pos_ratio_median": 1.0031,
+    "pos_in_band": 1.0,
+    "weight_deg_mean": 0.0165
+   },
+   {
+    "tensor": "wv",
+    "op": "scale",
+    "a": 1.1,
+    "n_rec": 1,
+    "pred_mean_deg": 2.058537,
+    "meas_mean_deg": 2.119806,
+    "ratio": 1.0298,
+    "ratio_ci95": [
+     1.0046,
+     1.0544
+    ],
+    "pos_ratio_median": 1.0347,
+    "pos_in_band": 0.646,
+    "weight_deg_mean": 0.1651
+   },
+   {
+    "tensor": "wv",
+    "op": "scale",
+    "a": 2,
+    "n_rec": 1,
+    "pred_mean_deg": 20.582673,
+    "meas_mean_deg": 41.788122,
+    "ratio": 2.0303,
+    "ratio_ci95": [
+     1.656,
+     2.5308
+    ],
+    "pos_ratio_median": 2.2774,
+    "pos_in_band": 0.021,
+    "weight_deg_mean": 1.6495
+   },
+   {
+    "tensor": "wo",
+    "op": "noise",
+    "a": 0.01,
+    "n_rec": 1,
+    "pred_mean_deg": 0.101843,
+    "meas_mean_deg": 0.101819,
+    "ratio": 0.9998,
+    "ratio_ci95": [
+     0.9982,
+     1.0016
+    ],
+    "pos_ratio_median": 0.9999,
+    "pos_in_band": 1.0,
+    "weight_deg_mean": 0.0152
+   },
+   {
+    "tensor": "wo",
+    "op": "noise",
+    "a": 0.1,
+    "n_rec": 1,
+    "pred_mean_deg": 1.024202,
+    "meas_mean_deg": 1.023643,
+    "ratio": 0.9995,
+    "ratio_ci95": [
+     0.9839,
+     1.0173
+    ],
+    "pos_ratio_median": 0.9999,
+    "pos_in_band": 0.875,
+    "weight_deg_mean": 0.152
+   },
+   {
+    "tensor": "wo",
+    "op": "noise",
+    "a": 1,
+    "n_rec": 1,
+    "pred_mean_deg": 10.246896,
+    "meas_mean_deg": 11.584616,
+    "ratio": 1.1305,
+    "ratio_ci95": [
+     0.9724,
+     1.3414
+    ],
+    "pos_ratio_median": 1.1628,
+    "pos_in_band": 0.167,
+    "weight_deg_mean": 1.52
+   },
+   {
+    "tensor": "wo",
+    "op": "scale",
+    "a": 1.01,
+    "n_rec": 1,
+    "pred_mean_deg": 0.223374,
+    "meas_mean_deg": 0.223508,
+    "ratio": 1.0006,
+    "ratio_ci95": [
+     0.9973,
+     1.0037
+    ],
+    "pos_ratio_median": 1.0026,
+    "pos_in_band": 1.0,
+    "weight_deg_mean": 0.0152
+   },
+   {
+    "tensor": "wo",
+    "op": "scale",
+    "a": 1.1,
+    "n_rec": 1,
+    "pred_mean_deg": 2.220769,
+    "meas_mean_deg": 2.248942,
+    "ratio": 1.0127,
+    "ratio_ci95": [
+     0.9772,
+     1.0448
+    ],
+    "pos_ratio_median": 1.0235,
+    "pos_in_band": 0.604,
+    "weight_deg_mean": 0.1523
+   },
+   {
+    "tensor": "wo",
+    "op": "scale",
+    "a": 2,
+    "n_rec": 1,
+    "pred_mean_deg": 22.198391,
+    "meas_mean_deg": 37.892558,
+    "ratio": 1.707,
+    "ratio_ci95": [
+     1.4018,
+     2.1626
+    ],
+    "pos_ratio_median": 1.4866,
+    "pos_in_band": 0.083,
+    "weight_deg_mean": 1.5214
+   },
+   {
+    "tensor": "w1",
+    "op": "noise",
+    "a": 0.01,
+    "n_rec": 1,
+    "pred_mean_deg": 0.144964,
+    "meas_mean_deg": 0.144837,
+    "ratio": 0.9991,
+    "ratio_ci95": [
+     0.997,
+     1.0015
+    ],
+    "pos_ratio_median": 1.0015,
+    "pos_in_band": 1.0,
+    "weight_deg_mean": 0.0356
+   },
+   {
+    "tensor": "w1",
+    "op": "noise",
+    "a": 0.1,
+    "n_rec": 1,
+    "pred_mean_deg": 1.446977,
+    "meas_mean_deg": 1.437374,
+    "ratio": 0.9934,
+    "ratio_ci95": [
+     0.9715,
+     1.0165
+    ],
+    "pos_ratio_median": 1.0171,
+    "pos_in_band": 0.771,
+    "weight_deg_mean": 0.3558
+   },
+   {
+    "tensor": "w1",
+    "op": "noise",
+    "a": 1,
+    "n_rec": 1,
+    "pred_mean_deg": 14.47067,
+    "meas_mean_deg": 17.690278,
+    "ratio": 1.2225,
+    "ratio_ci95": [
+     1.0089,
+     1.4973
+    ],
+    "pos_ratio_median": 1.3838,
+    "pos_in_band": 0.208,
+    "weight_deg_mean": 3.5533
+   },
+   {
+    "tensor": "w1",
+    "op": "scale",
+    "a": 1.01,
+    "n_rec": 1,
+    "pred_mean_deg": 0.17331,
+    "meas_mean_deg": 0.173508,
+    "ratio": 1.0011,
+    "ratio_ci95": [
+     0.9996,
+     1.0028
+    ],
+    "pos_ratio_median": 1.0008,
+    "pos_in_band": 1.0,
+    "weight_deg_mean": 0.0356
+   },
+   {
+    "tensor": "w1",
+    "op": "scale",
+    "a": 1.1,
+    "n_rec": 1,
+    "pred_mean_deg": 1.735754,
+    "meas_mean_deg": 1.757058,
+    "ratio": 1.0123,
+    "ratio_ci95": [
+     0.9968,
+     1.029
+    ],
+    "pos_ratio_median": 1.0165,
+    "pos_in_band": 0.792,
+    "weight_deg_mean": 0.3556
+   },
+   {
+    "tensor": "w1",
+    "op": "scale",
+    "a": 2,
+    "n_rec": 1,
+    "pred_mean_deg": 17.351876,
+    "meas_mean_deg": 22.345819,
+    "ratio": 1.2878,
+    "ratio_ci95": [
+     1.1155,
+     1.5007
+    ],
+    "pos_ratio_median": 1.5369,
+    "pos_in_band": 0.146,
+    "weight_deg_mean": 3.5387
+   },
+   {
+    "tensor": "w2",
+    "op": "noise",
+    "a": 0.01,
+    "n_rec": 1,
+    "pred_mean_deg": 0.172061,
+    "meas_mean_deg": 0.172245,
+    "ratio": 1.0011,
+    "ratio_ci95": [
+     0.9995,
+     1.0027
+    ],
+    "pos_ratio_median": 1.0015,
+    "pos_in_band": 1.0,
+    "weight_deg_mean": 0.0304
+   },
+   {
+    "tensor": "w2",
+    "op": "noise",
+    "a": 0.1,
+    "n_rec": 1,
+    "pred_mean_deg": 1.715792,
+    "meas_mean_deg": 1.734337,
+    "ratio": 1.0108,
+    "ratio_ci95": [
+     0.9952,
+     1.0265
+    ],
+    "pos_ratio_median": 1.0138,
+    "pos_in_band": 0.854,
+    "weight_deg_mean": 0.3038
+   },
+   {
+    "tensor": "w2",
+    "op": "noise",
+    "a": 1,
+    "n_rec": 1,
+    "pred_mean_deg": 17.165271,
+    "meas_mean_deg": 20.958099,
+    "ratio": 1.221,
+    "ratio_ci95": [
+     1.0638,
+     1.3996
+    ],
+    "pos_ratio_median": 1.2224,
+    "pos_in_band": 0.083,
+    "weight_deg_mean": 3.0347
+   },
+   {
+    "tensor": "w2",
+    "op": "scale",
+    "a": 1.01,
+    "n_rec": 1,
+    "pred_mean_deg": 0.312767,
+    "meas_mean_deg": 0.311843,
+    "ratio": 0.997,
+    "ratio_ci95": [
+     0.9933,
+     1.0011
+    ],
+    "pos_ratio_median": 0.9975,
+    "pos_in_band": 1.0,
+    "weight_deg_mean": 0.0304
+   },
+   {
+    "tensor": "w2",
+    "op": "scale",
+    "a": 1.1,
+    "n_rec": 1,
+    "pred_mean_deg": 3.117584,
+    "meas_mean_deg": 3.054518,
+    "ratio": 0.9798,
+    "ratio_ci95": [
+     0.9452,
+     1.0208
+    ],
+    "pos_ratio_median": 0.9885,
+    "pos_in_band": 0.521,
+    "weight_deg_mean": 0.3037
+   },
+   {
+    "tensor": "w2",
+    "op": "scale",
+    "a": 2,
+    "n_rec": 1,
+    "pred_mean_deg": 31.168128,
+    "meas_mean_deg": 33.677422,
+    "ratio": 1.0805,
+    "ratio_ci95": [
+     0.8851,
+     1.3367
+    ],
+    "pos_ratio_median": 1.2828,
+    "pos_in_band": 0.083,
+    "weight_deg_mean": 3.0264
+   },
+   {
+    "tensor": "w3",
+    "op": "noise",
+    "a": 0.01,
+    "n_rec": 1,
+    "pred_mean_deg": 0.112138,
+    "meas_mean_deg": 0.11203,
+    "ratio": 0.999,
+    "ratio_ci95": [
+     0.9982,
+     0.9999
+    ],
+    "pos_ratio_median": 0.9997,
+    "pos_in_band": 1.0,
+    "weight_deg_mean": 0.03
+   },
+   {
+    "tensor": "w3",
+    "op": "noise",
+    "a": 0.1,
+    "n_rec": 1,
+    "pred_mean_deg": 1.123813,
+    "meas_mean_deg": 1.113981,
+    "ratio": 0.9913,
+    "ratio_ci95": [
+     0.9832,
+     0.9996
+    ],
+    "pos_ratio_median": 0.997,
+    "pos_in_band": 0.958,
+    "weight_deg_mean": 0.2998
+   },
+   {
+    "tensor": "w3",
+    "op": "noise",
+    "a": 1,
+    "n_rec": 1,
+    "pred_mean_deg": 11.240359,
+    "meas_mean_deg": 11.391515,
+    "ratio": 1.0134,
+    "ratio_ci95": [
+     0.9161,
+     1.1248
+    ],
+    "pos_ratio_median": 0.974,
+    "pos_in_band": 0.25,
+    "weight_deg_mean": 2.9953
+   },
+   {
+    "tensor": "w3",
+    "op": "scale",
+    "a": 1.01,
+    "n_rec": 1,
+    "pred_mean_deg": 0.176113,
+    "meas_mean_deg": 0.175866,
+    "ratio": 0.9986,
+    "ratio_ci95": [
+     0.9969,
+     1.0003
+    ],
+    "pos_ratio_median": 0.9993,
+    "pos_in_band": 1.0,
+    "weight_deg_mean": 0.03
+   },
+   {
+    "tensor": "w3",
+    "op": "scale",
+    "a": 1.1,
+    "n_rec": 1,
+    "pred_mean_deg": 1.760127,
+    "meas_mean_deg": 1.736509,
+    "ratio": 0.9866,
+    "ratio_ci95": [
+     0.9698,
+     1.0054
+    ],
+    "pos_ratio_median": 0.9887,
+    "pos_in_band": 0.792,
+    "weight_deg_mean": 0.2997
+   },
+   {
+    "tensor": "w3",
+    "op": "scale",
+    "a": 2,
+    "n_rec": 1,
+    "pred_mean_deg": 17.608662,
+    "meas_mean_deg": 16.95059,
+    "ratio": 0.9626,
+    "ratio_ci95": [
+     0.823,
+     1.1599
+    ],
+    "pos_ratio_median": 0.9694,
+    "pos_in_band": 0.208,
+    "weight_deg_mean": 2.9872
+   }
+  ],
+  "test_p_for_BH": 0.703,
+  "runtime_s": 101
+ }
+}
