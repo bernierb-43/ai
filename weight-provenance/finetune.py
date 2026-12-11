@@ -12,6 +12,12 @@ the angle of the whole model and the median angle over blocks. With --save, each
 so the clocks can be read on it.
 
   python finetune.py [--path gpt2.safetensors] [--marks 1,10,100] [--out records/analysis/finetune_angles.json] [--save DIR]
+                     [--method full|lora_attn|lora_mlp|last2|no_embed]
+
+--method (plan E1, partial fine-tunes; default full = the recipe above, unchanged). last2 trains blocks 10 and 11 only,
+no_embed everything but wte and wpe (both with the recipe's AdamW 3e-5). lora_attn / lora_mlp keep the base frozen and
+train rank-8 adapters (A ~ N(0, 0.02) seeded, B = 0, alpha = rank so scale 1, AdamW lr 1e-3) on attention q and v
+(c_attn columns 0:768 and 1536:2304) or on the MLP (c_fc and mlp.c_proj). A checkpoint is always the merged full weights.
 """
 import argparse, collections, json, os, sys, time
 import numpy as np
@@ -26,6 +32,57 @@ import cloud_open as co          # noqa: E402
 
 REPO = 'openai-community/gpt2'
 LR, BATCH, BLOCK, SEED = 3e-5, 8, 64, 5
+METHODS = ('full', 'lora_attn', 'lora_mlp', 'last2', 'no_embed')
+LORA_LR, RANK = 1e-3, 8
+
+
+class LoRAGPT2(co.GPT2):
+    """cloud_open.GPT2 with the base frozen; w(name) returns W0 + A @ B (scale alpha/rank = 1) for the adapted tensors."""
+
+    def __init__(self, weights, method, rank=RANK, seed=SEED):
+        super().__init__(weights)
+        for p in self.p.values():
+            p.requires_grad_(False)
+        g = torch.Generator().manual_seed(seed)
+        self.a, self.b, self.cols = torch.nn.ParameterDict(), torch.nn.ParameterDict(), {}
+        for k, v in weights.items():
+            if not k.endswith('.weight') or '.ln_' in k:
+                continue
+            if method == 'lora_attn' and k.endswith('attn.c_attn.weight'):
+                self.cols[k.replace('.', '_')] = ((0, 768), (1536, 2304))
+            elif method == 'lora_mlp' and (k.endswith('mlp.c_fc.weight') or k.endswith('mlp.c_proj.weight')):
+                self.cols[k.replace('.', '_')] = ((0, v.shape[1]),)
+            else:
+                continue
+            n = k.replace('.', '_')
+            self.a[n] = torch.nn.Parameter(torch.randn(len(self.cols[n]), v.shape[0], rank, generator=g) * 0.02)
+            self.b[n] = torch.nn.Parameter(torch.zeros(len(self.cols[n]), rank, v.shape[1] if method == 'lora_mlp' else 768))
+
+    def w(self, name):
+        n, W = name.replace('.', '_'), self.p[name.replace('.', '_')]
+        if n not in self.cols:
+            return W
+        d = torch.zeros_like(W)
+        for i, (c0, c1) in enumerate(self.cols[n]):
+            d = d + torch.nn.functional.pad(self.a[n][i] @ self.b[n][i], (c0, W.shape[1] - c1))
+        return W + d
+
+
+def build(W, method):
+    """(model, trainable parameters, learning rate) for a method."""
+    if method in ('lora_attn', 'lora_mlp'):
+        m = LoRAGPT2(W, method)
+        return m, [p for p in list(m.a.values()) + list(m.b.values())], LORA_LR
+    m = co.GPT2(W)
+    if method == 'last2':
+        keep = lambda k: k.startswith(('h_10_', 'h_11_'))
+    elif method == 'no_embed':
+        keep = lambda k: k not in ('wte_weight', 'wpe_weight')
+    else:
+        keep = lambda k: True
+    for k, p in m.p.items():
+        p.requires_grad_(keep(k))
+    return m, [p for p in m.parameters() if p.requires_grad], LR
 
 
 def start_weights(path=None, cache='/tmp/wp_finetune', log=print):
@@ -40,20 +97,22 @@ def arrays(model, names):
     return collections.OrderedDict((k, model.w(k).detach().numpy().copy()) for k in names)
 
 
-def run(path=None, marks=(1, 10, 100), save=None, threads=None, log=print):
+def run(path=None, marks=(1, 10, 100), save=None, threads=None, log=print, method='full'):
     if threads:
         torch.set_num_threads(threads)
     text = json.load(open(os.path.join(HERE, 'finetune_text_tokens.json')))
     ids = torch.as_tensor(text['ids'])
     W, info, cfg = start_weights(path, log=log)
     names = list(W)
-    model = co.GPT2(W)
+    model, params, lr = build(W, method)
     A = wp.Loaded.from_arrays(arrays(model, names), label=REPO, config=cfg)
     out = dict(src='internal', model=REPO, sha=info.get('sha') or '', text_files=text['files'], text_tokens=len(ids),
-               recipe=dict(optimiser='AdamW', lr=LR, weight_decay=0.0, batch=BATCH, block=BLOCK, seed=SEED),
+               recipe=dict(optimiser='AdamW', lr=lr, weight_decay=0.0, batch=BATCH, block=BLOCK, seed=SEED),
                torch=torch.__version__, weights=int(sum(v.numel() for v in W.values())), steps={})
+    if method != 'full':
+        out.update(method=method, trainable=int(sum(p.numel() for p in params)))
     # the loop below is cloud_open.run_open's first pass, line for line
-    opt = torch.optim.AdamW(model.parameters(), lr=LR, weight_decay=0.0)
+    opt = torch.optim.AdamW(params, lr=lr, weight_decay=0.0)
     g = torch.Generator().manual_seed(SEED)
     t0 = time.time()
     for step in range(1, max(marks) + 1):
@@ -73,7 +132,7 @@ def run(path=None, marks=(1, 10, 100), save=None, threads=None, log=print):
                 % (step, r['loss'], r['deg_all'], r['deg_blocks_med'], r['relative_change'], time.time() - t0))
             if save:
                 os.makedirs(save, exist_ok=True)
-                wp.save_safetensors(os.path.join(save, 'gpt2-licences-step%d.safetensors' % step), now, metadata=dict(src='internal', steps=str(step)))
+                wp.save_safetensors(os.path.join(save, ('gpt2-licences-step%d.safetensors' if method == 'full' else 'gpt2-licences-' + method + '-step%d.safetensors') % step), now, metadata=dict(src='internal', steps=str(step)))
     return out
 
 
@@ -84,9 +143,10 @@ def main(argv=None):
     ap.add_argument('--out', default='records/analysis/finetune_angles.json')
     ap.add_argument('--save')
     ap.add_argument('--threads', type=int)
+    ap.add_argument('--method', default='full', choices=METHODS)
     a = ap.parse_args(argv)
     log = lambda *x: print(time.strftime('%H:%M:%S'), *x, flush=True)
-    out = run(a.path, tuple(int(s) for s in a.marks.split(',')), a.save, a.threads, log)
+    out = run(a.path, tuple(int(s) for s in a.marks.split(',')), a.save, a.threads, log, a.method)
     os.makedirs(os.path.dirname(a.out) or '.', exist_ok=True)
     json.dump(out, open(a.out, 'w'), indent=1)
     return 0
