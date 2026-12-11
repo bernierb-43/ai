@@ -1,0 +1,308 @@
+{
+ "src": "internal",
+ "note": "B3; proxy for pairwise weight angle: sqrt(wi^2+wj^2+R^2) (primary), wi+wj+R (sensitivity); see tests/B3.md",
+ "perms": 5000,
+ "boot": 1000,
+ "subsets": {
+  "all kept (5 families)": {
+   "families": {
+    "dialogpt": 11,
+    "distilgpt2": 10,
+    "gpt2-large": 6,
+    "gpt2-medium": 7,
+    "openai-gpt2": 121
+   },
+   "readouts": {
+    "A_level": {
+     "overlap": {
+      "g_window_deg": [
+       24.07,
+       90.27
+      ],
+      "n_same_in_window": 1428,
+      "n_diff_in_window": 3144,
+      "same_closer_prob_in_window": 0.2688
+     },
+     "partial_r": 0.3138,
+     "perm_p": 0.0002,
+     "ci95": [
+      0.1931,
+      0.4475
+     ],
+     "unadjusted_r": 0.0597,
+     "partial_r_upper_bound_proxy": 0.3347,
+     "corr_same_vs_proxy": -0.7563,
+     "n_models": 155,
+     "n_pairs": 11935,
+     "n_same_pairs": 7396
+    },
+    "A_bounce": {
+     "overlap": {
+      "g_window_deg": [
+       24.07,
+       90.27
+      ],
+      "n_same_in_window": 1428,
+      "n_diff_in_window": 3144,
+      "same_closer_prob_in_window": 0.3123
+     },
+     "partial_r": 0.2957,
+     "perm_p": 0.0002,
+     "ci95": [
+      0.1908,
+      0.3953
+     ],
+     "unadjusted_r": -0.0355,
+     "partial_r_upper_bound_proxy": 0.3041,
+     "corr_same_vs_proxy": -0.7563,
+     "n_models": 155,
+     "n_pairs": 11935,
+     "n_same_pairs": 7396
+    },
+    "B_rare_k8": {
+     "overlap": {
+      "g_window_deg": [
+       24.07,
+       90.27
+      ],
+      "n_same_in_window": 1428,
+      "n_diff_in_window": 3144,
+      "same_closer_prob_in_window": 0.2846
+     },
+     "partial_r": 0.2941,
+     "perm_p": 0.0002,
+     "ci95": [
+      0.1715,
+      0.4272
+     ],
+     "unadjusted_r": 0.0586,
+     "partial_r_upper_bound_proxy": 0.3128,
+     "corr_same_vs_proxy": -0.7563,
+     "n_models": 155,
+     "n_pairs": 11935,
+     "n_same_pairs": 7396
+    },
+    "B_common_k8": {
+     "overlap": {
+      "g_window_deg": [
+       24.07,
+       90.27
+      ],
+      "n_same_in_window": 1428,
+      "n_diff_in_window": 3144,
+      "same_closer_prob_in_window": 0.2714
+     },
+     "partial_r": 0.3087,
+     "perm_p": 0.0002,
+     "ci95": [
+      0.1876,
+      0.4423
+     ],
+     "unadjusted_r": 0.0533,
+     "partial_r_upper_bound_proxy": 0.3296,
+     "corr_same_vs_proxy": -0.7563,
+     "n_models": 155,
+     "n_pairs": 11935,
+     "n_same_pairs": 7396
+    },
+    "C": {
+     "overlap": {
+      "g_window_deg": [
+       24.07,
+       90.27
+      ],
+      "n_same_in_window": 1428,
+      "n_diff_in_window": 3144,
+      "same_closer_prob_in_window": 0.4909
+     },
+     "partial_r": 0.1191,
+     "perm_p": 0.07558,
+     "ci95": [
+      0.0177,
+      0.2309
+     ],
+     "unadjusted_r": -0.0449,
+     "partial_r_upper_bound_proxy": 0.1366,
+     "corr_same_vs_proxy": -0.7563,
+     "n_models": 155,
+     "n_pairs": 11935,
+     "n_same_pairs": 7396
+    },
+    "D_f600": {
+     "overlap": {
+      "g_window_deg": [
+       24.07,
+       90.27
+      ],
+      "n_same_in_window": 1428,
+      "n_diff_in_window": 3144,
+      "same_closer_prob_in_window": 0.2646
+     },
+     "partial_r": 0.3088,
+     "perm_p": 0.0002,
+     "ci95": [
+      0.1972,
+      0.4339
+     ],
+     "unadjusted_r": 0.0541,
+     "partial_r_upper_bound_proxy": 0.3294,
+     "corr_same_vs_proxy": -0.7563,
+     "n_models": 155,
+     "n_pairs": 11935,
+     "n_same_pairs": 7396
+    },
+    "_min_p_x6": 0.0012
+   }
+  },
+  "without GPT-2 small": {
+   "families": {
+    "dialogpt": 11,
+    "distilgpt2": 10,
+    "gpt2-large": 6,
+    "gpt2-medium": 7
+   },
+   "readouts": {
+    "A_level": {
+     "overlap": {
+      "g_window_deg": [
+       89.95,
+       52.38
+      ],
+      "n_same_in_window": 0,
+      "n_diff_in_window": 0,
+      "same_closer_prob_in_window": null
+     },
+     "partial_r": 0.2479,
+     "perm_p": 0.0096,
+     "ci95": [
+      -0.0697,
+      0.4754
+     ],
+     "unadjusted_r": -0.1643,
+     "partial_r_upper_bound_proxy": 0.2742,
+     "corr_same_vs_proxy": -0.7423,
+     "n_models": 34,
+     "n_pairs": 561,
+     "n_same_pairs": 136
+    },
+    "A_bounce": {
+     "overlap": {
+      "g_window_deg": [
+       89.95,
+       52.38
+      ],
+      "n_same_in_window": 0,
+      "n_diff_in_window": 0,
+      "same_closer_prob_in_window": null
+     },
+     "partial_r": -0.092,
+     "perm_p": 0.10638,
+     "ci95": [
+      -0.35,
+      0.1185
+     ],
+     "unadjusted_r": -0.2181,
+     "partial_r_upper_bound_proxy": -0.0982,
+     "corr_same_vs_proxy": -0.7423,
+     "n_models": 34,
+     "n_pairs": 561,
+     "n_same_pairs": 136
+    },
+    "B_rare_k8": {
+     "overlap": {
+      "g_window_deg": [
+       89.95,
+       52.38
+      ],
+      "n_same_in_window": 0,
+      "n_diff_in_window": 0,
+      "same_closer_prob_in_window": null
+     },
+     "partial_r": 0.2552,
+     "perm_p": 0.0086,
+     "ci95": [
+      -0.0379,
+      0.4547
+     ],
+     "unadjusted_r": -0.169,
+     "partial_r_upper_bound_proxy": 0.2721,
+     "corr_same_vs_proxy": -0.7423,
+     "n_models": 34,
+     "n_pairs": 561,
+     "n_same_pairs": 136
+    },
+    "B_common_k8": {
+     "overlap": {
+      "g_window_deg": [
+       89.95,
+       52.38
+      ],
+      "n_same_in_window": 0,
+      "n_diff_in_window": 0,
+      "same_closer_prob_in_window": null
+     },
+     "partial_r": 0.2581,
+     "perm_p": 0.0078,
+     "ci95": [
+      -0.0383,
+      0.4754
+     ],
+     "unadjusted_r": -0.1623,
+     "partial_r_upper_bound_proxy": 0.2927,
+     "corr_same_vs_proxy": -0.7423,
+     "n_models": 34,
+     "n_pairs": 561,
+     "n_same_pairs": 136
+    },
+    "C": {
+     "overlap": {
+      "g_window_deg": [
+       89.95,
+       52.38
+      ],
+      "n_same_in_window": 0,
+      "n_diff_in_window": 0,
+      "same_closer_prob_in_window": null
+     },
+     "partial_r": -0.1195,
+     "perm_p": 0.19756,
+     "ci95": [
+      -0.2859,
+      0.078
+     ],
+     "unadjusted_r": -0.1692,
+     "partial_r_upper_bound_proxy": -0.124,
+     "corr_same_vs_proxy": -0.7423,
+     "n_models": 34,
+     "n_pairs": 561,
+     "n_same_pairs": 136
+    },
+    "D_f600": {
+     "overlap": {
+      "g_window_deg": [
+       89.95,
+       52.38
+      ],
+      "n_same_in_window": 0,
+      "n_diff_in_window": 0,
+      "same_closer_prob_in_window": null
+     },
+     "partial_r": 0.0902,
+     "perm_p": 0.35373,
+     "ci95": [
+      -0.2023,
+      0.3349
+     ],
+     "unadjusted_r": -0.2051,
+     "partial_r_upper_bound_proxy": 0.1544,
+     "corr_same_vs_proxy": -0.7423,
+     "n_models": 34,
+     "n_pairs": 561,
+     "n_same_pairs": 136
+    },
+    "_min_p_x6": 0.0468
+   }
+  }
+ },
+ "test_p_for_BH": 0.0012
+}
