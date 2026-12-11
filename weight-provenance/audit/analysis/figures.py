@@ -40,7 +40,7 @@ def fig_b3(B3, B11):
         ax.errorbar(r, ys + o, xerr=[r - ci[:, 0], ci[:, 1] - r], fmt='o', color=c, capsize=3, label=lab)
     ax.axvline(0, color='k', lw=1); ax.set_yticks(ys); ax.set_yticklabels(LAB); ax.invert_yaxis()
     ax.set_xlabel('partial Spearman r (answer distance vs same family | weight angle); negative = ancestry')
-    ax.set_title('B3 and B11: same-family effect at controlled weight angle (95% bootstrap CI)'); ax.legend(fontsize=8, loc='lower right')
+    ax.set_title('B3 and B11: same-family effect at controlled weight angle (95% bootstrap CI)'); ax.legend(fontsize=8, loc='upper center', bbox_to_anchor=(0.5, -0.14), ncol=2, frameon=False)
     save(fig, 'B3_B11_partial_r.png', 'records/audit/B3.json, B11.json')
 
 
@@ -49,7 +49,7 @@ def fig_b4(B4):
     pt = np.array([B4['readouts'][k]['w50_point'] for k in ks]); ci = np.array([B4['readouts'][k]['ci95_all'] for k in ks])
     ax.errorbar(pt, ys, xerr=[pt - ci[:, 0], ci[:, 1] - pt], fmt='o', color=C1, capsize=3)
     ax.set_xscale('log'); ax.set_yticks(ys); ax.set_yticklabels(ks); ax.invert_yaxis()
-    ax.set_xlabel('w50: weight angle to GPT-2 at which the readout reaches half its range (degrees, log axis)')
+    ax.set_xlabel('w50: weight angle to the root at which half the above-chance family signal is gone (degrees, log axis)')
     ax.set_title('B4: w50 per readout, point and 95% bootstrap interval'); save(fig, 'B4_w50.png', 'records/audit/B4.json')
 
 
@@ -120,23 +120,27 @@ def fig_bh(tests):
 
 
 def fig_e1(E):
-    """Schema assumed: {'clocks': {clock: {method: {'points': [{'label', 'weight_deg', 'clock_deg'}], 'degrees_per_degree': x, 'dpd_ci95': [lo, hi]}}}}"""
-    clocks = E['clocks']; meths = sorted({m for c in clocks.values() for m in c}); cols = dict(zip(meths, plt.cm.tab10(np.arange(len(meths)))))
-    fig, axs = plt.subplots(1, len(clocks), figsize=(5 * len(clocks), 5), squeeze=False)
-    for ax, (cn, ms) in zip(axs[0], clocks.items()):
-        for m, d in ms.items():
-            pts = d['points']; ax.scatter([p['weight_deg'] for p in pts], [p['clock_deg'] for p in pts], color=cols[m], label=m, s=22)
-            for p in pts: ax.annotate(p['label'], (p['weight_deg'], p['clock_deg']), fontsize=6, xytext=(2, 2), textcoords='offset points')
-        ax.set_xlabel('weight angle (degrees)'); ax.set_ylabel('clock angle (degrees)'); ax.set_title(cn); ax.legend(fontsize=7)
-    save(fig, 'E1_clock_vs_weight.png', 'records/e1/e1_summary.json')
-    fig, ax = plt.subplots(figsize=(9, 5)); k = 0; ticks = []
-    for cn, ms in clocks.items():
-        for m, d in ms.items():
-            v = d.get('degrees_per_degree'); ci = d.get('dpd_ci95')
-            if v is None: continue
-            ax.errorbar([k], [v], yerr=err(ci, v) if ci else None, fmt='o', color=cols[m], capsize=3); ticks.append((k, '%s\n%s' % (cn, m))); k += 1
-    ax.set_xticks([t[0] for t in ticks]); ax.set_xticklabels([t[1] for t in ticks], fontsize=7); ax.set_ylabel('degrees of clock angle per degree of weight angle')
-    ax.set_title('E1: degrees per degree by method (hub-model clocks)'); save(fig, 'E1_degrees_per_degree.png', 'records/e1/e1_summary.json')
+    """E1 partial fine-tunes (hub-style clocks on GPT-2 small checkpoints): clock angle against whole-model weight angle,
+    and degrees per degree against step, one panel per main readout. Single run per cell: no CIs exist."""
+    ks = ['A_level', 'B_rare_k8', 'C', 'D_f600']; ls = ['A level', 'B rare 8', 'C', 'D 600']
+    M = E['methods']; meths = list(M); cols = dict(zip(meths, plt.cm.tab10(np.arange(len(meths)))))
+    steps = lambda m: sorted((k for k in M[m] if k.isdigit()), key=int)
+    for name, xkey, ylab, logy in (('E1_clock_vs_weight.png', 'deg_all', 'clock angle to GPT-2 (degrees)', False),
+                                   ('E1_degrees_per_degree.png', 'step', 'degrees of answer per degree of weight', True)):
+        fig, axs = plt.subplots(1, len(ks), figsize=(5 * len(ks), 4.8), sharey=True)
+        for ax, k, l in zip(axs, ks, ls):
+            for m in meths:
+                st = steps(m); x = [M[m][s]['deg_all'] if xkey == 'deg_all' else int(s) for s in st]
+                y = [M[m][s]['clock_deg'][k] if xkey == 'deg_all' else M[m][s]['deg_per_deg'][k] for s in st]
+                ax.plot(x, y, 'o-', color=cols[m], label=m, ms=4)
+                if xkey == 'deg_all':
+                    for xi, yi, s in zip(x, y, st): ax.annotate(s, (xi, yi), fontsize=6, xytext=(2, 2), textcoords='offset points')
+            ax.set_xscale('log'); ax.set_title(l)
+            if logy: ax.set_yscale('log')
+            ax.set_xlabel('whole-model weight angle to GPT-2 (degrees, log axis)' if xkey == 'deg_all' else 'training step (log axis)')
+        axs[0].set_ylabel(ylab); axs[0].legend(fontsize=8)
+        fig.suptitle('E1: five ways to fine-tune GPT-2 small on the licence text (hub-style clocks, one run per cell, no CI; step labels at points)' if xkey == 'deg_all' else 'E1: degrees per degree by method and step (one run per cell, no CI)', fontsize=10)
+        save(fig, name, 'records/e1/e1_summary.json')
 
 
 def main():

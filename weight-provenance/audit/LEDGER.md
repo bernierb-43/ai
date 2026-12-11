@@ -19,7 +19,7 @@ Seeded 10 December 2026 by Brigid Bernier and Claude (Anthropic) from the queue,
 | A7 | Gap-rule signature collapsed for 137 of 169 models because the rule cannot express "drawn to the last answer"; extend the rule or record it as a leftover strategy | report | 2 | S | director | rejected | recorded as a strategy that does not fit these models (REPORT "What did not work" 4): the rule cannot express "drawn to the last answer"; extending it is new modelling, not a fix |
 | A8 | Tune/report split by family leaves 24 models on the report side; decide on a better split or report its power | report | 2 | S | | open | |
 | A9 | Mac 0.3013° against runner 0.3017° for the same weights: name the runner as the reference ruler in the report and README | report | 3 | H | sonnet-scientist | fixed | efe0702 (torch also differs: 2.11.0 vs 2.15.0+cpu) |
-| A10 | E1 partial fine-tunes (plan E1); headline readouts clock C and the bounce | queue | 1 | S | sonnet-engineer | assigned | records/e1/ |
+| A10 | E1 partial fine-tunes (plan E1); headline readouts clock C and the bounce | queue | 1 | S | sonnet-engineer | found | c2e806b, dff235a: all clocks move under all five methods; clock ratios differ by method (C/A 1.18 full to 4.85 last 2 blocks at 100 steps); one run per cell, no noise floor, losses unmatched |
 | A11 | E2 fire-text dose (plan E2): US federal public-domain records only, every source logged; two crossed factors | queue | 2 | S | | open | |
 | A12 | Closure-dose figure from `followup.json`: hit rate against weight angle per clock, fitted curves, per-bin chance | queue | 2 | S | | open | |
 | A13 | GPT-2 XL family (10 models) died out of memory: one model per job, or read the three specimen matrices by range | queue | 3 | S | | open | |
@@ -67,3 +67,6 @@ A10, A11 and A13 to A20 are deferred (not rejected) to keep the audit to two wav
 - Wave 5 (10 Dec, after the PR draft): Brigid asked for the next steps. A10 (E1) assigned with director decisions (marks not matched loss; LoRA lr 1e-3; hub adapters skipped); B11 pairwise specimen angles and result figures assigned; A7 closed as a recorded strategy.
 - Plan: B11 replaces B3's proxy if the specimen ruler validates against whole-model angles.
 - Next: review E1 and B11, rerun figures, report section.
+- Wave 5 done: E1 run (about 3 h wall, memory stalls); B11 validates and finds no ancestry signal at real pairwise angles; figures for B3-B6, B11, E1 checked by eye; director fixed the E1 figure code, a legend and the w50 label.
+- Plan: the method-readable clock ratio from E1 is a hypothesis; it needs twin seeds and matched loss before any claim.
+- Next: ask Brigid before pushing the new commits.

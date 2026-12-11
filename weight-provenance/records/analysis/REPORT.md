@@ -245,6 +245,35 @@ B3's p is the smallest of six readout p-values times 6; B4's is the A bounce aga
 bootstrap floor (a test of an identity that is exact to first order, so the interval carries the result). B6's records
 are not independent, so its intervals are narrow.
 
+## Partial fine-tunes (E1) and pairwise weight angles (B11)
+
+**E1** (`records/e1/e1_summary.json`; figures `records/audit/figs/E1_*.png`). GPT-2 small on the licence text, five
+ways, clocks read at 1, 10, 100 and 300 steps; one run per cell, so there are no intervals. Losses were recorded, not
+matched; the LoRA runs (learning rate 1e-3) end with a higher batch loss at 300 steps than at 100. The full method
+reproduces the original licence closure row (step 100: A 27.53° against 27.44°).
+
+| Method | Weights at 100 steps | A level | C | D 600 | C / A | D / A |
+|---|---|---|---|---|---|---|
+| full | 0.301° | 27.5° | 32.4° | 26.6° | 1.18 | 0.97 |
+| LoRA, attention q, v | 0.397° | 16.1° | 25.6° | 5.4° | 1.59 | 0.33 |
+| LoRA, MLP | 0.535° | 12.7° | 40.0° | 9.5° | 3.15 | 0.75 |
+| last 2 blocks | 0.134° | 3.0° | 14.4° | 2.4° | 4.85 | 0.81 |
+| all but the token and position tables | 0.155° | 13.5° | 31.0° | 7.7° | 2.30 | 0.57 |
+
+- Every clock moved under every method, so none became high-closure, as the plan predicted.
+- The methods differ in which clock moves most per degree of weight: the full fine-tune moves A, C and D about
+  equally; training only the last two blocks moves C about five times as much as A. The ratio of clocks may make the
+  training method readable. That is a hypothesis from one run per cell, without a noise floor (no twin seed was
+  read) and with unmatched losses, not a result.
+
+**B11** (`audit/tests/B11.md`, `records/audit/B11.json`). Pairwise weight angles from the three stored specimen
+matrices track the whole-model angle to GPT-2 (Spearman 0.969, 95% 0.940 to 0.987, 138 models). With them as the
+control in place of the B3 proxy, partial r runs from +0.02 (C) to +0.23 (A bounce) over 128 twelve-layer models: no
+readout shows an ancestry signal. At matched pairwise weight angle, same-family pairs are not closer in their answers
+(every interval includes 0). The "different family" arm is DialoGPT, which was itself trained from GPT-2's weights, so
+this compares siblings with cousins, not related with unrelated models. BH over five tests (B3, B4, B5, B6, B11):
+all pass, adjusted p 0.0013 to 0.0105.
+
 ## What did not work
 
 1. **No high-closure clock.** None of A, B, C, D separates families beyond chance by family score.
@@ -303,3 +332,4 @@ Rebuild: `python score_clocks.py && python groups.py && python cloud_checks.py -
 | 10 Dec 2026 | Counts in "What was run" confirmed (208, 193, 166, 27, 15, 20 twins); the 197 files in `records/clocks` explained | Checked against `manifests/sample_v1.json` and `records/parts/clocks-*.csv`; 197 = 169 + 27 + `clock_c_gpt2_full.npz` | B2 |
 | 10 Dec 2026 | Section "Audit tests (December 2026)": B3 to B6 with uncertainty, BH table, B6 teacher-forced caveat | Summarise the audit tests; no headline changed | B3-B6 |
 | 10 Dec 2026 | Clock C: "agree to 0.018°" replaced by the full-vs-stored spread (median 0.003°, 9 of 190 above 0.1°, max 1.08°) | 0.018° was the largest float16 error (`c_f16_max`), not the full-vs-stored gap | B9 |
+| 10 Dec 2026 | Section "Partial fine-tunes (E1) and pairwise weight angles (B11)" | E1 run on the Mac (five methods, 20 checkpoints); B11 replaces the B3 proxy with specimen angles; no headline changed | A10, B11 |
