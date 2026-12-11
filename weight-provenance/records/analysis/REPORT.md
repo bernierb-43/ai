@@ -250,8 +250,9 @@ are not independent, so its intervals are narrow.
 1. **No high-closure clock.** None of A, B, C, D separates families beyond chance by family score.
 2. **Rare tokens by shortest table rows.** In GPT-2 the shortest rows are the commonest words. Rare tokens were
    instead chosen by direction: rows pointing the way the 13 never-used byte tokens do (`make_probes.py`).
-3. **Clock C's 99% subset saves nothing.** It keeps 49,242 of 50,257 tokens. Full and stored angles agree to 0.018°;
-   float16 rounding is about 0.013°.
+3. **Clock C's 99% subset saves nothing.** It keeps 49,242 of 50,257 tokens. Full and stored angles agree to 0.003° at the
+   median, but 9 of 190 models differ by more than 0.1° (at most 1.08°); float16 rounding is 0.013° at the median,
+   0.018° at most (`records/parts/clocks-*.csv`).
 4. **Gap-rule signature.** These models are drawn towards their last answer, which the rule cannot express, so the
    fit switches every push off.
 5. **Part 3 on plain GPT-2.** It has no chat template and the failure is silent (zero replies saved). It needs
@@ -301,3 +302,4 @@ Rebuild: `python score_clocks.py && python groups.py && python cloud_checks.py -
 | 10 Dec 2026 | "3,570 draws" replaced by 2,376 scored and 1,190 raw draws in 119 cells | Sums of `n` and `n_raw` in `cloud_part3/summary.json` (3,566 in all; 3,570 is 119 x 30, not in any file) | B2-9 |
 | 10 Dec 2026 | Counts in "What was run" confirmed (208, 193, 166, 27, 15, 20 twins); the 197 files in `records/clocks` explained | Checked against `manifests/sample_v1.json` and `records/parts/clocks-*.csv`; 197 = 169 + 27 + `clock_c_gpt2_full.npz` | B2 |
 | 10 Dec 2026 | Section "Audit tests (December 2026)": B3 to B6 with uncertainty, BH table, B6 teacher-forced caveat | Summarise the audit tests; no headline changed | B3-B6 |
+| 10 Dec 2026 | Clock C: "agree to 0.018°" replaced by the full-vs-stored spread (median 0.003°, 9 of 190 above 0.1°, max 1.08°) | 0.018° was the largest float16 error (`c_f16_max`), not the full-vs-stored gap | B9 |
