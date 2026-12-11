@@ -36,3 +36,16 @@ Seeded 10 December 2026 by Brigid Bernier and Claude (Anthropic) from the queue,
 
 | id | item | source | imp | diff | owner | status | result |
 |---|---|---|---|---|---|---|---|
+| B1 | Rebuild check: `followup.py`, `score_clocks.py`, `groups.py` rerun with torch 2.11 / numpy 2.5.5; outputs byte-identical to the committed JSON | director | 1 | O | director | fixed | no diff |
+| B2 | REPORT.md text against the JSON it cites: every number | deliverable 2 | 1 | H | haiku-auditor → sonnet-scientist | assigned | findings/B2.md |
+| B3 | New test: partial Mantel, clock distance against family, controlling for weight angle | deliverable 1 | 1 | S | sonnet-scientist | assigned | tests/B3.md |
+| B4 | New test: bootstrap intervals on every closure dose w50 in `followup.json` | deliverable 1 | 1 | S | sonnet-scientist | assigned | tests/B4.md |
+| B5 | New test: Kendall's W across clocks | deliverable 1 | 2 | S | sonnet-scientist | assigned | tests/B5.md |
+| B6 | New test: Fisher-Rao prediction of degrees per degree on the lab models | deliverable 1 | 1 | S | sonnet-scientist | open | wave 2 |
+| B7 | `cloud_checks.py` rerun (needs GPT-2 safetensors, anonymous hub read) | deliverable 2 | 2 | S | | open | wave 2 |
+| B8 | Root README for three readers | deliverable 4 | 2 | S | sonnet-scientist | open | last |
+
+Scope cut by Brigid, 10 Dec 2026: logit lens, activation patching, CKA/SVCCA, weight spectra, Aitchison/PERMANOVA,
+A10, A11 and A13 to A20 are deferred (not rejected) to keep the audit to two waves.
+
+## Progress
