@@ -1,0 +1,40 @@
+{
+ "src": "internal",
+ "readouts": [
+  "A_level",
+  "A_bounce",
+  "B_rare_k8",
+  "B_common_k8",
+  "C",
+  "D_f600"
+ ],
+ "n_models": 120,
+ "W": 0.8852,
+ "ci95": [
+  0.8385,
+  0.9214
+ ],
+ "permutation_p": 0.0005,
+ "null_W_mean": 0.1665,
+ "null_W_max": 0.2372,
+ "W_after_removing_weight_dose": {
+  "n_models": 109,
+  "W": 0.7329,
+  "ci95": [
+   0.6577,
+   0.7875
+  ]
+ },
+ "leave_one_clock_out": {
+  "without_A_level": 0.8708,
+  "without_A_bounce": 0.9056,
+  "without_B_rare_k8": 0.8705,
+  "without_B_common_k8": 0.8711,
+  "without_C": 0.9485,
+  "without_D_f600": 0.8721
+ },
+ "test_p_for_BH": 0.0005,
+ "boot": 2000,
+ "perms": 2000,
+ "seed": 20261210
+}
